@@ -630,6 +630,32 @@ function evalAlert(a, x, st, now) {
 }
 const lineAt = (l, ts) => Array.isArray(l) && l[2] !== l[0] ? l[1] + (l[3] - l[1]) * (ts - l[0]) / (l[2] - l[0]) : null;
 
+// ---------- Kiemelt hírek és események (Telegram) ----------
+const linkOf = (it) => typeof it.url === "string" && /^https?:\/\//.test(it.url) ? it.url : null;
+const impactIcon = (it) => it.impact === "pozitív" ? "🟢" : it.impact === "negatív" ? "🔴" : "⚪";
+// A nap kiemelt hírei: amit a Claude-frissítés important: true-val jelölt (csak megerősített)
+const topOf = (d) => (d && d.items || []).filter((it) => it && it.title && it.important === true && it.verified !== false);
+// Ha a kiadásban nincs elég jelölt hír (pl. régi kiadás), a megerősített, nem semleges hírekből választunk kategória szerint
+const CAT_RANK = ["Jegybankok", "Globális piacok", "Magyarország", "Nyersanyagok és geopolitika", "Vállalatok és technológia", "Figyelőlista", "Kripto"];
+function dayTop(d, n) {
+  const top = topOf(d);
+  if (top.length >= 3) return top.slice(0, n);
+  const rest = (d && d.items || []).filter((it) => it && it.title && !top.includes(it) && it.verified !== false && (it.impact || "semleges") !== "semleges")
+    .map((it, i) => ({ it, r: (CAT_RANK.indexOf(it.category) + 1 || 9) * 1000 + i })).sort((a, b) => a.r - b.r).map((x) => x.it);
+  return top.concat(rest).slice(0, n);
+}
+const SURPRISE = { beat: "✅ jobb a vártnál", miss: "❌ elmarad a várttól", inline: "≈ a várakozásnak megfelelő", mixed: "↔ vegyes" };
+const evId = (e) => String(e.id || (e.date + "|" + e.event));
+// Egy megjelent esemény (tényadat, kamatdöntés, gyorsjelentés) egy sorban
+const evResult = (e) => esc(e.event || "") + ": <b>" + esc(e.actual) + "</b>" + (e.forecast ? " (várt: " + esc(e.forecast) + ")" : "") + (SURPRISE[e.surprise] ? " " + SURPRISE[e.surprise] : "");
+// A Telegram legfeljebb 4096 karaktert enged: a hosszú listákból a végéről hagyunk el sorokat
+function fitTg(lines, keepTail) {
+  const out = lines.filter((x, i, a) => !(x === "" && a[i - 1] === ""));
+  let text = out.join("\n");
+  while (text.length > 4000 && out.length > keepTail + 2) { out.splice(out.length - keepTail - 1, 1); text = out.join("\n"); }
+  return text;
+}
+
 export class Store {
   constructor(state, env) {
     this.state = state;
@@ -841,7 +867,7 @@ export class Store {
       list.push(arg);
       await this.state.storage.put({ ["chat:" + arg]: chat, ["chatOf:" + chat]: arg, linked: [...new Set(list)] });
       if (old && old !== arg) await this.state.storage.delete("chat:" + old);
-      await tgSend(this.env, chat, "✅ <b>Összekapcsolva a TőzsdeRadarral.</b>\nIde érkeznek a riasztásaid (percenkénti ellenőrzéssel, akkor is, ha az oldal nincs megnyitva), és este 10-kor az összefoglaló.\n\nParancsok: /riasztasok · /osszegzes · /heti · /elozetes · /stop");
+      await tgSend(this.env, chat, "✅ <b>Összekapcsolva a TőzsdeRadarral.</b>\nIde érkeznek a riasztásaid (percenkénti ellenőrzéssel, akkor is, ha az oldal nincs megnyitva), a nap kiemelt hírei és a megjelent fontos adatok, este 10-kor pedig az összefoglaló a nap legfontosabb híreivel és eseményeivel.\n\nParancsok: /riasztasok · /osszegzes · /heti · /elozetes · /stop");
       return;
     }
     const id = await this.state.storage.get("chatOf:" + chat);
@@ -912,6 +938,8 @@ export class Store {
     try { data = await this.siteData(); if (!data || !data.digests) data = null; } catch { data = null; }
     if (!data) return;
     for (const u of users) {
+      if (u.srv.top !== false) await this.topAlerts(u, data);
+      if (u.srv.results !== false) await this.resultAlerts(u, data);
       if (u.srv.news !== false) await this.newsAlerts(u, data);
       if (b.hour === 7 && b.minute >= 30 && b.minute < 40 && u.srv.events !== false) await once(u, "ev", () => this.events(u, data));
     }
@@ -944,6 +972,52 @@ export class Store {
       await tgSend(this.env, u.chat, (it.impact === "pozitív" ? "🟢" : "🔴") + " <b>" + esc(hit.join(", ")) + "</b> · " + esc(it.impact) + "\n<b>" + esc(it.title) + "</b>\n" + esc(String(it.summary || "").slice(0, 300)) + "\n" + (u2 ? "<a href=\"" + esc(u2) + "\">" + esc(it.source || "Forrás") + "</a>" : esc(it.source || "")) + " · " + (it.verified === false ? "nem megerősített" : "✓ megerősített"));
     }
     await this.state.storage.put(key, [...sent, ...fresh.map((x) => x.h)].slice(-400));
+  }
+
+  // Kiemelt hírek: a mai kiadás important: true hírei, amint a feltöltés kiviszi őket.
+  // Egy új hír részletesen jön, több egyszerre egy üzenetben (pl. a reggeli kiadás után).
+  async topAlerts(u, data) {
+    const d0 = (data.digests || [])[0];
+    if (!d0 || d0.date !== budapest().date) return;
+    const key = "top:" + u.id;
+    const sent = (await this.state.storage.get(key)) || null;
+    const items = topOf(d0).map((it) => ({ it, h: hashStr(it.title) }));
+    // első alkalommal csak megjegyezzük a meglévőket
+    if (!sent) { await this.state.storage.put(key, items.map((x) => x.h)); return; }
+    const fresh = items.filter((x) => !sent.includes(x.h)).slice(0, 8);
+    if (!fresh.length) return;
+    const src = (it) => { const l = linkOf(it); return (l ? "<a href=\"" + esc(l) + "\">" + esc(it.source || "Forrás") + "</a>" : esc(it.source || "")); };
+    let text;
+    if (fresh.length === 1) {
+      const it = fresh[0].it;
+      text = "⭐ <b>Kiemelt hír</b>" + (it.category ? " · " + esc(it.category) : "") + "\n" + impactIcon(it) + " <b>" + esc(it.title) + "</b>\n" + esc(String(it.summary || "").slice(0, 400)) + "\n" + src(it) + " · ✓ megerősített";
+    } else {
+      text = fitTg(["⭐ <b>Kiemelt hírek</b> (" + fresh.length + ")", ...fresh.flatMap(({ it }) => ["", impactIcon(it) + " <b>" + esc(it.title) + "</b>", esc(String(it.summary || "").slice(0, 220)) + " " + src(it)])], 0);
+    }
+    await tgSend(this.env, u.chat, text);
+    await this.state.storage.put(key, [...sent, ...fresh.map((x) => x.h)].slice(-300));
+    // a tételeket érintő hírértesítés ne küldje el még egyszer ugyanezt
+    const nk = "news:" + u.id, ns = await this.state.storage.get(nk);
+    if (ns) await this.state.storage.put(nk, [...ns, ...fresh.map((x) => x.h)].slice(-400));
+  }
+
+  // Megjelent fontos adatok: kiemelt (3-as fontosságú) vagy a tételeket érintő naptáresemény, amint kitöltődik a tényadata
+  async resultAlerts(u, data) {
+    const syms = this.symsOf(u, data);
+    const days = [budapest().date, budapest(new Date(Date.now() - 86400000)).date];
+    const ev = (data.calendar || []).filter((e) => days.includes(e.date) && e.actual && String(e.actual).trim() && ((e.importance || 1) >= 3 || (e.symbols || []).some((x) => syms.has(String(x).toUpperCase()))))
+      .sort((a, b) => (a.date + (a.time || "99")).localeCompare(b.date + (b.time || "99")));
+    const key = "res:" + u.id;
+    const sent = (await this.state.storage.get(key)) || null;
+    if (!sent) { await this.state.storage.put(key, ev.map(evId)); return; }
+    const fresh = ev.filter((e) => !sent.includes(evId(e))).slice(0, 8);
+    if (!fresh.length) return;
+    const one = (e) => (e.country ? esc(e.country) + " — " : "") + evResult(e) + (e.previous ? "\nElőző: " + esc(e.previous) : "") + (e.surpriseNote ? "\n" + esc(e.surpriseNote) : "");
+    const text = fresh.length === 1
+      ? "📊 <b>Megjelent</b>" + (fresh[0].type ? " · " + esc(fresh[0].type) : "") + "\n" + one(fresh[0])
+      : fitTg(["📊 <b>Megjelent fontos adatok</b>", ...fresh.map((e) => "• " + (e.country ? esc(e.country) + " — " : "") + evResult(e))], 0);
+    await tgSend(this.env, u.chat, text + "\n<a href=\"" + SITE + "#naptar\">Naptár</a>");
+    await this.state.storage.put(key, [...sent, ...fresh.map(evId)].slice(-300));
   }
 
   async events(u, data) {
@@ -1076,19 +1150,42 @@ export class Store {
       const top = fv.slice(0, 3), bot = fv.slice(-3).reverse().filter((x) => !top.includes(x));
       lines.push("", "<b>Kedvenceid</b>", "Legjobb: " + top.map((x) => esc(x.t) + " " + pct(x.ch)).join(", "), bot.length ? "Leggyengébb: " + bot.map((x) => esc(x.t) + " " + pct(x.ch)).join(", ") : "");
     }
-    // Holnapi események a napi kiadás naptárából
+    let day = false;
     try {
       const j = await this.siteData();
+      const today = budapest().date;
+      const syms = new Set(pf.map((h) => String(h.symbol).toUpperCase()).concat((srv.syms || []).map((x) => String(x).toUpperCase())));
+      for (const w of j.watchlist || []) syms.add(String(w.symbol).toUpperCase());
+      const mine = (e) => (e.symbols || []).some((s) => syms.has(String(s).toUpperCase()));
+      // A nap röviden: a főcím és a nap legfontosabb hírei a mai kiadásból
+      const d0 = (j.digests || [])[0];
+      if (d0 && d0.date === today) {
+        const top = dayTop(d0, 7);
+        if (d0.headline || top.length) {
+          day = true;
+          lines.push("", "<b>A nap röviden</b>");
+          if (d0.headline) lines.push("<i>" + esc(d0.headline) + "</i>");
+          for (const it of top) { const l = linkOf(it); lines.push(impactIcon(it) + " " + (l ? "<a href=\"" + esc(l) + "\">" + esc(it.title) + "</a>" : esc(it.title))); }
+        }
+      }
+      // A mai fontos események és az eredményük
+      const evT = (j.calendar || []).filter((e) => e.date === today && ((e.importance || 1) >= 3 || mine(e)))
+        .sort((a, b) => String(a.time || "99").localeCompare(String(b.time || "99"))).slice(0, 8);
+      if (evT.length) {
+        day = true;
+        lines.push("", "<b>Ma a naptárban</b>");
+        lines.push(evT.map((e) => "• " + (e.country ? esc(e.country) + " — " : "") + (e.actual && String(e.actual).trim() ? evResult(e) : esc(e.event || "") + ": " + (e.time ? e.time + "-kor jön" : "még nincs adat"))).join("\n"));
+      }
+      // Holnapi események a napi kiadás naptárából
       const tm = budapest(new Date(Date.now() + 86400000)).date;
-      const syms = new Set(pf.map((h) => String(h.symbol).toUpperCase()));
-      const ev = (j.calendar || []).filter((e) => e.date === tm && ((e.importance || 1) >= 2 || (e.symbols || []).some((s) => syms.has(String(s).toUpperCase()))))
+      const ev = (j.calendar || []).filter((e) => e.date === tm && ((e.importance || 1) >= 2 || mine(e)))
         .sort((a, b) => String(a.time || "99").localeCompare(String(b.time || "99"))).slice(0, 8);
       lines.push("", "<b>Holnap</b> (" + tm.slice(5).replace("-", ".") + ".)");
       lines.push(ev.length ? ev.map((e) => "• " + (e.time || "egész nap") + " " + esc(e.country || "") + " — " + esc(e.event || "")).join("\n") : "Nincs kiemelt esemény a naptárban.");
     } catch { /* naptár nélkül */ }
-    if (!rows.length && fv.length < 2 && !manual) return false;
+    if (!rows.length && fv.length < 2 && !day && !manual) return false;
     lines.push("", "<a href=\"" + SITE + "\">TőzsdeRadar megnyitása</a>");
-    return tgSend(this.env, chat, lines.filter((x, i, a) => !(x === "" && a[i - 1] === "")).join("\n"));
+    return tgSend(this.env, chat, fitTg(lines, 2));
   }
 }
 
