@@ -1246,7 +1246,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       if (!symbol) { msg.textContent = "Add meg a jelölést (például SOL, NVDA vagy VOO)."; $("pfSym").focus(); return; }
       if (!(qty > 0)) { msg.textContent = "A mennyiség legyen nullánál nagyobb szám."; $("pfQty").focus(); return; }
       if (buyRaw && !(buy > 0)) { msg.textContent = "A vételár legyen nullánál nagyobb szám, vagy hagyd üresen."; $("pfBuy").focus(); return; }
-      const h = { type, symbol, qty, buy };
+      const h = { type: type === "stock" && ucitsListing(symbol) ? "etf" : type, symbol, qty, buy };
       let warn = "";
       if (type === "crypto") {
         const prev = portfolio.find((x) => pfId(x) === pfId(h) && x.cg);
@@ -1583,6 +1583,18 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
     updatePortfolio();
   }
 
+  // Ismert európai (UCITS) ETF: ha a saját figyelőlistában vagy a portfolióban részvényként szerepel, ETF-re javítjuk
+  function fixEtfTypes(sym, listing, tries = 0) {
+    try {
+      let wl = false, pf = false;
+      if (myWl) myWl = myWl.map((w) => String(w.symbol).toUpperCase() === sym && !/^etf/i.test(String(w.type || "")) ? (wl = true, { ...w, type: "ETF", y: listing }) : w);
+      if (wl) { saveMyWl(); watchlist = effWl(); onWlChange(); }
+      if (!portfolio.some((h) => h.type === "etf" && h.symbol === sym)) portfolio = portfolio.map((h) => h.type === "stock" && h.symbol === sym ? (pf = true, { ...h, type: "etf" }) : h);
+      if (pf) { savePf(); updatePortfolio(); onPfChange(); }
+    } catch (e) { if (tries < 5) setTimeout(() => fixEtfTypes(sym, listing, tries + 1), 2000); } // az oldal még töltődik
+  }
+  const ucitsListing = (sym) => (Object.entries(UCITS).find(([, v]) => v.sym === sym) || [])[0] || null;
+
   // Egy részvény/ETF ára a Finnhub quote formátumában (prices.json vagy a Worker árlekérője)
   function applyStockQuote(sym, q, source) {
     if (!q || typeof q.price !== "number") return;
@@ -1590,7 +1602,11 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
     const when = q.t ? new Date(q.t * 1000).toLocaleString("hu-HU", { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "";
     const ch = typeof q.change === "number" ? q.change : null;
     if (q.listing) NO_STREAM.add(sym);
-    if (q.listing && typeof q.local === "number" && q.local) UCITS[q.listing.toUpperCase()] = { sym, ratio: q.price / q.local };
+    if (q.listing && typeof q.local === "number" && q.local) {
+      const L = q.listing.toUpperCase(), isNew = !UCITS[L];
+      UCITS[L] = { sym, ratio: q.price / q.local };
+      if (isNew) fixEtfTypes(sym, L);
+    }
     const entry = { symbol: sym, price: fmtUsd(q.price) + " $", change: ch != null ? (ch >= 0 ? "+" : "") + ch.toFixed(2).replace(".", ",") + "%" : "", p: q.price, ch, note: "Utolsó ár " + when + ", napi változás", source: q.source || source || "Finnhub" };
     LIVE[sym] = entry;
     LIVE_STK[sym] = entry;
@@ -3543,10 +3559,14 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       const list = myWl || (serverWl || []).map((x) => ({ ...x }));
       if (list.some((x) => String(x.symbol).toUpperCase() === sym)) { $("wlMsg").textContent = sym + " már a listán van."; return; }
       const item = { symbol: sym, name: name || sym, type, order: Math.max(0, ...list.map((x) => x.order || 0)) + 1 };
+      const ucL = type !== "Kripto" && ucitsListing(sym);
       $("wlMsg").textContent = "Keresés…";
       if (type === "Kripto") {
         const c = await findCoin(sym);
         if (c) { item.cg = c.id; if (!name) item.name = c.name; }
+      } else if (ucL) {
+        // ismert európai (UCITS) ETF: a saját tőzsdéjének árát mutatjuk, nem az azonos jelölésű amerikai papírét
+        item.type = "ETF"; item.y = ucL;
       } else if (searchUrl) {
         // a Yahoo-keresőből: pontos név, és európai tőzsdén jegyzett papírnál a tőzsdei jelölés (pl. VWCE → VWCE.DE)
         try {
@@ -3557,6 +3577,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
           if (hit) {
             if (!name) item.name = hit.name;
             item.y = hit.symbol.toUpperCase(); // amerikai papírnál ugyanaz a jelölés: azonnal van utolsó ára, élőben is frissül
+            if (hit.type === "ETF") item.type = "ETF"; // ha a típusválasztó „Részvény”-en maradt
             YINFO[hit.symbol.toUpperCase()] = { name: hit.name, type: hit.type, exch: hit.exch };
           } else item.y = sym.replace(/\./g, "-");
         } catch (e) { item.y = sym.replace(/\./g, "-"); }
