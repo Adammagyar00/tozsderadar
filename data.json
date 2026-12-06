@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-05T18:55:43Z",
+ "builtAt": "2026-12-05T20:55:52Z",
  "digests": [
   {
    "calendar": [
@@ -515,6 +515,62 @@
      "title": "Egy hónap alatt 12%-ot esett a Morgan Stanley, stratégája szerint mégis indul a bikapiac következő szakasza",
      "url": "https://www.tikr.com/blog/morgan-stanley-dropped-12-in-a-month-its-strategist-says-the-next-leg-of-the-bull-market-is-beginning",
      "verified": true
+    },
+    {
+     "addedAt": "2026-12-05T20:34:00Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "Abbász Araghcsi iráni külügyminiszter szombaton a Doha Fórumon azt mondta, Washington egyetlen célját, így a rendszerváltást sem érte el, a konfliktusnak nincs katonai megoldása, Irán pedig nem tervezi kilépni az atomsorompó-szerződésből. Az iráni legfelsőbb katonai parancsnokság az állami tévé szerint azt állítja, hogy a Hormuzi-szorosnál lezuhant F-16-ost egy másik amerikai F-16 lőtte le a CENTCOM hibájából; Washington a lezuhanás okát nem erősítette meg, a CENTCOM vizsgálja. A brit UKMTO szombaton több tankerincidenst is jelentett Fudzsejra közelében, ezeket senkinek nem tulajdonították.",
+     "symbols": [
+      "XDW0"
+     ],
+     "title": "Araghchi: az USA egyetlen háborús célját sem érte el; Irán szerint egy másik amerikai gép lőtte le az F-16-ost",
+     "url": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-oil-shipments-as-regional-diplomatic-efforts-intensify-5068681",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-05T20:34:00Z",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A Google közölte, hogy március 15. után a Chrome teljes oldalas figyelmeztetést jelenít meg a P-256-ból származtatott kulcsú tanúsítványt használó oldalaknál; a Mozilla is dolgozik a P-256 kiváltásán, de határidőt nem adott. A lépés az NSA szerdai figyelmeztetését követi, amely szerint mesterséges intelligenciával elért felfedezések „jelentős fenyegetést” jelentenek a titkosításra. A múlt hónapban kiadott tanúsítványok mintegy fele P-256-alapú kulcsot használt, egy szakértő szerint viszont jelenleg semmi nem utal a P-256 gyakorlati feltörésére.",
+     "symbols": [
+      "QQQ"
+     ],
+     "title": "Reuters: az NSA figyelmeztetése után a Google és a Mozilla is elhagyná a széles körben használt P-256 elliptikus görbét",
+     "url": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-05T20:34:00Z",
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "A TIKR szerint a Rothschild & Co Redburn semlegesre minősítette le az egyik gázturbinagyártót, és 1200-ról 590 dollárra csökkentette célárát, mert a 2030-as évekig jelentős túlkínálatra számít a gázturbinák piacán. A cikk szerint ez a Bloom Energy-nek nagyobb gond, mert üzemanyagcelláit azzal adja el, hogy mintegy 90 nap alatt áramot biztosít az adatközpontoknak, miközben új turbinákra éveket kell várni.",
+     "symbols": [
+      "BE"
+     ],
+     "title": "Rothschild & Co Redburn túlkínálatot vár a gázturbinák piacán, ez a TIKR szerint a Bloom Energy-t is sújthatja",
+     "url": "https://www.tikr.com/blog/redburn-sees-a-substantial-oversupply-of-gas-turbines-bloom-energy-has-a-big-problem",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-05T20:34:00Z",
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "A TIKR szerint a SemiAnalysis adatai alapján az Nvidia B300 és GB300 chipjeinek bérleti szerződéses ára novemberben havi alapon 10%-kal mérséklődött. A SpaceX 3 GW-nyi számítási kapacitást épít, hogy azt erre a rövid távú bérleti piacra értékesítse, ezért a cikk szerint az új kapacitás valószínűleg olcsóbban kel el, mint a jelenlegi szerződései.",
+     "symbols": [
+      "SPCX"
+     ],
+     "title": "SemiAnalysis: novemberben 10%-kal csökkent a B300/GB300 chipek bérleti díja; a SpaceX 3 GW-os kapacitást épít erre a piacra",
+     "url": "https://www.tikr.com/blog/spacex-is-building-3gw-on-if-you-build-it-they-will-come-gpu-rents-just-eased-10-per-semianalysis",
+     "verified": true
     }
    ],
    "markets": [
@@ -541,7 +597,7 @@
     }
    ],
    "summary": "Pénteken nagy eséssel zárt a Wall Street: a Nasdaq 2,4%-ot, az S&P 500 mintegy 1,5%-ot veszített, miután az Nvidia bejelentette, hogy a vezérigazgató elleni igazgatósági vizsgálat lényeges belső kontrollhiányosságokat tárt fel, és késik a negyedéves jelentése. A Micron közel 6%-ot esett, mert az SK Hynix elállt 45 milliárd dolláros New York-i gyárától, a TSMC viszont további 100 milliárd dolláros amerikai beruházást jelentett be. A kriptopiacon tömeges likvidációk közepette a bitcoin késő este 42 ezer dollár alá, 2024 februárja óta nem látott szintre zuhant, az ether 11%-ot, az XRP 10%-ot esett. A Brent heti 4%-os eséssel 91,63 dolláron zárt. Itthon a Fitch BBB-n hagyta Magyarország besorolását, a kilátást pedig negatívról stabilra javította, így már mindhárom nagy hitelminősítő stabil kilátást ad.",
-   "updatedAt": "2026-12-05T18:34:00Z",
+   "updatedAt": "2026-12-05T20:34:00Z",
    "watchlist": []
   },
   {
