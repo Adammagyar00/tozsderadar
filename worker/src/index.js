@@ -448,9 +448,10 @@ async function weekQuotes(tickers) {
   return out;
 }
 
-// A portfolio értékelése dollárban, ugyanazokból a forrásokból, mint az oldal:
-// kriptó a CoinGeckótól (az oldal által tárolt azonosítóval), részvény/ETF a Yahoo-tól,
-// ha ott nincs, a Finnhubtól. Amit sehol nem találunk, azt név szerint visszaadjuk.
+// A portfolio értékelése dollárban, élő árakból, mint az oldalon: kriptó a CoinGeckótól (az oldal által
+// tárolt azonosítóval), részvény/ETF a Yahoo-tól; ha ott nincs, a prices.json utolsó ára, végül a Finnhub.
+// Amit sehol nem találunk, azt név szerint visszaadjuk. A pre a hívó által már lekért Yahoo-árak
+// (ugyanabban a formában, mint a freshQuotes, heti módban a weekQuotes eredménye), ezeket nem kérjük le újra.
 const CG = "https://api.coingecko.com/api/v3/";
 async function cgId(h) {
   if (h.cg) return h.cg;
@@ -461,7 +462,7 @@ async function cgId(h) {
     return c.length ? c[0].id : null;
   } catch { return null; }
 }
-async function valuePf(pf, env, week, px) {
+async function valuePf(pf, env, week, px, pre = {}) {
   const out = new Map();
   const crypto = pf.filter((h) => h.type === "crypto");
   const ids = new Map();
@@ -488,37 +489,27 @@ async function valuePf(pf, env, week, px) {
       } catch { /* kimarad */ }
     }
   }
-  // részvény/ETF: elsőként az oldal saját árfájlja (prices.json), dollárban, a UCITS ETF-eknél
-  // a valódi (londoni/frankfurti) jegyzésből átszámolva — így pontosan az oldallal egyező összeg jön ki
+  // részvény/ETF: élő Yahoo-ár, mint az árriasztásoknál. A prices.json-ból csak azt vesszük, melyik tőzsdén
+  // jegyzik az európai (UCITS) ETF-et, és tartaléknak az ottani árat, ha a Yahoo nem ad árat
   let P = {};
   try { const r = await fetch(SITE + "prices.json?t=" + Date.now()); P = r.ok ? (await r.json()).quotes || {} : {}; } catch { P = {}; }
   for (const h of pf) {
     if (h.type === "crypto") continue;
     const x = P[String(h.symbol).toUpperCase()];
-    if (x && x.listing) h.y = x.listing; // a heti bázishoz is a valódi jegyzés kell
-    if (week || !x || typeof x.price !== "number") continue;
-    out.set(h, { now: x.price * h.qty, base: typeof x.prevClose === "number" && x.prevClose ? x.prevClose * h.qty : null });
+    if (x && x.listing) h.y = x.listing; // a valódi jegyzés (pl. MEUD.PA), nem egy azonos jelölésű amerikai papír
   }
-  if (week) {
-    // heti: a mostani ár a prices.json-ból, a bázis a jegyzés egy héttel korábbi záróárából, ugyanazzal az arányszámmal
-    const wl = pf.filter((h) => h.type !== "crypto" && P[String(h.symbol).toUpperCase()]);
-    const wq = wl.length ? await weekQuotes(wl.map((h) => h.y || h.symbol)) : {};
-    for (const h of wl) {
-      const x = P[String(h.symbol).toUpperCase()], w = wq[h.y || h.symbol];
-      if (typeof x.price !== "number") continue;
-      const ratio = x.local ? x.price / x.local : 1;
-      out.set(h, { now: x.price * h.qty, base: w && w.base ? w.base * ratio * h.qty : null });
-    }
-  }
-  // a többi (és a CoinGeckón nem talált kriptó): Yahoo
+  // Yahoo: a részvények, az ETF-ek és a CoinGeckón nem talált kriptók; amit a hívó már lekért, azt nem kérjük újra
   const rest = pf.filter((h) => !out.has(h) && h.y);
-  const q = rest.length ? await (week ? weekQuotes : freshQuotes)(rest.map((h) => h.y)) : {};
-  const curs = [...new Set(Object.values(q).map((x) => x.cur).filter((c) => c && c !== "USD"))];
-  const fx = curs.length ? await freshQuotes(curs.map((c) => (c === "GBp" || c === "GBX" ? "GBP" : c === "ILA" ? "ILS" : c === "ZAc" ? "ZAR" : c.toUpperCase()) + "USD=X")) : {};
+  const need = [...new Set(rest.map((h) => h.y))].filter((t) => !pre[t]);
+  const q = { ...pre, ...(need.length ? await (week ? weekQuotes : freshQuotes)(need) : {}) };
+  const fxKey = (c) => (c === "GBp" || c === "GBX" ? "GBP" : c === "ILA" ? "ILS" : c === "ZAc" ? "ZAR" : c.toUpperCase()) + "USD=X";
+  const curs = [...new Set(rest.map((h) => q[h.y] && q[h.y].cur).filter((c) => c && c !== "USD"))];
+  const fxNeed = [...new Set(curs.map(fxKey))].filter((k) => !pre[k]);
+  const fx = { ...pre, ...(fxNeed.length ? await freshQuotes(fxNeed) : {}) };
   const usd = (v, c) => {
     if (!c || c === "USD") return v;
     const sub = c === "GBp" || c === "GBX" || c === "ILA" || c === "ZAc";
-    const k = (c === "GBp" || c === "GBX" ? "GBP" : c === "ILA" ? "ILS" : c === "ZAc" ? "ZAR" : c.toUpperCase()) + "USD=X";
+    const k = fxKey(c);
     return fx[k] ? v * fx[k].price / (sub ? 100 : 1) : null;
   };
   for (const h of rest) {
@@ -527,6 +518,12 @@ async function valuePf(pf, env, week, px) {
     const now = usd(x.price * h.qty, x.cur);
     const b = week ? x.base : x.prev;
     if (now != null) out.set(h, { now, base: b ? usd(b * h.qty, x.cur) : null });
+  }
+  // tartalék, ha a Yahoo nem adott árat: a prices.json utolsó ára (dollárban)
+  for (const h of pf) {
+    if (h.type === "crypto" || out.has(h)) continue;
+    const x = P[String(h.symbol).toUpperCase()];
+    if (x && typeof x.price === "number") out.set(h, { now: x.price * h.qty, base: !week && typeof x.prevClose === "number" && x.prevClose ? x.prevClose * h.qty : null });
   }
   // végső tartalék részvénynél: Finnhub (dollár), mint az oldalon
   await Promise.all(pf.filter((h) => !out.has(h) && h.type !== "crypto" && SYMBOL_RE.test(String(h.symbol).toUpperCase())).map(async (h) => {
@@ -1100,7 +1097,7 @@ export class Store {
     const favs = (srv.favs || []).filter(Boolean).slice(0, 25);
     const fx = await freshQuotes(["USDHUF=X"]);
     const q = await weekQuotes(favs);
-    const pv = await valuePf(pf, this.env, true, srv.px);
+    const pv = await valuePf(pf, this.env, true, srv.px, q);
     const lines = ["📊 <b>TőzsdeRadar heti összefoglaló</b> · " + budapest().date.replace(/-/g, ".")];
     const rows = pv.rows;
     if (rows.length) {
@@ -1132,7 +1129,7 @@ export class Store {
     const pf = (srv.pf || []).filter((h) => h && h.symbol && h.qty > 0).map((h) => ({ ...h }));
     const favs = (srv.favs || []).filter(Boolean).slice(0, 25);
     const q = await freshQuotes(["USDHUF=X", ...favs]);
-    const pv = await valuePf(pf, this.env, false, srv.px);
+    const pv = await valuePf(pf, this.env, false, srv.px, q);
     const lines = ["🌙 <b>TőzsdeRadar esti összefoglaló</b> · " + budapest().date.replace(/-/g, ".")];
     const rows = pv.rows;
     if (rows.length) {
