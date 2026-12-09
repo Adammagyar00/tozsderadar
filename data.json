@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-09T06:55:33Z",
+ "builtAt": "2026-12-09T20:55:46Z",
  "digests": [
   {
    "calendar": [
@@ -26,7 +26,7 @@
    ],
    "date": "2026-12-09",
    "generatedAt": "2026-12-09T06:50:03Z",
-   "headline": "A Fed-döntés napja: emelkedett a Wall Street, de az Nvidia tovább esik; a Samsung 14,5 milliárd dollárért vesz adatközpont-hűtő céget",
+   "headline": "A Fed 4,00–4,25%-ra emelte a kamatot és 2027-re további emeléseket jelez; esett a Wall Street, a bitcoin 50 ezer dollár alá csúszott",
    "items": [
     {
      "category": "Globális piacok",
@@ -54,12 +54,12 @@
     {
      "category": "Globális piacok",
      "impact": "negatív",
-     "source": "World Today Journal",
-     "summary": "Szerdán a Nikkei 225 nagyjából 0,8%-kal, a Kospi körülbelül 1%-kal kezdett lejjebb, mert a befektetők kivárnak a Fed kamatdöntése és az Nvidia késésben lévő negyedéves jelentése előtt. A régiót a tech- és chipszektor gyengesége nyomja.",
+     "source": "World Today Journal · AP",
+     "summary": "Szerdán estek az ázsiai tőzsdék: az AP szerint a Nikkei 225 1,1%-kal 59 313,58 pontra, a dél-koreai Kospi 1%-kal 5273,30 pontra, a tajvani Taiex 1,4%-kal csökkent. A chipgyártók húzták le a piacot: az SK Hynix 3%-ot, a Samsung Electronics 2,6%-ot esett. A befektetők a Fed kamatdöntésére és az Nvidia késésben lévő negyedéves jelentésére figyelnek.",
      "symbols": [],
      "title": "Eséssel nyitottak az ázsiai tőzsdék a Fed-döntés és az Nvidia-jelentés előtt",
      "url": "https://world-today-journal.com/asian-stocks-open-lower-ahead-of-fed-decision-nvidia-filing-delay/",
-     "verified": false
+     "verified": true
     },
     {
      "category": "Globális piacok",
@@ -561,15 +561,632 @@
      "title": "Értesülések szerint egy hét alatt 656 ezer HYPE tokent vásárolt vissza a Hyperliquid",
      "url": "https://tokenpost.com/news/investing/71303",
      "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T07:39:39Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "source": "CNBC · Business Recorder (Reuters)",
+     "summary": "Szerda reggel enyhén emelkedett az arany ára: a CNBC szerint az azonnali arany 0,6%-kal 3779,51 dollárra drágult unciánként (04:08 GMT), a Reuters korábbi jelentése szerint 3755,69 dollár körül kezdte a napot. A piac a CME FedWatch szerint mintegy 94%-os eséllyel 25 bázispontos Fed-kamatemelést áraz, ami a kamatot nem fizető arany vonzerejét csökkentheti. Csütörtökön jön az amerikai novemberi inflációs adat.",
+     "symbols": [],
+     "title": "Enyhén drágult az arany a Fed ma esti döntése előtt",
+     "url": "https://www.cnbc.com/2026/12/09/gold-federal-reserve-metals-silver.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T07:39:39Z",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "source": "Financial Times (Reuters közvetítésében) · Investing.com",
+     "summary": "A Financial Times értesülése szerint megakadt a Polymarket előrejelzési piac körülbelül 1 milliárd dolláros, 20 milliárd dollár feletti értékeltségű tőkebevonása, mert a befektetőket aggasztja a rivális Kalshi versenye és az ágazat elleni politikai ellenszél. A Reuters a hírt nem tudta függetlenül ellenőrizni. A Polymarket az FT-nek azt mondta, az időzítés az új pénzügyi igazgató szeptemberi érkezéséhez kötődik, és a lezárt tőke és a vállalások együtt meghaladják a célt.",
+     "symbols": [],
+     "title": "FT: elakadt a Polymarket 1 milliárd dolláros tőkebevonása",
+     "url": "https://www.investing.com/news/stock-market-news/polymarkets-1-billionfundraise-faces-roadblock-ft-reports-5075478",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T08:39:00Z",
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "source": "Investing.com · AP",
+     "summary": "A szerdai ázsiai kereskedésben újra a chipgyártók részvényeit adták el a befektetők, az AI-beruházások és az Nvidia körüli aggodalmak, valamint a ma esti Fed-döntés miatt. A Nikkei 225 1,07%-os eséssel zárt, a Tokyo Electron 8%-ot, a Kioxia 5,7%-ot veszített, a dél-koreai Kospi is mintegy 1%-kal csökkent.",
+     "symbols": [],
+     "title": "Chipeladási hullám Ázsiában: 8%-ot zuhant a Tokyo Electron, a Nikkei 1,1%-kal esett",
+     "url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-107-5075498",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T08:39:00Z",
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "source": "Destatis · ING",
+     "summary": "A Destatis szerint a német export szeptemberhez képest 2,1%-kal esett októberben, miközben az import 0,4%-kal nőtt. A kereskedelmi többlet 11,9 milliárd euróra szűkült, az ING szerint ez a 2022-es energiaválság óta a legalacsonyabb szint. Az elemzők várakozása jóval kisebb visszaesés volt.",
+     "symbols": [],
+     "title": "Németország: októberben 2,1%-kal csökkent az export, 2022 óta nem volt ilyen alacsony a kereskedelmi többlet",
+     "url": "https://think.ing.com/snaps/german-exports-in-oct26",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T09:50:00Z",
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "source": "Reuters (Investing.com) · Finanzen.ch",
+     "summary": "A STOXX 600 0,38%-kal 655,68 pontra emelkedett szerda reggel (08:17 GMT); az utazási és szabadidős szektor 1,3%-kal, a védelmi szektor 1,1%-kal, a bankok 0,7%-kal erősödtek, a technológiai részvények 0,5%-kal estek. A TUI 13,4%-kal ugrott a vártnál kicsit jobb éves működési eredmény és a 2027-re várt további profitnövekedés után, a Renk 2,5%-kal emelkedett. Az ASML 2,8%-ot, a BE Semiconductor 3%-ot esett az Nvidia körüli aggodalmak miatt; a befektetők az esti Fed-döntésre várnak.",
+     "symbols": [],
+     "title": "Emelkedéssel nyitottak az európai tőzsdék, a TUI 13%-ot ugrott, az ASML esett",
+     "url": "https://www.investing.com/news/economy-news/european-shares-open-higher-on-strength-in-defence-banks-fed-in-focus-5075601",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T09:50:00Z",
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "source": "The Standard · Futu News",
+     "summary": "A Hang Seng index 109 ponttal (0,49%) 22 443 pontra esett, a Hang Seng Tech index 0,73%-kal gyengült. A sanghaji kompozit index 0,12%-kal, 3635 pontra csökkent. A piacokra a Fed ma esti kamatdöntése nehezedett, annak ellenére, hogy előző este emelkedtek az amerikai tőzsdék.",
+     "symbols": [],
+     "title": "Eséssel zárt Hongkong és Sanghaj a Fed-döntés előtt",
+     "url": "https://www.thestandard.com.hk/finance/article/350873/Hk-stocks-close-low-after-two-days-of-rebound-with-New-World-leaping-over-7pc",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T09:50:00Z",
+     "category": "Magyarország",
+     "impact": "semleges",
+     "source": "Portfolio · Economx",
+     "summary": "Szerda reggel gyengüléssel indult a forint: 7:30-kor 368,60 forint volt az euró, a dollár 339,13-ról 339,42 forintra drágult. Délelőttre a forint veszteségének nagy részét ledolgozta, 9:40 körül 368,47 forint volt az euró és 339,19 a dollár. A piac fő eseménye a Fed esti kamatdöntése, az új előrejelzések és a sajtótájékoztató.",
+     "symbols": [],
+     "title": "Ledolgozta reggeli veszteségének nagy részét a forint a Fed-döntés előtt",
+     "url": "https://www.portfolio.hu/deviza/20261209/ledolgozta-reggeli-vesztesegenek-nagy-reszet-a-forint-882394",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T09:50:00Z",
+     "category": "Magyarország",
+     "impact": "pozitív",
+     "source": "Tőzsdefórum · Tőzsdehírek.hu",
+     "summary": "A Tőzsdefórum szerint szerda reggel 143 818 pontra erősödött a BUX, az OTP is emelkedéssel nyitott, a Richter pedig új árfolyamcsúccsal kezdte a napot. Kedden a BUX 0,47%-kal, 142 618,78 ponton zárt. A csúcsdöntést más forrás egyelőre nem erősítette meg.",
+     "symbols": [],
+     "title": "Emelkedéssel nyitott a BUX, a Richter csúcsdöntéssel indult",
+     "url": "https://tozsdeforum.hu/bet/premium/tozsdenyitas-december-9-a-bux-es-az-otp-zoldben-kezdett-a-richter-csucsdontessel-indult/",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T09:50:00Z",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "source": "Cointelegraph · CryptoTicker · Invezz",
+     "summary": "Kriptós oldalak szerint a bitcoin 47 és 48 ezer dollár között mozog a Fed esti döntése előtt, mintegy 18%-kal a szombati, 2024 januárja óta legalacsonyabb 40 800 dolláros szint felett. A CryptoTicker értesülése szerint az ETF-ekbe is visszatért a beáramlás; ezt független adat még nem erősítette meg. Elemzők szerint egy a vártnál keményebb Fed-üzenet ismét 40 ezer dollár közelébe nyomhatja az árat.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "47–48 ezer dollár körül stabilizálódott a bitcoin a Fed-döntés előtt",
+     "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T10:39:19Z",
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "source": "Yahoo Finance · CNBC · FXStreet",
+     "summary": "Szerda reggel csökkentek az amerikai határidős indexek: a Yahoo Finance szerint a Dow Jones határidős 0,2%-kal, az S&P 500 határidős 0,4%-kal esett, egyes jelentések szerint a Nasdaq-100 határidős nagyjából 1%-kal. A piac szinte biztosra veszi a Fed kamatemelését, a figyelem Kevin Warsh Fed-elnök sajtótájékoztatójára és a csütörtöki inflációs adatra irányul.",
+     "symbols": [],
+     "title": "Eséssel indultak az amerikai határidős indexek a Fed esti kamatdöntése előtt",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T10:39:19Z",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "source": "Synopsys (SEC 8-K) · Yahoo Finance · Investing.com",
+     "summary": "A chiptervező szoftvereket gyártó Synopsys negyedik negyedéves bevétele 2,612 milliárd dollár lett, ami a saját előrejelzése felső sávja fölött van, rendelésállománya mintegy 14 milliárd dollár. A 2027-es üzleti évre kb. 11,15 milliárd dolláros bevételt vár (sávközép); az Investing.com szerint ez jóval a konszenzus felett van, a részvény mintegy 7%-kal emelkedett.",
+     "symbols": [],
+     "title": "A Synopsys felülmúlta a várakozásokat, és a vártnál magasabb 2027-es előrejelzést adott",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-surges-6-7-strong-214223267.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T11:39:32Z",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "important": true,
+     "source": "Melrose közlemény · Reuters · Investing.com · City A.M.",
+     "summary": "A GKN Aerospace-t birtokló brit Melrose Industries közölte, hogy az Advent International és a Bain Capital vezette konzorcium részvényenként 700 penny készpénzt és legfeljebb 5,4 penny osztalékot kínál, ami kb. 8,79 milliárd fontra értékeli a céget, 31,3%-os prémiummal a keddi záróárhoz képest. Az igazgatótanács hajlik az ajánlat támogatására, ha végleges ajánlat érkezik; a konzorciumnak január 6-ig kell döntenie. A részvény több mint 20%-kal ugrott Londonban.",
+     "symbols": [],
+     "title": "8,8 milliárd fontos felvásárlási ajánlatot kapott a Melrose az Advent és a Bain Capital konzorciumától",
+     "url": "https://www.cityam.com/melrose-receives-8-8bn-takeover-bid-from-private-equity-firms/",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T11:39:32Z",
+     "category": "Jegybankok",
+     "impact": "semleges",
+     "source": "Reuters · Bloomberg · Investing.com",
+     "summary": "Christine Lagarde EKB-elnök a Financial Times rendezvényén azt mondta, hogy az iráni háború óta végrehajtott mérsékelt kamatemelések jó helyzetbe hozták a jegybankot az infláció 2%-ra szorításához (Bloomberg). Közölte azt is, hogy a digitális euróban tartható összeg személyenként kb. 3000 euróra lesz korlátozva, hogy a bankok ne veszítsenek betéteket (Reuters). A piac a december 17-i ülésen 25 bázispontos emelést vár.",
+     "symbols": [],
+     "title": "Lagarde: az EKB jó helyzetben van a kamatok terén, a digitális euró számlák 3000 eurónál lesznek maximálva",
+     "url": "https://www.investing.com/news/stock-market-news/ecb-caps-digital-euro-accounts-at-3000-euros-per-person-93CH-5075778",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T11:39:32Z",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "source": "Benzinga · Investing.com · Chartmill",
+     "summary": "A drónokat gyártó amerikai védelmi cég második negyedéves korrigált EPS-e 0,89 dollár lett (várakozás: 0,39), bevétele 549,5 millió dollár (várakozás: 509,7 millió). A 2027-es pénzügyi évre 2,175–2,275 milliárd dolláros bevételt és 3,50–3,82 dolláros korrigált EPS-t vár, a lekötött rendelésállomány rekord 2 milliárd dollár. A részvény a nyitás előtti kereskedésben kb. 14%-kal emelkedett.",
+     "symbols": [],
+     "title": "Az AeroVironment felülmúlta a várakozásokat és emelte éves előrejelzését, 14%-kal ugrott a részvény",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-aerovironment-q2-2027-beats-estimates-shares-jump-93CH-5074972",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T11:39:32Z",
+     "category": "Magyarország",
+     "impact": "pozitív",
+     "source": "Privátbankár · Világgazdaság",
+     "summary": "A Budapesti Értéktőzsdén az OTP árfolyama 3,53%-kal, 40 800 forintra emelkedett, a Richter kb. 2%-kal drágult. A BUX 11:30-kor 145 255 ponton állt, mintegy 1,85%-kal a keddi zárás felett, a délelőtti forgalom meghaladta a 10 milliárd forintot.",
+     "symbols": [],
+     "title": "Délelőtt 3,5%-kal erősödött az OTP, közel 2%-kal emelkedett a BUX",
+     "url": "https://privatbankar.hu/cikkek/reszveny/meg-az-elso-felidoben-osszedobtak-pesten-tobb-mint-10-milliard-forintot.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T12:39:42Z",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "Cboe és Ondo közös közleménye (PR Newswire) · Bloomberg",
+     "summary": "A Cboe Global Markets és az Ondo Finance szándéknyilatkozatot írt alá: megvizsgálják a Cboe-n jegyzett ETF-ek és részvények tokenizált változatainak elérhetővé tételét az USA-n kívüli befektetők számára, valamint egy amerikai tokenizált részvénypiac lehetőségét. Bevezetési ütemtervet nem közöltek; a Cboe csak a kibocsátók engedélyével lépne.",
+     "symbols": [
+      "ONDO"
+     ],
+     "title": "A Cboe és az Ondo Finance együttműködik a tokenizált részvények és ETF-ek terén",
+     "url": "https://www.prnewswire.com/news-releases/cboe-and-ondo-finance-to-explore-expanding-global-access-to-tokenized-securities-302961674.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T12:39:42Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "source": "Bloomberg",
+     "summary": "A Bloomberg szerint a Morgan Stanley hordónként 5 dollárral mérsékelte az első negyedévre vonatkozó Brent-előrejelzését, mert 2027-ben a globális olajpiac várhatóan visszatér a túlkínálathoz. A részletes számokat egyelőre csak a Bloomberg közölte.",
+     "symbols": [
+      "XDW0"
+     ],
+     "title": "A Morgan Stanley csökkentette Brent-előrejelzését a 2027-re várt túlkínálat miatt",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/morgan-stanley-cuts-brent-crude-forecast-as-2027-surplus-looms",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T12:39:42Z",
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "source": "Bloomberg",
+     "summary": "A Bloomberg értesülése szerint a francia pénzügyminiszter 2026-ra 0,2%-os, 2027-re 0,5%-os gazdasági növekedéssel számol, és további megtakarításokat tart szükségesnek. Szeptemberben még 0,5%, illetve 1% volt a hivatalos előrejelzés.",
+     "symbols": [],
+     "title": "Franciaország rontotta növekedési előrejelzését, további megtakarításokat sürget",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/french-government-cuts-gdp-forecasts-says-more-savings-needed",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T12:39:42Z",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "source": "Bloomberg",
+     "summary": "A Bloomberg beszámolója szerint az ASML arra figyelmeztetett, hogy a chipgyártó berendezések Kínába irányuló exportjának amerikai korlátozása szélesebb, továbbgyűrűző hatással lesz az iparágra. A holland cég részvénye már a délelőtti nyitáskor esett.",
+     "symbols": [],
+     "title": "Az ASML szerint az amerikai exportkorlátozások az egész chipiparra kihatnak",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/asml-warns-chip-industry-to-face-knock-on-effect-from-us-curbs",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T12:39:42Z",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "source": "Bloomberg",
+     "summary": "A Bloomberg szerint a Spotify átszervezés keretében nagyjából 400 munkahelyet, a dolgozói létszám körülbelül 5%-át szünteti meg; ez 2023 óta a legnagyobb leépítése. Más forrás egyelőre nem erősítette meg.",
+     "symbols": [],
+     "title": "A Spotify a munkaerő mintegy 5%-át építi le",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T12:39:42Z",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "source": "Bloomberg",
+     "summary": "A Bloomberg szerint a brit adatközpont-üzemeltető Nscale a súlyosbodó készpénzszűke miatt eláll a júliusban bejelentett, mintegy 1,65 milliárd dolláros Anyscale-üzlettől. A cégek hivatalos megerősítését nem találtuk.",
+     "symbols": [],
+     "title": "Az Nscale értesülések szerint elállt az 1,65 milliárd dolláros Anyscale-felvásárlástól",
+     "url": "https://bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T12:39:42Z",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "source": "Reuters (Lufkin Daily News átvétel)",
+     "summary": "A Reuters szerint a Volkswagen részvénye mintegy 1%-kal emelkedett, miután a cég nagyjából 3,5 milliárd eurós költséget jelzett a gyorsított leépítések miatt, amelyek Németországban mintegy 15 ezer dolgozót érintenek. A Deutsche Bank elemzői szerint a szerkezetátalakítás legdrágább része lezárult.",
+     "symbols": [],
+     "title": "Emelkedett a Volkswagen, a cég elszámolta a gyorsított leépítések költségeit",
+     "url": "https://lufkindailynews.com/news_reuters/business/volkswagen-shares-gain-after-group-flags-3-8-billion-job-cut-costs/article_d36ae067-5d7b-540c-90e8-1bee4129efb2.html",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T13:39:06Z",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "source": "Reuters · The Next Web",
+     "summary": "Az EU Törvényszéke elutasította a Meta keresetét, és jogszerűnek mondta ki az Európai Adatvédelmi Testület 2023-as döntését, amely korlátozza, hogyan használhatja a cég a felhasználói adatokat személyre szabott hirdetésekhez. A bíróság szerint a hirdetések személyre szabása nem szerződéses szükségszerűség. A Meta jogi kérdésekben még az Európai Bírósághoz fordulhat.",
+     "symbols": [],
+     "title": "A Meta elvesztette az uniós bírósági pert a célzott hirdetéseket korlátozó döntés ellen",
+     "url": "https://live.euronext.com/en/financial-news/meta-loses-court-fight-against-eu-ban-targeted-advertising",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T13:39:06Z",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "source": "Reuters · MacRumors",
+     "summary": "Az Apple az EU Törvényszéke előtt „megdöbbentőnek és példátlannak” nevezte az Európai Bizottság 2024-es versenyjogi bírságát, amelyben a 40 millió eurós alapbírsághoz először adtak 1,8 milliárd eurós elrettentő pótlékot. A cég szerint a Bizottság nem bizonyította a fogyasztói kárt; a Bizottság és a Spotify a bírság mellett érvelt. Ítélet később várható.",
+     "symbols": [],
+     "title": "Az Apple bíróságon támadta meg az 1,84 milliárd eurós uniós bírságot a Spotify-ügyben",
+     "url": "https://www.marketscreener.com/news/apple-challenges-astonishing-unprecedented-2-billion-eu-fine-in-spotify-case-ce7850dad08efe2d",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T13:39:06Z",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "source": "Reuters · CNBC",
+     "summary": "A Boeing szerdán kezdi kiküldeni az elbocsátási értesítőket a novemberben bejelentett, mintegy 2500 fős leépítés keretében a polgári repülőgépgyártó részlegnél. Elemzők szerint a leépítés lassíthatja a 737 MAX gyártásának felfuttatását, amelyet a rentoni szárny- és a wichitai törzsgyártás szűk keresztmetszetei már most is visszafognak.",
+     "symbols": [],
+     "title": "A Boeing kiküldi az elbocsátási értesítőket, miközben akadozik a 737-es gyártás",
+     "url": "https://live.euronext.com/en/financial-news/boeing-prepares-issue-layoff-notices-amid-737-production-problems",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T13:39:06Z",
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "source": "Reuters · CBS News",
+     "summary": "Az amerikai képviselőház szerdán szavaz arról az átmeneti költségvetésről, amely március 19-ig hosszabbítaná meg a péntek éjfélkor lejáró finanszírozást. A szenátus saját, tágabb csomagot készít, ezért a Reuters szerint kérdéses, hogy a két ház időben megegyezik-e.",
+     "symbols": [],
+     "title": "Szerdán szavaz a képviselőház a kormányzati leállás elkerüléséről, a szenátus más utat követ",
+     "url": "https://www.usnews.com/news/politics/articles/2026-12-08/us-house-tees-up-wednesday-vote-to-extend-government-funding-and-avert-shutdown",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T14:39:42Z",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Cointelegraph",
+     "summary": "A SoSoValue adatai szerint az amerikai spot bitcoin-ETF-ekbe hétfőn és kedden összesen mintegy 632 millió dollár áramlott be, miután az előző hat hétben nagyjából 7,8 milliárd dollár távozott. A beáramlás zömét a Fidelity FBTC alapja hozta, a BlackRock IBIT-ből hétfőn még kiáramlás volt. Közben a bitcoin a hétvégi 41 ezer dollár körüli mélypontról 48 ezer dollár fölé kapaszkodott.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "Hat hét kiáramlás után 632 millió dollár érkezett a bitcoin-ETF-ekbe",
+     "url": "https://beincrypto.com/bitcoin-etf-comeback-tax-calendar/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T14:39:42Z",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "source": "Cointelegraph · FXStreet (Token Terminal-adatok)",
+     "summary": "A Token Terminal adatai szerint a Hyperliquid a december 6-ával zárult héten rekordnak számító 39 millió dollár díjat szedett be, a forgalom pedig 107,3 milliárd dollárral szintén csúcsot ért. A HYPE token ugyanezen a héten mintegy 9,7%-ot esett a szélesebb kriptopiaci eladási hullámban.",
+     "symbols": [
+      "HYPE"
+     ],
+     "title": "Rekordot döntött a Hyperliquid heti díjbevétele, miközben a HYPE ára esett",
+     "url": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T14:39:42Z",
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "source": "StockTitan · Seeking Alpha",
+     "summary": "Piaci tudósítások szerint a nyitás után az S&P 500 és a Nasdaq nagyjából 0,3%-kal, a Dow mintegy 140 ponttal került lejjebb a ma esti Fed-döntés előtt. A chipcégek gyengébbek voltak a piacnál, az AeroVironment és a Synopsys viszont jó gyorsjelentés után emelkedett.",
+     "symbols": [],
+     "title": "Enyhe eséssel nyitott a Wall Street a Fed-döntés előtt",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T15:39:37Z",
+     "category": "Jegybankok",
+     "impact": "semleges",
+     "source": "Bank of Canada · BNN Bloomberg",
+     "summary": "A kanadai jegybank zsinórban második alkalommal emelt, az irányadó ráta 2,75%-ra nőtt (a betéti ráta 2,70%). Tiff Macklem jegybankelnök szerint a kamat így a semleges sáv közepén áll, a további lépéseket a beérkező adatok határozzák meg. A jegybank szerint a növekedés az év első három negyedévében 2,4% volt, az infláció pedig 2027 nagy részében 3% körül maradhat.",
+     "symbols": [],
+     "title": "A Bank of Canada 25 bázisponttal, 2,75%-ra emelte az irányadó kamatot",
+     "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T15:39:37Z",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "Investing.com · The Motley Fool · TipRanks",
+     "summary": "A Micron árfolyama szerdán mintegy 8%-kal, 720 dollár körülre emelkedett, miután lejárt a CHIPS-törvényes támogatáshoz kapcsolódó kétéves korlátozás a saját részvények visszavásárlására. A cég igazgatósága szerdai hatállyal 35,16 milliárd dollárra emelte a visszavásárlási keretet; hogy a vásárlások már elindultak-e, azt nem erősítették meg. A Micron december 17-én közli negyedéves eredményét.",
+     "symbols": [
+      "MU"
+     ],
+     "title": "Mintegy 8%-kal emelkedett a Micron, miután lejárt a visszavásárlási korlátozás",
+     "url": "https://www.fool.com/investing/2026/12/09/why-micron-stock-suddenly-popped-today/",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T15:39:37Z",
+     "category": "Magyarország",
+     "impact": "pozitív",
+     "source": "Bloomberg · Portfolio · HVG",
+     "summary": "A Bloomberg értesülése szerint az OTP november elején egyeztetett az orosz jegybankkal arról, hogy orosz leánybankja nyereségének mintegy negyedét rendszeresen hazautalhassa, ami évi nagyjából 100 milliárd forintot jelenthet. Az OTP nem kommentálta a hírt, az orosz jegybank nem válaszolt. Az OTP részvényei szerdán 3% fölötti emelkedéssel reagáltak.",
+     "symbols": [],
+     "title": "Bloomberg: az OTP az orosz nyeresége negyedének rendszeres hazahozataláról tárgyalt az orosz jegybankkal",
+     "url": "https://www.portfolio.hu/bank/20261209/az-orosz-jegybankkal-egyezkedik-az-otp-megsem-lesz-kivonulas-882468",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T16:39:10Z",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "source": "Investing.com · Yahoo Finance",
+     "summary": "Jeremy Barnum pénzügyi igazgató a Goldman Sachs pénzügyi konferenciáján azt mondta, a bank 2027-ben mintegy 107 milliárd dolláros nettó kamatbevételre számít (a piaci üzletág nélkül), ahogy októberben is. A költségvárakozást viszont az októberi kb. 114 milliárdról 116–117 milliárd dollárra emelték. A negyedik negyedévben a befektetési banki díjak alacsony kétszámjegyű, a kereskedési bevételek magas egyszámjegyű növekedését várják éves alapon.",
+     "symbols": [
+      "JPM"
+     ],
+     "title": "A JPMorgan 116–117 milliárd dollárra emelte 2027-es költségvárakozását, a kamatbevételi célt megtartotta",
+     "url": "https://www.investing.com/news/transcripts/jpmorgan-at-goldman-sachs-conference-steady-outlook-rising-costs-93CH-5076937",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T16:39:10Z",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "Yahoo Finance · CoinDesk",
+     "summary": "A bitcoin szerda délután átlépte az 50 ezer dolláros szintet, miután a hét elején a 2022 júniusa óta legnagyobb heti esését szenvedte el. A piac teljesen beárazta a Fed ma esti 25 bázispontos kamatemelését, a figyelem a 2027-es kamatpályára irányul.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "50 ezer dollár fölé emelkedett a bitcoin a Fed-döntés előtt",
+     "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T16:39:10Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "source": "OilPrice.com · Business Upturn",
+     "summary": "Az amerikai energiaügyi információs hivatal (EIA) adatai szerint a december 4-ével zárult héten 2,4 millió hordóval, 424,6 millió hordóra nőttek a kereskedelmi kőolajkészletek, ami kb. 1%-kal marad el az ötéves átlagtól. Az API előző napi becslése 2,23 millió hordós növekedést mutatott. A Brent határidős ára az adat után lefelé fordult.",
+     "symbols": [],
+     "title": "EIA: 2,4 millió hordóval nőttek az amerikai kereskedelmi olajkészletek",
+     "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventories-Climb-Again.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T17:58:00Z",
+     "category": "Globális piacok",
+     "impact": "pozitív",
+     "source": "Reuters · MLQ.ai · Ideal Investisseur",
+     "summary": "A STOXX 600 0,48%-kal, 656,36 ponton zárt szerdán a Fed esti döntése előtt, a DAX 0,94%-kal, a CAC 40 0,90%-kal, az FTSE 100 0,30%-kal emelkedett. A Melrose a 8,8 milliárd fontos Advent–Bain ajánlat nyomán mintegy 22%-kal drágult (a Reuters 23,4%-ot írt), a Nexans viszont 20,5%-ot esett, miután bejelentette, hogy 4,4 milliárd dollárért megveszi a mexikói ViaKable-t, részben tőkeemelésből finanszírozva.",
+     "symbols": [],
+     "title": "Emelkedéssel zártak az európai tőzsdék: a Melrose 22%-ot ugrott, a Nexans 20%-ot zuhant",
+     "url": "https://mlq.ai/news/melrose-closes-up-22-on-bid-nexans-down-20-as-europe-gains-before-fed/",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T17:58:00Z",
+     "category": "Magyarország",
+     "impact": "pozitív",
+     "source": "Tőzsdefórum · Tőzsdehírek.hu",
+     "summary": "A Tőzsdefórum szerint a BUX szerdán 2,92%-kal, 146 781,08 ponton zárt. Az OTP jelentősen erősödött, a Richter új csúcson fejezte be a napot, a Mol délután emelkedésbe fordult, a Magyar Telekom kissé gyengült. A részvénypiaci forgalom 39,8 milliárd forint volt (Tőzsdehírek.hu).",
+     "symbols": [],
+     "title": "Közel 3%-kal emelkedett a BUX, az OTP szárnyalt, a Richter új rekordon zárt",
+     "url": "https://tozsdeforum.hu/bet/premium/tozsdezaras-december-9-a-bux-es-az-otp-szarnyalt-ma-a-richter-uj-rekordon-zart/",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T17:58:00Z",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "source": "Yahoo Finance · Investing.com · Motley Fool",
+     "summary": "A Chewy harmadik negyedéves árbevétele 8,3%-kal, 3,38 milliárd dollárra nőtt (a konszenzus 3,34 milliárd volt), a korrigált EPS 0,39 dollár lett. A cég 13,56–13,59 milliárd dollárra szűkítette és emelte éves árbevétel-előrejelzését, és 1,25 milliárd dollárral bővítette részvény-visszavásárlási keretét. A részvény napközben 20–30%-kal emelkedett.",
+     "symbols": [],
+     "title": "Szárnyal a Chewy a vártnál jobb negyedéves eredmény és 1,25 milliárd dolláros visszavásárlás után",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-stock-jumps-q3-earnings-124001759.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T17:58:00Z",
+     "category": "Jegybankok",
+     "impact": "negatív",
+     "source": "Reuters · FXStreet · Yahoo Finance",
+     "summary": "A Reuters december 7–9. között megkérdezett 73 közgazdásza egyöntetűen arra számít, hogy az EKB december 17-én 25 bázisponttal, 2,75%-ra emeli a betéti rátát. A válaszadók kis többsége (38 fő) 2027 első negyedévében, valószínűleg márciusban, egy újabb emelést is vár 3,00%-ra; az eurózóna inflációját erre és a következő negyedévre átlagosan 3,8%-ra becsülik.",
+     "symbols": [],
+     "title": "Reuters-felmérés: a közgazdászok egyhangúlag 2,75%-ra várják az EKB kamatemelését jövő héten",
+     "url": "https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T17:58:00Z",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "source": "CNBC · Semafor",
+     "summary": "A Semafor névtelen forrásokra hivatkozó értesülése szerint az Nvidia azt mérlegeli, hogy a mai határidő után újra elhalasztja a harmadik negyedéves 10-Q jelentés benyújtását, mert még a Megaspeedhez kötött bevételekkel és más pénzügyi kockázatokkal kapcsolatos kérdéseket tisztáz. A CNBC szerint a részvény 0,8%-kal esett a hírre. A cég nem erősítette meg az értesülést.",
+     "symbols": [],
+     "title": "Semafor: az Nvidia fontolgatja, hogy ismét elhalasztja negyedéves 10-Q jelentését",
+     "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T17:58:00Z",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "source": "CNBC",
+     "summary": "A CNBC szerint a Google Gemini „minis” néven virtuális munkatársként működő AI-ügynököket indít, hogy behozza lemaradását a vállalati AI-ügynökök terén. Az ügynökök a Microsoft 365-ben és a Slackben is működnek, és a Google saját modelljei mellett az OpenAI és az Anthropic modelljeit is támogatják. Más forrásban egyelőre nem találtunk megerősítést.",
+     "symbols": [],
+     "title": "A Google „minis” nevű Gemini AI-ügynökökkel lép az MI-munkatársak piacára",
+     "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T18:39:31Z",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "source": "Forbes · Yahoo Finance · Európai Bizottság",
+     "summary": "A Microsoft árfolyama szerdán délután nagyjából 4%-kal, 458 dollár körülire esett, a szoftvercégek részvényeinek széles körű esésével együtt. A nyomást növeli, hogy az Európai Bizottság kedden az Azure-t a digitális piacokról szóló rendelet (DMA) szerinti kapuőrré minősítette; a Microsoft szerint a döntés torzítja a versenyt, mert a Google Cloud kimaradt.",
+     "symbols": [],
+     "title": "Mintegy 4%-kal esett a Microsoft, a szoftverpapírok lefelé húzták a piacot",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-falls-4-software-stocks-181710660.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T18:39:31Z",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "source": "Investing.com",
+     "summary": "Az Adobe részvénye szerdán délelőtt mintegy 4,5%-kal, 210 dollár környékére esett, miközben a tágabb piac emelkedett. Az Investing.com szerint a befektetők a zárás után érkező negyedéves jelentés előtt csökkentették kitettségüket; a Morgan Stanley eladási, a TD Cowen tartási ajánlást tart fenn, a piac pedig az új vezérigazgató, Anil Chakravarthy első 2027-es előrejelzésére vár. A konszenzus 6,33 dolláros EPS-t és 6,83 milliárd dolláros bevételt vár.",
+     "symbols": [],
+     "title": "Közel 5%-ot esett az Adobe a ma esti gyorsjelentés előtt",
+     "url": "https://investing.com/news/stock-market-news/why-is-adobe-stock-sliding-today-93CH-5076896",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T18:39:31Z",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "CoinDesk · Ondo Finance",
+     "summary": "Az Ondo Finance közölte, hogy tokenizált befektetési portfólióiban (Ondo Intelligent Portfolios) a kezelt vagyon kevesebb mint 10 héttel az indulás után meghaladta a 100 millió dollárt. A CoinDesk szerint az ONDO token közel 4%-kal drágult a hír nyomán.",
+     "symbols": [
+      "ONDO"
+     ],
+     "title": "Közel 4%-kal emelkedett az ONDO: 100 millió dollár fölé nőttek az Ondo tokenizált portfóliói",
+     "url": "https://ondo.finance/blog/intelligent-portfolios-cross-tvl-milestone",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T18:39:31Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "source": "Reuters (névtelen források) via duke.fm",
+     "summary": "A Reuters három névtelen forrásra hivatkozó exkluzív értesülése szerint a Shell olyan vevőnek adná el a leállított Convent (Louisiana) finomító többségi részesedését, amely újraindítaná az üzemet. A Shell csak annyit közölt, hogy továbbra is vizsgálja a telephely jövőjére vonatkozó lehetőségeket; megállapodásról nincs hír.",
+     "symbols": [],
+     "title": "Reuters: a Shell eladná leállított louisianai finomítójának többségi részesedését",
+     "url": "https://duke.fm/2026/12/09/exclusive-shell-in-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say/",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T19:39:26Z",
+     "category": "Jegybankok",
+     "impact": "negatív",
+     "important": true,
+     "source": "CNBC · Yahoo Finance · CBS News",
+     "summary": "A Federal Reserve idei utolsó ülésén egyhangú döntéssel negyed százalékponttal, 4,00–4,25%-os célsávra emelte az irányadó kamatot; ez a második emelés szeptember óta. A frissített kamatpálya (dot plot) mediánja 2027-re még legalább két emelést mutat, a szeptemberi előrejelzés még változatlan kamatot jelzett. A döntés Donald Trump alacsonyabb kamatokat sürgető nyomása ellenére született; a sajtótájékoztatót Kevin Warsh elnök tartja.",
+     "symbols": [],
+     "title": "A Fed 25 bázisponttal, 4,00–4,25%-ra emelte a kamatot, és 2027-re további két emelést jelez",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T19:39:26Z",
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "source": "CNBC · Yahoo Finance · FXStreet",
+     "summary": "A Fed-döntés után lefelé fordultak az amerikai indexek: a CNBC szerint a Dow mintegy 470 ponttal (0,9%-kal), a Yahoo Finance szerint az S&P 500 és a Nasdaq 0,7–0,9%-kal esett. A döntés után a kétéves Treasury-hozam és a dollár emelkedett. A záróértékek még nem véglegesek.",
+     "symbols": [],
+     "title": "Esett a Wall Street, miután a Fed emelt és további kamatemeléseket jelzett",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T19:39:26Z",
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "source": "CoinDesk · Yahoo Finance",
+     "summary": "A bitcoin, amely a döntés előtt visszakapaszkodott 50 ezer dollár fölé, a Fed kamatemelése és a 2027-re jelzett további emelések hatására ismét a 2024 óta nem látott 50 ezer dolláros szint alá esett. A kriptopiac a részvénypiaccal együtt reagált a vártnál szigorúbb hangvételre.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "Ismét 50 ezer dollár alá csúszott a bitcoin a Fed kamatemelése után",
+     "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T19:39:26Z",
+     "category": "Magyarország",
+     "impact": "negatív",
+     "source": "Portfolio",
+     "summary": "A Portfolio szerint a forint a délutáni erősödés után a Fed kamatemelését követően ismét gyengülni kezdett az euróval és a dollárral szemben; kora este az euró 367,25 forint körül állt, a napi csúcs 368,85 volt. A döntés utáni pontos szinteket egyelőre csak ez a forrás közölte.",
+     "symbols": [],
+     "title": "Gyengülni kezdett a forint a Fed kamatdöntése után",
+     "url": "https://www.portfolio.hu/deviza/20261209/gyengulni-kezdett-a-forint-a-fed-kamatdontes-utan-882394",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-09T19:39:26Z",
+     "category": "Globális piacok",
+     "impact": "pozitív",
+     "source": "The Hill · Yahoo News",
+     "summary": "Az amerikai képviselőház a The Hill szerint 344–74 arányban, kétpárti támogatással megszavazta azt az áthidaló finanszírozási törvényt, amely március 19-ig biztosítaná a kormányzat működését; a jelenlegi finanszírozás péntek éjfélkor jár le. A javaslat most a szenátushoz kerül, ahol egy eltérő, nagyobb csomagot tárgyalnak, és egy eljárási lépést elhalasztottak.",
+     "symbols": [],
+     "title": "Elfogadta a képviselőház az átmeneti költségvetést, amely március 19-ig finanszírozná a szövetségi kormányt",
+     "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T19:39:26Z",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "source": "Nu Skin (SEC 8-K) · MarketScreener",
+     "summary": "A Nu Skin Enterprises végleges megállapodást kötött arról, hogy a Sandlot Partners vezette, az alapítókat is magában foglaló befektetői csoport részvényenként 5,30 dollár készpénzért megvásárolja; ez 46,8%-os prémium a keddi záróárhoz képest, a vállalatérték mintegy 320 millió dollár. A részvény szerdán reggel 42%-kal emelkedett.",
+     "symbols": [],
+     "title": "A Sandlot Partners vezette befektetői csoport felvásárolja a Nu Skint, 42%-ot ugrott a részvény",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001021561/000114036126047473/ef20087430_ex99-1.htm",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T20:39:26Z",
+     "category": "Jegybankok",
+     "impact": "negatív",
+     "source": "CBS News · CNBC",
+     "summary": "Kevin Warsh Fed-elnök a kamatemelés utáni sajtótájékoztatón azt mondta, hogy az infláció túl magas maradt, ugyanakkor a CNBC összefoglalója szerint nem romlik tovább. Hangsúlyozta, hogy a jegybank döntése független Trump elnök kamatcsökkentést sürgető nyomásától. A Fed 2027-re legalább két további emelést jelez, eggyel többet, mint szeptemberben.",
+     "symbols": [],
+     "title": "Warsh: az infláció továbbra is túl magas, a Fed döntése független Trump nyomásától",
+     "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T20:39:26Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "source": "MINING.COM · Forbes",
+     "summary": "Az arany a Fed kamatemelése után visszaesett a döntés előtti, közel 3800 dolláros szintről, a jelentések szerint 3740 dollár körülre. A Saxo Bank elemzője, Ole Hansen „héjának” nevezte a Fed üzenetét, mivel a döntéshozók 2027-re további 50 bázispontnyi emelést jeleznek.",
+     "symbols": [],
+     "title": "Esett az arany, miután a Fed 2027-re további kamatemeléseket jelzett",
+     "url": "https://mining.com/web/gold-price-slips-as-fed-signals-more-rate-hikes-ahead-in-2027",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-09T20:39:26Z",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "source": "The Daily Telegraph (ReadManUtd, Football365 alapján)",
+     "summary": "A The Daily Telegraph értesülése szerint meg nem nevezett szaúdi felek előzetes tárgyalásokat folytattak a Manchester United vezetésével a klub esetleges megvásárlásáról; a klub értékét a tárgyalásokon 6,16–7,7 milliárd fontra tették. Hivatalos megerősítés nincs, és több tudósító kétségbe vonja, hogy a Glazer család valóban eladná a klubot.",
+     "symbols": [],
+     "title": "Telegraph: szaúdi érdeklődők előzetes tárgyalásokat folytattak a Manchester Uniteddel",
+     "url": "https://readmanutd.com/2026/12/09/manchester-united-takeover-saudi-parties-reportedly-hold-preliminary-talks-with/",
+     "verified": false
     }
    ],
    "markets": [
     {
-     "change": "",
+     "change": "+25 bp",
      "group": "Kamat",
      "name": "Fed célsáv",
-     "note": "Október 28-án változatlan; következő döntés: ma, december 9., 20:00 (a piac 25 bp emelést áraz)",
-     "value": "3,75–4,00%"
+     "note": "December 9-én 25 bp-es emelés (egyhangú); a kamatpálya 2027-re két további emelést jelez",
+     "value": "4,00–4,25%"
     },
     {
      "change": "",
@@ -586,8 +1203,8 @@
      "value": "5,50%"
     }
    ],
-   "summary": "Kedden emelkedéssel zártak az amerikai indexek (S&P 500 +0,5%, Nasdaq +0,8%), az Nvidia azonban ötödik napja esett, miután az igazságügyi minisztérium újabb vádat emelt a Megaspeed-féle chipcsempészési ügyben. A Samsung bejelentette eddigi legnagyobb felvásárlását: 14,5 milliárd dollárért veszi meg a Modexus Solutionst. Az olaj 1%-kal drágult a Hormuzi-szorosban aknára futott tankerek miatt, az európai gázár 5,5%-ot ugrott. Kínában 0,6%-ra lassult az infláció. Ma este 20:00-kor jön a Fed döntése, a piac 25 bázispontos emelést vár; a kanadai jegybank is emelhet.",
-   "updatedAt": "2026-12-09T06:50:03Z",
+   "summary": "A Fed idei utolsó ülésén egyhangúlag 25 bázisponttal, 4,00–4,25%-ra emelte az irányadó kamatot, és a kamatpálya 2027-re még két emelést jelez; a döntés után estek az amerikai indexek, erősödött a dollár, a bitcoin ismét 50 ezer dollár alá csúszott, a forint gyengülni kezdett. Korábban a Bank of Canada is 2,75%-ra emelt. A Samsung 14,5 milliárd dollárért veszi meg a Modexus Solutionst, a Micron mintegy 8–10%-kal emelkedett a visszavásárlási ablak megnyílásával. Az olaj a Hormuzi-szorosban aknára futott tankerek miatt drágult. A BUX közel 3%-kal emelkedett, a Richter rekordon zárt. Este jön az Adobe és a Broadcom gyorsjelentése.",
+   "updatedAt": "2026-12-09T20:39:26Z",
    "watchlist": []
   },
   {
@@ -42360,14 +42977,14 @@
    "id": "2026-12-09-cn-cpi"
   },
   {
-   "actual": "",
+   "actual": "2,75% (+25 bp)",
    "country": "Kanada",
    "date": "2026-12-09",
    "event": "Bank of Canada kamatdöntés",
    "forecast": "",
    "importance": 2,
-   "note": "A tanácskozás összefoglalója dec. 23-án.",
-   "previous": "",
+   "note": "Zsinórban második emelés; betéti ráta 2,70%. Következő döntés: 2027. jan. 27. A tanácskozás összefoglalója dec. 23-án.",
+   "previous": "2,50%",
    "source": "Bank of Canada",
    "symbols": [],
    "time": "15:45",
@@ -42376,7 +42993,7 @@
    "id": "2026-12-09-ca-boc"
   },
   {
-   "actual": "",
+   "actual": "Elhangzott: 2027-es nettó kamatbevétel ~107 Mrd $ (változatlan); 2027-es költségvárakozás 116–117 Mrd $-ra emelve (korábban ~114 Mrd $)",
    "country": "USA",
    "date": "2026-12-09",
    "event": "JPMorgan pénzügyi igazgató (Barnum) – Goldman Sachs Financial Services Conference",
@@ -42394,13 +43011,13 @@
    "id": "2026-12-09-us-jpm-gs-conf"
   },
   {
-   "actual": "",
+   "actual": "4,00–4,25% (+25 bp)",
    "country": "US",
    "date": "2026-12-09",
    "event": "Fed kamatdöntés (FOMC) + gazdasági előrejelzések",
    "forecast": "",
    "importance": 3,
-   "note": "Kétnapos ülés: dec. 8–9.",
+   "note": "Kétnapos ülés: dec. 8–9. Egyhangú döntés; a kamatpálya 2027-re két további emelést jelez (CNBC, CBS News).",
    "previous": "",
    "source": "Federal Reserve",
    "time": "20:00",
