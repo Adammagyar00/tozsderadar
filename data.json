@@ -1,6 +1,491 @@
 {
- "builtAt": "2026-12-11T20:55:45Z",
+ "builtAt": "2026-12-12T09:55:34Z",
  "digests": [
+  {
+   "calendar": [
+    {
+     "date": "dec. 14.",
+     "event": "Oracle gyorsjelentés; G20-csúcs Miamiban"
+    },
+    {
+     "date": "dec. 15.",
+     "event": "MNB kamatdöntés; USA PPI; német ZEW"
+    },
+    {
+     "date": "dec. 16.",
+     "event": "USA kiskereskedelem; brit CPI; eurózóna BMI"
+    },
+    {
+     "date": "dec. 17.",
+     "event": "EKB és BoE kamatdöntés; Micron gyorsjelentés"
+    },
+    {
+     "date": "dec. 18.",
+     "event": "BoJ kamatdöntés"
+    },
+    {
+     "date": "dec. 21.",
+     "event": "Nasdaq-100 átsúlyozás életbe lép"
+    }
+   ],
+   "date": "2026-12-12",
+   "generatedAt": "2026-12-12T06:40:10Z",
+   "headline": "Elkerülte a leállást az amerikai kormány, pénteken visszapattantak a tech-részvények, a Nasdaq-100-ba bekerül az Anthropic",
+   "items": [
+    {
+     "category": "Globális piacok",
+     "impact": "pozitív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters · Washington Times",
+     "summary": "Az amerikai szenátus péntek este, órákkal az éjféli határidő előtt elfogadta az átmeneti finanszírozási törvényt, amely a szövetségi ügynökségek többségét március 19-ig finanszírozza. A képviselőház már korábban megszavazta, a törvény most Trump elnökhöz kerül aláírásra; az aláírásról szóló hivatalos megerősítést még nem láttunk.",
+     "symbols": [],
+     "title": "Elkerülték a leállást: a szenátus 82–14 arányban elfogadta az áthidaló költségvetést, Trump aláírására vár",
+     "url": "https://www.investing.com/news/economy-news/us-senate-passes-stopgap-bill-to-avert-weekend-government-shutdown-5083099",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters · Yahoo Finance",
+     "summary": "Pénteken a Nasdaq Composite 1,09%-kal 23 587,96 pontra, az S&P 500 0,28%-kal 7066,17 pontra emelkedett, a Dow 0,31%-kal 48 993,88 pontra esett; a félvezetőindex 4,2%-ot ugrott a csütörtöki 4,7%-os esés után. Heti szinten az S&P 500 kb. 3,2%-ot, a Nasdaq 2,5%-ot, a Dow 3,5%-ot veszített. A Brent 6%-os zuhanása miatt az energiaszektor 4,9%-kal esett, a légitársaságok szárnyaltak (United +10,8%), a GameStop 17,6%-ot zuhant.",
+     "symbols": [
+      "VOO",
+      "QQQ",
+      "XDW0"
+     ],
+     "title": "Pihent a tech-eladási hullám: emelkedéssel zárt a Nasdaq és az S&P 500, az energiaszektor 4,9%-ot esett",
+     "url": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "important": true,
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Nasdaq (GlobeNewswire) · Reuters",
+     "summary": "A Nasdaq péntek este bejelentette az index éves átsúlyozását, a változások december 21-én, hétfőn nyitás előtt lépnek életbe. Bekerül az Anthropic (gyorsított felvétellel), a General Motors, a Hilton, a Kimberly-Clark és a Medline; kikerül az Alnylam, a CoreWeave, a DexCom, a Microchip és az Old Dominion Freight Line.",
+     "symbols": [
+      "QQQ"
+     ],
+     "title": "Nasdaq-100 éves felülvizsgálat: bekerül az Anthropic, a GM, a Hilton, a Kimberly-Clark és a Medline, kiesik a CoreWeave",
+     "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "important": true,
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Lilly · CNBC · Reuters",
+     "summary": "Az amerikai gyógyszerhatóság december 11-én engedélyezte az Eli Lilly napi egyszer szedhető GLP-1 tablettáját (orforglipron) felnőttkori 2-es típusú cukorbetegség kezelésére; a szert eddig csak testsúlycsökkentésre hagyták jóvá. Az engedély az ACHIEVE-program több mint 6000 beteges vizsgálatain alapul, a Novo Nordisk orális szemaglutidjával szemben a Foundayo 1,9 százalékponttal csökkentette az A1C-t (a rivális 1,5-tel).",
+     "symbols": [
+      "LLY"
+     ],
+     "title": "Az FDA jóváhagyta a Lilly Foundayo tablettáját 2-es típusú cukorbetegségre is",
+     "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "Az amerikai kereskedelmi minisztérium pénteken bejelentette, hogy vizsgálja az akkumulátorok és energiatároló rendszerek importját, ami vámok bevezetését alapozhatja meg. A vizsgálat kiterjed az akkumulátorcellákra, anódokra, katódokra, elektrolitokra, inverterekre és más, a hálózatban, elektromos autókban, védelmi rendszerekben használt teljesítményátalakító berendezésekre.",
+     "symbols": [],
+     "title": "Section 232-es nemzetbiztonsági vizsgálatot indított az USA az akkumulátor- és energiatároló-importra",
+     "url": "https://www.investing.com/news/economy-news/us-opens-tariff-probes-into-imported-batteries-storage-systems-5082863",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A Reuters szerint az OpenAI pénteken bemutatta új zászlóshajó-modelljét, amely egy „tartós módban” több mint egy napig dolgozhat egy problémán, és közvetlenül képes hangot és videót feldolgozni. A fejlesztői ár változatlan (millió bemeneti tokenenként 8, kimenetinként 40 dollár); a cég szerint a modell a tesztfutások 29,3%-ában engedélykérés nélkül haladt tovább (az előd 17,4%).",
+     "symbols": [],
+     "title": "Kiadta a GPT-6.3 Astrát az OpenAI: több mint egy napig önállóan dolgozó modell",
+     "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters (Fortune értesülése)",
+     "summary": "A Fortune értesülése szerint az OpenAI a Jony Ive-val fejlesztett fogyasztói eszköz bemutatását 2027-re halasztja a 2026-ra tervezett helyett. Az OpenAI nem kommentálta a halasztást; a cég egy korábbi bírósági beadványban már jelezte, hogy 2027 februárja előtt nem szállít eszközt.",
+     "symbols": [],
+     "title": "Fortune: az OpenAI mégsem mutatja be idén a hardvereszközét",
+     "url": "https://www.investing.com/news/stock-market-news/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune-reports-5083120",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A Lego-családhoz tartozó Kirkbi megvásárolja a Merlin Entertainments fennmaradó 52,5%-át, az eladók között van a Blackstone és a kanadai CPP Investments. Az ügylet értékét nem hozták nyilvánosságra, a lezárás 2027 első félévében várható.",
+     "symbols": [],
+     "title": "A Lego-család teljes egészében megszerzi a Legoland-üzemeltető Merlint",
+     "url": "https://www.investing.com/news/stock-market-news/lego-to-take-full-ownership-of-legoland-madame-tussauds-owner-merlin-5081460",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "Az amerikai tőzsdefelügyelet módosításokat javasolt a 2023-as short-szabályokhoz, miután egy fellebbviteli bíróság szerint nem mérte fel megfelelően azok költségeit. A javaslat szerint a brókereknek csak a lezárt értékpapír-kölcsönzéseket kellene jelenteniük, a FINRA pedig csak összesített adatokat tenne közzé.",
+     "symbols": [],
+     "title": "A SEC enyhítené a GameStop-ügy után bevezetett értékpapír-kölcsönzési jelentési szabályokat",
+     "url": "https://www.investing.com/news/stock-market-news/wall-street-regulator-rolls-out-changes-to-postgamestop-shortselling-disclosure-rules-5082823",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com (WSJ értesülése)",
+     "summary": "A Wall Street Journal értesülése szerint Trump visszatartja a 30 éves amerikai–szaúdi polgári nukleáris együttműködési megállapodás végső jóváhagyását, amíg Szaúd-Arábia diplomáciai kapcsolatot nem létesít Izraellel. A júliusban aláírt megállapodás ezt kifejezetten nem írja elő, a szenátus blokkolási kísérlete pedig elbukott.",
+     "symbols": [],
+     "title": "WSJ: Trump addig nem hagyja jóvá a szaúdi nukleáris megállapodást, amíg Rijád nem rendezi kapcsolatait Izraellel",
+     "url": "https://www.investing.com/news/economy-news/trump-to-delay-saudi-nuclear-deal-over-israel-normalization--wsj-5082982",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "Kijev belvárosában autóbomba ölte meg Szerhij Szircsenko dandártábornokot és három másik embert; Ukrajna orosz terrortámadásnak nevezte. Órákkal később Zaporizzsjában két utasokat szállító buszt ért orosz csapás, legalább 25 ember meghalt.",
+     "symbols": [],
+     "title": "Autóbomba ölt meg egy tábornokot Kijevben, Zaporizzsjában buszokat ért orosz csapás legalább 25 halottal",
+     "url": "https://www.investing.com/news/commodities-news/kyiv-blast-kills-general-ukraine-calls-attack-terrorism-5082272",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A szerdai leállás után szombaton is zárva lesznek Iránban a közintézmények és iskolák, hogy csökkentsék az energiafelhasználást és lassítsák az influenza terjedését. A kormányszóvivő szerint a 20%-os energiafogyasztás-csökkentés szükséges az ellátási zavarok elkerüléséhez; a gázhiányt a feldolgozóüzemek háborús sérülései és a szankciók okozzák.",
+     "symbols": [],
+     "title": "Irán szombaton ismét bezárja a közintézményeket a gázhiány és az influenzajárvány miatt",
+     "url": "https://www.investing.com/news/commodities-news/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread-5082567",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "Az amerikai vevők által fizetett Midwest-felár fontonként 90 centre (kb. 1984 dollár/tonna) esett, ami egy hónap alatt 18%-os csökkenés. A kereskedők arra számítanak, hogy Trump megfelezi vagy eltörli a kanadai alumíniumra kivetett 50%-os vámot; Kanada adta az év első tíz hónapjában az amerikai alumíniumimport 57%-át.",
+     "symbols": [],
+     "title": "Egy év mélypontjára esett az amerikai alumíniumfelár: a piac a kanadai vámok enyhítésére fogad",
+     "url": "https://www.investing.com/news/commodities-news/bets-on-trump-tariff-uturn-slash-cost-of-aluminium-for-us-buyers-5082110",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A texasi hálózatüzemeltető felmérése szerint a fejlesztők 184,3 GW-os együttes csúcsigényt jeleznek, szemben a 91,1 GW-os eddigi rekorddal. A felmért 429 létesítményből 234-et talált életképesnek, a fejlesztők mintegy 4 ezer milliárd dolláros beruházást terveznek.",
+     "symbols": [],
+     "title": "ERCOT: 2032-re akár háromszorosára nőhet Texas áramigénye az adatközpontok miatt",
+     "url": "https://www.investing.com/news/commodities-news/texas-power-demand-could-triple-over-next-8-years-on-data-center-boom-grid-operator-says-5082202",
+     "verified": true
+    },
+    {
+     "category": "Jegybankok",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "A Bank of America elemzői szerint a BoE 4,0%-ról 4,25%-ra emelheti az alapkamatot, 5–4-es szavazati aránnyal, de 6–3 is elképzelhető. A bank 2027 márciusára további emelést vár 4,50%-ra.",
+     "symbols": [],
+     "title": "BofA: jövő héten 25 bázispontos emelést várnak a Bank of Englandtől, de szoros lesz a szavazás",
+     "url": "https://www.investing.com/news/economic-indicators/will-the-boe-hike-rates-next-week-heres-what-bofa-expects-5081464",
+     "verified": true
+    },
+    {
+     "category": "Jegybankok",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "A Bank of England regionális képviselőinek decemberi összefoglalója szerint a magánszektor kibocsátása kissé gyorsult, de szerény és egyenetlen maradt. Az idei átlagos béremelés 3,6%, 2027 elejére 3,2–3,6% várható; az élelmiszer-infláció 2027 közepére kb. 5%-ra gyorsulhat.",
+     "symbols": [],
+     "title": "BoE regionális felmérés: szerény brit növekedés, tartósan magas infláció",
+     "url": "https://www.investing.com/news/economic-indicators/bank-of-england-sees-modest-uk-growth-elevated-inflation-persists-93CH-5081430",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "A JPMorgan semlegesről felülsúlyozásra minősítette fel az AppLovin részvényeit, és 400-ról 525 dollárra emelte a célárat, ami 20%-kal a december 10-i záróár feletti. A célár a JPMorgan véleménye.",
+     "symbols": [],
+     "title": "Felminősítette az AppLovint a JPMorgan, 525 dolláros célárat ad",
+     "url": "https://www.tikr.com/blog/20-upside-for-applovin-jpmorgan-thinks-so-and-heres-how",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "A JPMorgan december 11-én 1000-ről 880 dollárra vágta a Caterpillar célárát (a felülsúlyozás marad), a júniusi csúcs óta felére esett részvénynél. Az Oklo célárát 83-ról 34 dollárra csökkentette semleges ajánlás mellett, a részvény januári csúcsától 84%-ot esett.",
+     "symbols": [],
+     "title": "JPMorgan: 880 dollárra csökkentett célár a Caterpillarnál, 34 dollárra az Oklónál",
+     "url": "https://www.tikr.com/blog/caterpillar-has-lost-half-its-value-since-june-jpmorgan-cut-its-target-but-still-sees-880",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Barron's",
+     "summary": "A Barron's beszámolója szerint a JPMorgan nyersanyag-elemzői 2027-re kétszámjegyű negatív hozamot várnak az energiahordozóktól, az aranynál viszont fokozatos fellendülést. Ez a bank előrejelzése, nem tény.",
+     "symbols": [
+      "XDW0"
+     ],
+     "title": "JPMorgan: 2027-ben kétszámjegyű veszteséget hozhat az energia, az arany fokozatosan visszapattanhat",
+     "url": "https://finance.yahoo.com/m/ab59f5de-5bff-3357-a9d1-e7b2d893e000/oil-will-slide-but-gold-will.html",
+     "verified": true
+    },
+    {
+     "category": "Kripto",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TheStreet",
+     "summary": "Az Ethereumon teljes fedezetű akkreditíveket kínáló Anvil a Circle és a PayPal mellett csatlakozott a Mastercard digitális eszközöket kártyás fizetéssel összekötő globális programjához.",
+     "symbols": [],
+     "title": "Az Anvil Ethereum-protokoll csatlakozott a Mastercard kriptoprogramjához",
+     "url": "https://www.thestreet.com/crypto/innovation/anvil-enters-mastercards-crypto-program-alongside-circle-and-paypal",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com (Bloomberg értesülése)",
+     "summary": "A Bloomberg értesülése szerint a Keo Energy amerikai tőzsdei bevezetésből finanszírozná a venezuelai olajtermelés újraindítását.",
+     "symbols": [],
+     "title": "Bloomberg: Nasdaq-tőzsdei bevezetést tervez a venezuelai olajba fektető Keo Energy",
+     "url": "https://www.investing.com/news/stock-market-news/keo-energy-eyes-nasdaq-ipo-to-fund-venezuela-oil-revival--bloomberg-93CH-5082841",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Motley Fool · TIKR",
+     "summary": "A SpaceX részvénye pénteken mintegy 4%-kal emelkedett, a befektetőket a Tesla-egyesülési tárgyalások lezárulta után az indítási program előrehaladása biztatta. A Morgan Stanley december 11-én megerősítette felülsúlyozási ajánlását és 300 dolláros célárát, ami a bank szerint 107%-kal az árfolyam feletti.",
+     "symbols": [
+      "SPCX"
+     ],
+     "title": "4%-kal emelkedett a SpaceX pénteken, a Morgan Stanley fenntartotta 300 dolláros célárát",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Zacks",
+     "summary": "A Bloom Energy pénteken 178,07 dolláron zárt, 1,24%-kal az előző napi záróár alatt, miközben a szélesebb piac emelkedett.",
+     "symbols": [
+      "BE"
+     ],
+     "title": "1,24%-os eséssel, 178,07 dolláron zárt a Bloom Energy a piaci emelkedés ellenére",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-sinks-market-220002280.html",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Investing.com",
+     "summary": "A Clear Street becslése szerint a bitcoin kriptográfiai védelmét veszélyeztető kvantumszámítógépek megjelenésére 10–15 éven belül lehet számítani, a szükséges számítási kapacitás ma még nem létezik.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "Clear Street: a bitcoin titkosítását feltörni képes kvantumszámítógépek még 10–15 évre vannak",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/breaking-bitcoin-requires-computing-power-021304790.html",
+     "verified": true
+    },
+    {
+     "category": "Jegybankok",
+     "impact": "negatív",
+     "important": true,
+     "source": "Reuters · CNBC",
+     "summary": "Christopher Waller Fed-kormányzó szerint a szerdai negyedpontos emelés mellett a kamatpálya „nagyon héja” jelzést küldött, és 2027-re két-három további emelést tart indokoltnak, januárban gyors folytatással. Austan Goolsbee, a chicagói Fed elnöke a CNBC-nek azt mondta, aggasztja, hogy az infláció rosszabbodik; a hozzászólások péntek délután lefaragták a részvénypiaci emelkedést.",
+     "symbols": [],
+     "title": "Waller és Cook további Fed-emeléseket sürget, Goolsbee szerint romlik az infláció",
+     "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "source": "Sharecast · RTTNews · Elixirr közleménye",
+     "summary": "A londoni AIM-en jegyzett tanácsadó cég közölte, hogy az ICG Europe Fund IX a teljes cégre tett nem kötelező érvényű ajánlatot, tőzsdén kívüli részvényalternatívával. Árat nem hoztak nyilvánosságra; az ICG-nek január 8-ig kell kötelező ajánlatot tennie vagy visszalépnie.",
+     "symbols": [],
+     "title": "Az Elixirr megerősítette: nem kötelező érvényű felvásárlási ajánlatot kapott az ICG-től, 18% körül ugrott a részvény",
+     "url": "https://www.sharecast.com/news/aim-bulletin/elixirr-international-confirms-takeover-talks-with-icg-shares-spark--24450560.html",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "source": "Nikkei Asia (Reuters és Sharecast átvétele)",
+     "summary": "A Nikkei Asia értesülése szerint a két cég akár még ebben a hónapban közös ajánlatot tehet, és régiók szerint osztanák fel az Imperial eszközeit; az ügylet értéke meghaladhatja az 5000 milliárd jent. Az Altria november végén megerősítette, hogy ajánlatot fontolgat, december 24-ig kell döntenie; az Imperial árfolyama a hírre 3,4%-ig emelkedett.",
+     "symbols": [],
+     "title": "Nikkei: a Japan Tobacco és az Altria közös ajánlatot készít az Imperial Brands megvételére",
+     "url": "https://www.sharecast.com/news/international-companies/imperial-brands-japan-tobacco-altria-group-takeover-tobacco-marlboro--24447762.html",
+     "verified": false
+    },
+    {
+     "category": "Magyarország",
+     "impact": "semleges",
+     "source": "Kiszámoló blog",
+     "summary": "A Kiszámoló blog napi összefoglalója szerint a kormány több mint 520 milliárd forintot csoportosít át, a legnagyobb tétel, 173 milliárd, a Gazdasági és Energetikai Minisztérium alá tartozó cégekhez kerül. A döntés nem részletezi, mely cégek és milyen projektek kapják a pénzt; független megerősítést nem találtunk.",
+     "symbols": [],
+     "title": "Értesülések szerint több mint 520 milliárd forintot csoportosít át a kormány",
+     "url": "https://kiszamoloblog.substack.com/p/napi-hirosszefoglalo-2026-december-973",
+     "verified": false
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "source": "The Block · TipRanks/TheFly",
+     "summary": "A TD Cowen december 11-én 159 159 dollárról 104 038 dollárra (34,6%-kal) vágta 2027 végére szóló bitcoin-előrejelzését a kvantumfélelmek okozta eladási hullámra hivatkozva. A lefedett öt kriptokincstár-cég célárát is csökkentette, a Strategyét 260-ról 180 dollárra, vételi ajánlás mellett.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "A TD Cowen 104 ezer dollárra csökkentette 2027 végi bitcoin-előrejelzését, a Strategy célárát 180 dollárra",
+     "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "source": "Law360",
+     "summary": "A Law360 szerint Trump december 11-én módosított keresetet nyújtott be a New York-i szövetségi bíróságon, amelyben azt állítja, hogy a JPMorgan rágalmazta őt a számlái megszüntetésének indoklásakor. A per legalább 5 milliárd dolláros kártérítést követel, a JPMorgan alaptalannak tartja; más forrás egyelőre nem erősítette meg a módosítást.",
+     "symbols": [
+      "JPM"
+     ],
+     "title": "Law360: Trump rágalmazási váddal egészítette ki a JPMorgan elleni pert",
+     "url": "https://www.law360.com/articles/2566173/trump-says-jpmorgan-defamed-him-in-denying-debanking",
+     "verified": false
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "source": "NewsBTC · KuCoin",
+     "summary": "Kriptooldalak adatai szerint december 11-én 1 509 929 ETH várt a stakingből való kilépésre, szemben a belépésre váró 487 262 ETH-val; a becsült várakozási idő kb. 26 nap. A kilépési sor december 2. és 10. között mintegy 185%-kal nőtt.",
+     "symbols": [
+      "ETH"
+     ],
+     "title": "Kb. 1,51 millió ETH vár kilépésre az Ethereum staking-sorában, a belépési sor háromszorosa",
+     "url": "https://www.newsbtc.com/altcoin-news/ethereum-staking-exit-queue/",
+     "verified": false
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "crypto.news (Glassnode-adatok)",
+     "summary": "A crypto.news Glassnode-adatokra hivatkozva arról ír, hogy a december 5-i mélypont óta nettó kb. 28 ezer BTC áramlott ki a tőzsdékről, ami az FTX 2022-es csődje óta a legerősebb kisbefektetői felhalmozás lehet. A tőzsdei kiáramlás ugyanakkor nem feltétlenül jelent új keresletet.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "Glassnode-adatok: négyéves csúcson a kisbefektetői bitcoin-vásárlás",
+     "url": "https://crypto.news/bitcoin-retail-buying-exchange-outflows-december-2026/",
+     "verified": false
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "source": "PANews · Phemex News",
+     "summary": "A Hyperliquid API-csatornáján közölt bejelentés szerint december 12-én 08:00 UTC körül hálózati frissítés lesz, ennek idejére röviden szünetel a kereskedés és az API.",
+     "symbols": [
+      "HYPE"
+     ],
+     "title": "Hálózati frissítés a Hyperliquiden ma 08:00 UTC körül, kb. 10 perces leállással",
+     "url": "https://phemex.com/news/article/hyperliquid-network-upgrade-scheduled-for-today-with-10-minutes-downtime-106406",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-12T09:50:00Z",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Bitcoin.com",
+     "summary": "Az Investing.com szerint a bitcoin szombat hajnalban kb. 1,9%-kal 47 500 dollár körülire emelkedett, a Fed csütörtöki kamatemelése utáni esést követően, de így is több mint 60%-kal a 2025. októberi csúcs alatt jár. A Glassnode adatai szerint a bányászok napi bevétele petahash-onként rekordalacsonyra (21,20 dollár) esett, az amerikai spot bitcoin-ETF-ekből csütörtökön kb. 41 millió dollár áramlott ki. Az ether kb. 0,9%-kal 1458 dollárra emelkedett, az XRP 0,78 dollár körül stagnált.",
+     "symbols": [
+      "BTC",
+      "ETH",
+      "XRP"
+     ],
+     "title": "47 500 dollár fölé pattant vissza a bitcoin szombaton, de a bányászok helyzete és a tőkekiáramlás nyomás alatt tartja",
+     "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebounds-above-47k-as-miner-distress-and-capital-outflows-weigh-5083282",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T09:50:00Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "source": "Portfolio · CBS News · RTÉ",
+     "summary": "Szombat hajnalban (helyi idő szerint 3:30 körül) robbanássorozat rázta meg a védelmi ipar számára is robbanóanyagot gyártó Prva Iskra üzemet a Belgrád melletti Baričban. Az RTS és a CBS beszámolói szerint több száz – egyes jelentések szerint több mint 600 – ember megsérült, Obrenovacban rendkívüli állapotot hirdettek és kiürítették Baričot és a környező településeket. A robbanás okát hivatalosan még nem állapították meg.",
+     "symbols": [],
+     "title": "Hatalmas robbanás a Prva Iskra robbanóanyag-gyárban Belgrád mellett, több száz sérült",
+     "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T09:50:00Z",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "source": "Portfolio · Techworld · Pasazer.com (a Wizz Air ügyfélértesítése)",
+     "summary": "A Wizz Air közlése szerint december 10-én észlelte, hogy illetéktelenek ügyfélfiókokhoz fértek hozzá, és e-mail-címek, valamint jelszó-hash-ek kerülhettek ki; bankkártyaadatok nem érintettek. A légitársaság értesíti az érintetteket és az adatvédelmi hatóságokat, és jelszócserére kéri az utasokat. Az érintett ügyfelek számát nem közölte.",
+     "symbols": [
+      "WIZZ"
+     ],
+     "title": "Adatincidens a Wizz Airnél: kiszivároghattak ügyfelek e-mail-címei és jelszó-hash-ei",
+     "url": "https://www.portfolio.hu/uzlet/20261212/rendkivuli-figyelmeztetest-adott-ki-a-wizz-air-883200",
+     "verified": true
+    }
+   ],
+   "markets": [
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "Fed célsáv",
+     "note": "December 9-én 25 bp-es emelés; a kamatpálya 2027-re további emeléseket jelez",
+     "value": "4,00–4,25%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "EKB betéti ráta",
+     "note": "Október 29-én változatlan; következő döntés: december 17.",
+     "value": "2,50%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "MNB alapkamat",
+     "note": "November 17-én változatlan; következő döntés: december 15.",
+     "value": "5,50%"
+    }
+   ],
+   "summary": "Az amerikai szenátus péntek este 82–14 arányban elfogadta a március 19-ig szóló áthidaló költségvetést, így a szövetségi kormány leállása elkerülhető, a törvény Trump aláírására vár. Pénteken a Nasdaq 1,1%-kal, az S&P 500 0,3%-kal emelkedett, a félvezetőindex 4,2%-ot ugrott, a Dow viszont esett, és mindhárom index kb. 2,5–3,5%-os heti veszteséggel zárt; a Brent 6%-os zuhanása az energiaszektort 4,9%-kal húzta le. Waller és Cook Fed-kormányzó további kamatemeléseket sürgetett. A Nasdaq bejelentette, hogy december 21-től bekerül a Nasdaq-100-ba az Anthropic, a GM, a Hilton, a Kimberly-Clark és a Medline, a CoreWeave kiesik. Az FDA jóváhagyta a Lilly Foundayo tablettáját 2-es típusú cukorbetegségre, az USA pedig vizsgálatot indított az akkumulátor-import miatt.",
+   "updatedAt": "2026-12-12T09:50:00Z",
+   "watchlist": []
+  },
   {
    "calendar": [
     {
@@ -45122,7 +45607,7 @@
    "id": "2026-12-11-gb-gdp-monthly"
   },
   {
-   "actual": "",
+   "actual": "Leállás elkerülve: a szenátus 82–14-gyel elfogadta az áthidaló törvényt (a képviselőház 344–74), a finanszírozás március 19-ig szól; Trump aláírására vár",
    "country": "USA",
    "date": "2026-12-11",
    "event": "Szövetségi finanszírozás határideje (lejár az átmeneti költségvetés, leállás veszélye)",
@@ -45130,12 +45615,28 @@
    "importance": 2,
    "note": "Lejárat éjfélkor ET (dec. 12. 06:00 magyar idő).",
    "previous": "",
-   "source": "IEDC / governmentshutdowntracker.com",
+   "source": "ABC News · The Hill · Reuters",
    "symbols": [],
    "time": "",
    "type": "Politika",
    "url": "https://www.iedconline.org/news/2026/09/09/this-week-in-iedc-news/congress-passes-short-term-funding-bill-extending-federal-funding-through-december-11/",
    "id": "2026-12-11-us-funding-deadline"
+  },
+  {
+   "actual": "",
+   "country": "JP",
+   "date": "2026-12-14",
+   "event": "BoJ Tankan felmérés (december) – nagy feldolgozóipari vállalatok",
+   "forecast": "",
+   "importance": 2,
+   "note": "A cégek szeptemberben decemberre +21-et vártak.",
+   "previous": "+24 (szept.)",
+   "source": "Bank of Japan · Jiji",
+   "symbols": [],
+   "time": "00:50",
+   "type": "Makroadat",
+   "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+   "id": "2026-12-14-jp-tankan"
   },
   {
    "actual": "",
@@ -45158,9 +45659,9 @@
    "country": "USA",
    "date": "2026-12-14",
    "event": "Oracle Q2 FY2027 gyorsjelentés (zárás után)",
-   "forecast": "",
+   "forecast": "EPS 1,89 $ / bevétel 21,33 Mrd $",
    "importance": 2,
-   "note": "A dátumot a cég a Q1-es (szeptember 10-i) eredményhíváson jelezte; az Investorsignals is december 14-et (zárás után) közli. A hivatalos időpont-közleményt érdemes figyelni.",
+   "note": "Zárás után. Konszenzus: MarketBeat (Zacks bevételbecslés: 21,31 Mrd $).",
    "previous": "",
    "source": "Oracle Q1 FY2027 eredményhívás · Investorsignals",
    "symbols": [
@@ -45189,6 +45690,38 @@
   },
   {
    "actual": "",
+   "country": "GB",
+   "date": "2026-12-15",
+   "event": "Brit munkaerőpiaci adatok (munkanélküliség, bérek)",
+   "forecast": "",
+   "importance": 2,
+   "note": "",
+   "previous": "",
+   "source": "ONS",
+   "symbols": [],
+   "time": "08:00",
+   "type": "Makroadat",
+   "url": "https://www.ons.gov.uk/releases/labourmarketintheregionsoftheukdecember2026",
+   "id": "2026-12-15-gb-labour"
+  },
+  {
+   "actual": "",
+   "country": "HU",
+   "date": "2026-12-15",
+   "event": "Ipari termelés, október (második becslés, KSH)",
+   "forecast": "",
+   "importance": 2,
+   "note": "Munkanaphatással kiigazítva az első becslés +12,2% volt.",
+   "previous": "+9,1% éves (első becslés)",
+   "source": "KSH · Telex",
+   "symbols": [],
+   "time": "08:30",
+   "type": "Makroadat",
+   "url": "https://telex.hu/gazdasag/2026/12/07/tovabb-porgott-az-ipar-oktoberben",
+   "id": "2026-12-15-hu-industry"
+  },
+  {
+   "actual": "",
    "country": "Németország",
    "date": "2026-12-15",
    "event": "ZEW gazdasági várakozási index, december",
@@ -45202,6 +45735,20 @@
    "type": "Makroadat",
    "url": "https://www.zew.de/fileadmin/FTP/div/ZEW-Konjunkturerwartungen_Termine2026_2027.pdf",
    "id": "2026-12-15-de-zew"
+  },
+  {
+   "actual": "",
+   "country": "HU",
+   "date": "2026-12-15",
+   "event": "MNB kamatdöntés",
+   "forecast": "",
+   "importance": 3,
+   "previous": "5,50%",
+   "source": "MNB (2026-os ülésnaptár)",
+   "time": "14:00",
+   "type": "Jegybank",
+   "url": "https://allampapirkalkulator.hu/fogalmak/kamatdontes",
+   "id": "2026-12-15-hu-mnb"
   },
   {
    "actual": "",
@@ -45221,17 +45768,19 @@
   },
   {
    "actual": "",
-   "country": "HU",
+   "country": "US",
    "date": "2026-12-15",
-   "event": "MNB kamatdöntés",
+   "event": "Empire State feldolgozóipari index (december)",
    "forecast": "",
-   "importance": 3,
-   "previous": "",
-   "source": "MNB (2026-os ülésnaptár)",
-   "time": "",
-   "type": "Jegybank",
-   "url": "https://allampapirkalkulator.hu/fogalmak/kamatdontes",
-   "id": "2026-12-15-hu-mnb"
+   "importance": 2,
+   "note": "",
+   "previous": "7,8",
+   "source": "Gazdasági naptárak (Wisevoter, Jorgai)",
+   "symbols": [],
+   "time": "14:30",
+   "type": "Makroadat",
+   "url": "https://wisevoter.com/world/us/2026/12/10/us-economic-data-calendar-week-december-14",
+   "id": "2026-12-15-us-empire"
   },
   {
    "actual": "",
@@ -45347,6 +45896,22 @@
   },
   {
    "actual": "",
+   "country": "EU",
+   "date": "2026-12-17",
+   "event": "Euróövezeti infláció (HICP), november – végleges",
+   "forecast": "",
+   "importance": 2,
+   "note": "Maginfláció gyorsbecslés: 2,4%.",
+   "previous": "3,7% (gyorsbecslés)",
+   "source": "Eurostat",
+   "symbols": [],
+   "time": "11:00",
+   "type": "Makroadat",
+   "url": "https://ec.europa.eu/eurostat/web/hicp/publications",
+   "id": "2026-12-17-eu-hicp-final"
+  },
+  {
+   "actual": "",
    "country": "Egyesült Királyság",
    "date": "2026-12-17",
    "event": "Bank of England kamatdöntés (MPC)",
@@ -45380,6 +45945,38 @@
    "actual": "",
    "country": "US",
    "date": "2026-12-17",
+   "event": "Philadelphiai Fed feldolgozóipari index (december)",
+   "forecast": "",
+   "importance": 1,
+   "note": "",
+   "previous": "6,3",
+   "source": "Philadelphia Fed",
+   "symbols": [],
+   "time": "14:30",
+   "type": "Makroadat",
+   "url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/manufacturing-business-outlook-survey",
+   "id": "2026-12-17-us-philly-fed"
+  },
+  {
+   "actual": "",
+   "country": "US",
+   "date": "2026-12-17",
+   "event": "Lakásépítések és építési engedélyek (november)",
+   "forecast": "",
+   "importance": 2,
+   "note": "",
+   "previous": "1,309 millió (okt., évesített)",
+   "source": "Census Bureau · FRED",
+   "symbols": [],
+   "time": "14:30",
+   "type": "Makroadat",
+   "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
+   "id": "2026-12-17-us-housing-starts"
+  },
+  {
+   "actual": "",
+   "country": "US",
+   "date": "2026-12-17",
    "event": "Micron gyorsjelentés, 2027-es pénzügyi év 1. negyedév",
    "forecast": "EPS 34,83 $ / bevétel 56,6 Mrd $",
    "importance": 2,
@@ -45396,12 +45993,30 @@
   },
   {
    "actual": "",
+   "country": "US",
+   "date": "2026-12-17",
+   "event": "General Mills Q2 FY2027 gyorsjelentés (nyitás előtt)",
+   "forecast": "EPS 0,94 $ / bevétel 4,71 Mrd $",
+   "importance": 2,
+   "note": "Konszenzus: MarketBeat. Webcast 15:00 magyar idő.",
+   "previous": "",
+   "source": "General Mills IR",
+   "symbols": [
+    "GIS"
+   ],
+   "time": "",
+   "type": "Gyorsjelentés",
+   "url": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-to-Webcast-Fiscal-2027-Second-Quarter-Earnings-Results-on-December-17-2026/default.aspx",
+   "id": "2026-12-17-gis-earnings"
+  },
+  {
+   "actual": "",
    "country": "USA",
    "date": "2026-12-17",
    "event": "Nike Q2 FY2027 gyorsjelentés (zárás után)",
-   "forecast": "",
+   "forecast": "EPS 0,38 $ / bevétel 11,1 Mrd $",
    "importance": 2,
-   "note": "Zárás után; dátum: Yahoo Finance és Earnings Whispers naptára.",
+   "note": "Zárás után. Konszenzus: Seeking Alpha.",
    "previous": "",
    "source": "Yahoo Finance · Earnings Whispers",
    "symbols": [
@@ -45417,9 +46032,9 @@
    "country": "USA",
    "date": "2026-12-17",
    "event": "Accenture Q1 FY2027 gyorsjelentés (nyitás előtt)",
-   "forecast": "",
+   "forecast": "EPS 3,90 $ / bevétel 19,38 Mrd $",
    "importance": 1,
-   "note": "Nyitás előtt; dátum: Yahoo Finance és Earnings Watcher naptára.",
+   "note": "Nyitás előtt. Konszenzus: MarketBeat.",
    "previous": "",
    "source": "Yahoo Finance · Earnings Watcher",
    "symbols": [
@@ -45429,6 +46044,22 @@
    "type": "Gyorsjelentés",
    "url": "https://earnings-watcher.com/wiki/acn-earnings-december-2026",
    "id": "2026-12-17-acn-earnings"
+  },
+  {
+   "actual": "",
+   "country": "EU",
+   "date": "2026-12-17",
+   "event": "Európai Tanács csúcstalálkozó (dec. 17–18., Brüsszel)",
+   "forecast": "",
+   "importance": 2,
+   "note": "",
+   "previous": "",
+   "source": "Európai Tanács (Consilium)",
+   "symbols": [],
+   "time": "",
+   "type": "Politika",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/10/26/media-advisory-accreditation-for-the-european-council-17-and-18-december-2026/",
+   "id": "2026-12-17-eu-council"
   },
   {
    "actual": "",
@@ -45448,6 +46079,38 @@
   },
   {
    "actual": "",
+   "country": "HU",
+   "date": "2026-12-18",
+   "event": "Keresetek, október (KSH)",
+   "forecast": "",
+   "importance": 1,
+   "note": "",
+   "previous": "Bruttó 737 400 Ft, +7,3% éves (szept.)",
+   "source": "KSH",
+   "symbols": [],
+   "time": "08:30",
+   "type": "Makroadat",
+   "url": "https://www.ksh.hu/munkaero",
+   "id": "2026-12-18-hu-wages"
+  },
+  {
+   "actual": "",
+   "country": "US",
+   "date": "2026-12-18",
+   "event": "Michigani Egyetem fogyasztói hangulatindex (december, végleges)",
+   "forecast": "",
+   "importance": 2,
+   "note": "Előzetes 1 éves inflációs várakozás: 3,5%.",
+   "previous": "55,7 (dec. előzetes)",
+   "source": "University of Michigan · FRED",
+   "symbols": [],
+   "time": "16:00",
+   "type": "Makroadat",
+   "url": "https://fred.stlouisfed.org/series/UMCSENT",
+   "id": "2026-12-18-us-umich-final"
+  },
+  {
+   "actual": "",
    "country": "JP",
    "date": "2026-12-18",
    "event": "Bank of Japan kamatdöntés (a kétnapos ülés dec. 17–18.)",
@@ -45461,6 +46124,40 @@
    "type": "Jegybank",
    "url": "https://www.financecalendar.com/bank-of-japan-rate-decisions/",
    "id": "2026-12-18-jp-boj"
+  },
+  {
+   "actual": "",
+   "country": "US",
+   "date": "2026-12-18",
+   "event": "Carnival Q4 2026 gyorsjelentés (reggel)",
+   "forecast": "",
+   "importance": 1,
+   "note": "Konferenciahívás 16:00 magyar idő.",
+   "previous": "",
+   "source": "Carnival",
+   "symbols": [
+    "CCL"
+   ],
+   "time": "",
+   "type": "Gyorsjelentés",
+   "url": "https://www.stocktitan.net/news/CCL/carnival-corporation-ltd-to-hold-conference-call-on-fourth-quarter-8g0np1hy5yuo.html",
+   "id": "2026-12-18-ccl-earnings"
+  },
+  {
+   "actual": "",
+   "country": "US",
+   "date": "2026-12-18",
+   "event": "Négyes opciós lejárat (quadruple witching) és S&P 500 negyedéves átsúlyozás",
+   "forecast": "",
+   "importance": 2,
+   "note": "Az indexváltozások dec. 21-én nyitás előtt lépnek életbe.",
+   "previous": "",
+   "source": "StockTitan · StructureX",
+   "symbols": [],
+   "time": "",
+   "type": "Egyéb",
+   "url": "https://www.stocktitan.net/articles/quadruple-witching-december-2026",
+   "id": "2026-12-18-us-quad-witching"
   },
   {
    "actual": "",
@@ -45498,6 +46195,38 @@
   },
   {
    "actual": "",
+   "country": "US",
+   "date": "2026-12-24",
+   "event": "Rövidített kereskedési nap a NYSE-n és a Nasdaqon (zárás 13:00 ET)",
+   "forecast": "",
+   "importance": 1,
+   "note": "",
+   "previous": "",
+   "source": "Tőzsdei ünnepnapi naptárak",
+   "symbols": [],
+   "time": "19:00",
+   "type": "Egyéb",
+   "url": "https://earnings-watcher.com/wiki/stock-market-holidays",
+   "id": "2026-12-24-us-half-day"
+  },
+  {
+   "actual": "",
+   "country": "US",
+   "date": "2026-12-25",
+   "event": "Karácsony – zárva az amerikai tőzsdék",
+   "forecast": "",
+   "importance": 1,
+   "note": "",
+   "previous": "",
+   "source": "Tőzsdei ünnepnapi naptárak",
+   "symbols": [],
+   "time": "",
+   "type": "Egyéb",
+   "url": "https://earnings-watcher.com/wiki/stock-market-holidays",
+   "id": "2026-12-25-us-holiday"
+  },
+  {
+   "actual": "",
    "country": "USA",
    "date": "2026-12-30",
    "event": "FOMC-jegyzőkönyv (a december 8–9-i ülésről)",
@@ -45527,6 +46256,22 @@
    "type": "Makroadat",
    "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
    "id": "2026-12-31-cn-pmi"
+  },
+  {
+   "actual": "",
+   "country": "US",
+   "date": "2027-01-01",
+   "event": "Újév – zárva az amerikai tőzsdék",
+   "forecast": "",
+   "importance": 1,
+   "note": "December 31-én teljes kereskedési nap.",
+   "previous": "",
+   "source": "Tőzsdei ünnepnapi naptárak",
+   "symbols": [],
+   "time": "",
+   "type": "Egyéb",
+   "url": "https://earnings-watcher.com/wiki/stock-market-holidays",
+   "id": "2027-01-01-us-holiday"
   },
   {
    "actual": "",
@@ -45562,6 +46307,22 @@
   },
   {
    "actual": "",
+   "country": "DE",
+   "date": "2027-01-05",
+   "event": "Német infláció (CPI), december – előzetes",
+   "forecast": "",
+   "importance": 3,
+   "note": "Végleges adat: január 15.",
+   "previous": "2,6% (nov.)",
+   "source": "Destatis",
+   "symbols": [],
+   "time": "",
+   "type": "Makroadat",
+   "url": "https://www.destatis.de/SiteGlobals/Forms/Suche/Termine/DE/Terminsuche_Formular.html?templateQueryString=verbraucherpreisindex",
+   "id": "2027-01-05-de-cpi-flash"
+  },
+  {
+   "actual": "",
    "country": "Eurózóna",
    "date": "2027-01-06",
    "event": "Infláció, december (gyorsbecslés, éves)",
@@ -45578,6 +46339,38 @@
   },
   {
    "actual": "",
+   "country": "US",
+   "date": "2027-01-06",
+   "event": "CES 2027 technológiai kiállítás (jan. 6–9., Las Vegas)",
+   "forecast": "",
+   "importance": 1,
+   "note": "Médianapok: jan. 4–5.",
+   "previous": "",
+   "source": "CES",
+   "symbols": [],
+   "time": "",
+   "type": "Egyéb",
+   "url": "https://www.theshortcut.com/p/ces",
+   "id": "2027-01-06-us-ces"
+  },
+  {
+   "actual": "",
+   "country": "US",
+   "date": "2027-01-07",
+   "event": "ISM szolgáltatóipari BMI (december)",
+   "forecast": "",
+   "importance": 2,
+   "note": "Az ISM januárban a 4. munkanapon közöl; egyes naptárak jan. 6-ot írnak.",
+   "previous": "55,8 (nov.)",
+   "source": "ISM",
+   "symbols": [],
+   "time": "16:00",
+   "type": "Makroadat",
+   "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+   "id": "2027-01-07-us-ism-services"
+  },
+  {
+   "actual": "",
    "country": "USA",
    "date": "2027-01-08",
    "event": "Munkaerőpiaci jelentés, december (nem mezőgazdasági foglalkoztatás, munkanélküliség)",
@@ -45591,6 +46384,22 @@
    "type": "Makroadat",
    "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
    "id": "2027-01-08-us-nfp"
+  },
+  {
+   "actual": "",
+   "country": "US",
+   "date": "2027-01-08",
+   "event": "Michigani Egyetem fogyasztói hangulatindex (január, előzetes)",
+   "forecast": "",
+   "importance": 2,
+   "note": "",
+   "previous": "",
+   "source": "University of Michigan · MacroMicro",
+   "symbols": [],
+   "time": "16:00",
+   "type": "Makroadat",
+   "url": "https://en.macromicro.me/series/72/michigan-consumer-confidence",
+   "id": "2027-01-08-us-umich"
   },
   {
    "actual": "",
@@ -45628,6 +46437,60 @@
   },
   {
    "actual": "",
+   "country": "US",
+   "date": "2027-01-14",
+   "event": "Wells Fargo Q4 2026 gyorsjelentés",
+   "forecast": "",
+   "importance": 2,
+   "note": "Konferenciahívás 16:00 magyar idő.",
+   "previous": "",
+   "source": "Wells Fargo",
+   "symbols": [
+    "WFC"
+   ],
+   "time": "13:00",
+   "type": "Gyorsjelentés",
+   "url": "https://newsroom.wf.com/news-releases/news-details/2025/Wells-Fargo-Announces-2026-Earnings-Release-Date-Information/default.aspx",
+   "id": "2027-01-14-wfc-earnings"
+  },
+  {
+   "actual": "",
+   "country": "US",
+   "date": "2027-01-14",
+   "event": "Morgan Stanley Q4 2026 gyorsjelentés",
+   "forecast": "",
+   "importance": 2,
+   "note": "Konferenciahívás 15:30 magyar idő.",
+   "previous": "",
+   "source": "Morgan Stanley",
+   "symbols": [
+    "MS"
+   ],
+   "time": "13:30",
+   "type": "Gyorsjelentés",
+   "url": "https://www.morganstanley.com/press-releases/morgan-stanley-schedules-4q-and-fy-2026-investor-call",
+   "id": "2027-01-14-ms-earnings"
+  },
+  {
+   "actual": "",
+   "country": "US",
+   "date": "2027-01-14",
+   "event": "Citigroup Q4 2026 gyorsjelentés",
+   "forecast": "",
+   "importance": 2,
+   "note": "",
+   "previous": "",
+   "source": "Citigroup",
+   "symbols": [
+    "C"
+   ],
+   "time": "14:00",
+   "type": "Gyorsjelentés",
+   "url": "https://www.citigroup.com/global/news/press-release/2025/citi-third-fourth-quarter-2025-and-2026-earnings-calls",
+   "id": "2027-01-14-c-earnings"
+  },
+  {
+   "actual": "",
    "country": "USA",
    "date": "2027-01-14",
    "event": "Termelői árindex (PPI), december",
@@ -45641,6 +46504,72 @@
    "type": "Makroadat",
    "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
    "id": "2027-01-14-us-ppi"
+  },
+  {
+   "actual": "",
+   "country": "GB",
+   "date": "2027-01-15",
+   "event": "Brit havi GDP (november)",
+   "forecast": "",
+   "importance": 3,
+   "note": "",
+   "previous": "",
+   "source": "ONS",
+   "symbols": [],
+   "time": "08:00",
+   "type": "Makroadat",
+   "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateuknovember2026",
+   "id": "2027-01-15-gb-gdp-monthly"
+  },
+  {
+   "actual": "",
+   "country": "US",
+   "date": "2027-01-15",
+   "event": "Bank of America Q4 2026 gyorsjelentés",
+   "forecast": "",
+   "importance": 2,
+   "note": "Konferenciahívás 14:30 magyar idő.",
+   "previous": "",
+   "source": "Bank of America",
+   "symbols": [
+    "BAC"
+   ],
+   "time": "12:45",
+   "type": "Gyorsjelentés",
+   "url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/03/bank-of-america-announces-fourth-quarter-2026-and-quarterly-2027.html",
+   "id": "2027-01-15-bac-earnings"
+  },
+  {
+   "actual": "",
+   "country": "US",
+   "date": "2027-01-15",
+   "event": "Kiskereskedelmi forgalom (december)",
+   "forecast": "",
+   "importance": 2,
+   "note": "",
+   "previous": "",
+   "source": "Census Bureau",
+   "symbols": [],
+   "time": "14:30",
+   "type": "Makroadat",
+   "url": "https://www.census.gov/retail/release_schedule.html",
+   "id": "2027-01-15-us-retail-sales"
+  },
+  {
+   "actual": "",
+   "country": "DE",
+   "date": "2027-01-15",
+   "event": "Német infláció (CPI), december – végleges",
+   "forecast": "",
+   "importance": 1,
+   "note": "",
+   "previous": "",
+   "source": "Destatis",
+   "symbols": [],
+   "time": "",
+   "type": "Makroadat",
+   "url": "https://www.destatis.de/SiteGlobals/Forms/Suche/Termine/DE/Terminsuche_Formular.html?templateQueryString=verbraucherpreisindex",
+   "id": "2027-01-15-de-cpi-final"
   }
  ]
 }
