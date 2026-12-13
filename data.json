@@ -1,6 +1,277 @@
 {
- "builtAt": "2026-12-12T20:55:37Z",
+ "builtAt": "2026-12-13T15:55:34Z",
  "digests": [
+  {
+   "calendar": [
+    {
+     "date": "dec. 14.",
+     "event": "G20-csúcs Miamiban (dec. 14–15.); Oracle gyorsjelentés"
+    },
+    {
+     "date": "dec. 15.",
+     "event": "MNB kamatdöntés; USA PPI; német ZEW"
+    },
+    {
+     "date": "dec. 16.",
+     "event": "USA kiskereskedelem; brit CPI; eurózóna PMI"
+    },
+    {
+     "date": "dec. 17.",
+     "event": "EKB és BoE kamatdöntés; Micron gyorsjelentés; MNB Inflációs jelentés"
+    },
+    {
+     "date": "dec. 18.",
+     "event": "BoJ kamatdöntés; japán CPI; négyes boszorkánynap (quad witching)"
+    }
+   ],
+   "date": "2026-12-13",
+   "generatedAt": "2026-12-13T06:58:00Z",
+   "headline": "Csendes hétvége a G20-csúcs és a jegybanki szuperhét előtt: kedden az MNB dönt, a Megaspeed-ügy újabb fejezete és MI-biztonsági vita a hírekben",
+   "items": [
+    {
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "important": true,
+     "source": "The Hill · Washington Times · Korea Times",
+     "summary": "A Fehér Ház szerint Trump a december 14–15-i miami G20-csúcson aláírja a Vietnammal kötött kereskedelmi megállapodást, és Erdogan török elnökkel is tárgyal. Kína megerősítette, hogy Hszi Csin-ping részt vesz és beszédet mond a világgazdaságról, a csúcs után Trump vacsorán látja vendégül. Az amerikai–kínai kereskedelmi fegyverszünet január 10-én jár le; a meghosszabbításáról Peking egyelőre nem erősített meg részleteket, és a lapok szerint nagy áttörés nem várható.",
+     "symbols": [],
+     "title": "Hétfőn kezdődik a miami G20-csúcs: Trump aláírja a vietnami kereskedelmi megállapodást, Hszi Csin-ping is részt vesz",
+     "url": "https://www.washingtontimes.com/news/2026/dec/12/trump-expected-g20-dine-xi-meet-erdogan-sign-trade-deal-vietnam/",
+     "verified": true
+    },
+    {
+     "category": "Magyarország",
+     "impact": "semleges",
+     "important": true,
+     "source": "Világgazdaság · Index · ProfitLine",
+     "summary": "A december 15-i monetáris tanácsi ülés előtt a megszólaltatott elemzők (pl. Erste, Gránit Alapkezelő) többsége szerint a jegybank még nem csökkent kamatot, a lazítás inkább 2027-re tolódhat. A novemberi döntés nem volt egyhangú, és a jegybank jelezte, hogy decemberben már lehet tér a csökkentésre, ezért a döntés és az új Inflációs jelentés a forint szempontjából is kulcsfontosságú. Elemzői becslések szerint a jövő héten az euró–forint 362–371 között mozoghat.",
+     "symbols": [],
+     "title": "Kedden kamatdöntés: az elemzők többsége változatlan, 5,50%-os alapkamatot vár az MNB-től",
+     "url": "https://www.vg.hu/penz-es-tokepiac/2026/12/forint-mnb-ekb-kamatdontes-elemzok-euro-arfolyam",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A Reuters exkluzív anyaga szerint az Nvidia-chipcsempészési ügy középpontjában álló Alice Huang 2025 augusztusi távozása után is aktív maradt: a Megaspeedhez szorosan kötődő sanghaji Longteng Zhisuan cégben a munkatársak „Huang főnöknek” hívták, mígnem májusban hatalmi harc után kiszorították. A Reuters legalább 45, Huanghoz, férjéhez és nővéréhez kötődő kínai céget azonosított. A Megaspeed szerint Huangnak jelenleg nincs szerepe a cégnél; sem őt, sem az Nvidiát nem vádolták meg bűncselekménnyel.",
+     "symbols": [],
+     "title": "Reuters: Alice Huang hivatalos távozása után is hónapokig irányította a Megaspeedhez kötődő kínai céget",
+     "url": "https://www.investing.com/news/stock-market-news/exclusivealice-boss-huang-ran-amegaspeedlinked-chinese-firm-for-months-after-her-official-departure-it-didnt-end-well-5083419",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Financial Times",
+     "summary": "A Skype társalapítója, aki 2021-ben a 124 millió dolláros A-sorozatú kört vezette, a Financial Timesnak azt mondta, hogy az Anthropic és riválisai hagyják, hogy a piaci nyomás felülírja a biztonsági szempontokat. Szerinte az Anthropic és az OpenAI lassítási javaslatai nem adnak elég időt a biztonsági kutatásnak, ezért az erősebb modellek tanításának leállítását kéri. Tallinn részesedése a múlt havi tőzsdei bevezetés után több milliárd dollárt érhet, de a lock-up miatt egyelőre nem adhatja el.",
+     "symbols": [],
+     "title": "FT: az Anthropic első nagy befektetője, Jaan Tallinn az új MI-modellek tanításának leállítását sürgeti",
+     "url": "https://www.investing.com/news/stock-market-news/anthropics-first-major-investor-calls-for-pause-on-training-new-ai-models--ft-5083485",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "important": true,
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "Panos Panay, az Amazon eszközökért felelős vezetője szerint a készülékgyártóknak a memóriahiány miatt jelenleg legalább két évre előre kell gondolkodniuk. A TIKR elemzése szerint ez a Micron és a többi memóriagyártó árazási erejének tartósságára utal. A Micron december 17-én teszi közzé negyedéves gyorsjelentését.",
+     "symbols": [
+      "MU"
+     ],
+     "title": "Az Amazon eszközrészlegének vezetője: a memóriabeszerzést „legalább két évre előre” kell tervezni",
+     "url": "https://www.tikr.com/blog/amazon-panos-panay-memory-shortage-micron-pricing-power?ref=yahoofinance&tlnk=yf-261212-hxg6g7rc&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance",
+     "summary": "A BofA Michael Hartnett vezette stratégái kilenc nagy céget neveztek meg „Cloud 9” menedékként (köztük a Costco, a Walmart, az Eli Lilly, a Berkshire Hathaway és az Apple), amelyek az MI-eladási hullám közepette is jól teljesítettek. A bank szerint ez a zsúfolt pozíció sérülékeny lehet, ha a befektetők a részvényekből kötvényekbe csoportosítanak át. A BofA úgy véli, a piac továbbra is alulárazza a recesszió kockázatát.",
+     "symbols": [
+      "LLY"
+     ],
+     "title": "Bank of America: a „Cloud 9” menedékrészvények, köztük az Eli Lilly, 23%-ot emelkedtek idén",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A londoni APEXX fizetésfeldolgozónál történt betörés nyomán a Ryanairnél kb. 500 ezer, a Jet2-nél kb. 75 ezer utas adatai kerültek illetéktelen kézbe; a Jet2-nél 23 ügyfél fizetési adatait is elérték. A Ryanair szerint nevek, elérhetőségek és foglalási kódok szivárogtak ki, kártyaadatok nem, saját rendszereit pedig nem érte támadás. A Wizz Air több ügyfélfiók jogosulatlan elérését jelentette, a Virgin Atlanticnál kb. 100 utas érintett.",
+     "symbols": [],
+     "title": "Több mint 575 ezer légiutas adatait lopták el egy fizetési szolgáltatónál: érintett a Ryanair, a Jet2 és a Wizz Air",
+     "url": "https://www.investing.com/news/stock-market-news/data-breaches-hit-european-budget-airlines-including-ryanair-and-jet2-5083597",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance",
+     "summary": "A Yahoo Finance napi grafikonja szerint a Bank of America tíz medvepiaci jelzőjéből négy jelez veszélyt. A bank három dolgot tart a legfontosabbnak figyelni: a Wall Street optimizmusát, a lakossági hangulatot és a kötvénypiacot. Ez a BofA értékelése, nem előrejelzés arról, hogy medvepiac biztosan jön.",
+     "symbols": [],
+     "title": "BofA: a medvepiaci figyelmeztető jelek közül négy már pirosan villog",
+     "url": "https://finance.yahoo.com/markets/article/bofa-says-4-of-10-bear-market-warning-signs-are-flashing-red-chart-of-the-day-140000241.html",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · BeInCrypto",
+     "summary": "Az amerikai olaj ára kb. 25%-ot esett a novemberi félidős választások óta, Eric Trump szerint ez a mozgás manipulált. Scott Bessent pénzügyminiszter közben arról beszélt, hogy Kína más forrásból pótolta az iráni olajat.",
+     "symbols": [],
+     "title": "Eric Trump „manipuláltnak” nevezte az olaj 25%-os esését a félidős választások óta",
+     "url": "https://beincrypto.com/eric-trump-oil-drop-bessent-iran/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-13T09:45:00Z",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance",
+     "summary": "A Daily Mail milliárdos tulajdonosa részesedést vásárolt Elon Musk SpaceX-ében és a TikTokot birtokló kínai technológiai óriásban, a ByteDance-ben. A részesedések nagyságáról a hírfolyam összefoglalója nem közölt adatot.",
+     "symbols": [
+      "SPCX"
+     ],
+     "title": "A Daily Mail milliárdos tulajdonosa részesedést szerzett a SpaceX-ben és a TikTok mögötti ByteDance-ben",
+     "url": "https://uk.finance.yahoo.com/news/daily-mail-owner-takes-stakes-070000064.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-13T09:45:00Z",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Yonhap",
+     "summary": "A Yonhap iparági forrásokra hivatkozva azt írta, hogy a Samsung Electronics amerikai leányvállalatán keresztül körülbelül 300 milliárd won (kb. 226 millió dollár) értékű tőkebefektetést mérlegel a dél-koreai Rebellionsba, amely adatközponti MI-következtetésre optimalizált processzorokat (NPU) tervez. A konstrukció és a végleges összeg még nem dőlt el, megállapodást nem jelentettek be. Az Nvidia a múlt hónapban jelentette be, hogy integrálja rendszereit a Rebellions processzoraival.",
+     "symbols": [],
+     "title": "Yonhap: a Samsung mintegy 226 millió dolláros befektetést fontolgat a Rebellions MI-chiptervezőbe",
+     "url": "https://www.investing.com/news/company-news/samsung-weighs-226-million-investment-in-ai-chipmaker-rebellions--yonhap-5083856",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-13T09:45:00Z",
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "source": "World Today News · BigGo Finance",
+     "summary": "Értesülések szerint a Bloom Energy árfolyama a december 3-i 227,18 dolláros csúcsról december 11-ig 175,94 dollárra, nagyjából 23%-kal esett. A korábbi ralit a SpaceX texasi engedélykérelme indította el, amely mintegy 4,3 GW Bloom-üzemanyagcellát említ, de azóta egyik cég sem jelentett be kötelező érvényű megrendelést, és a Bloom az előrejelzését sem módosította. Az árfolyamadatokat nem sikerült két független forrásból ellenőrizni.",
+     "symbols": [
+      "BE",
+      "SPCX"
+     ],
+     "title": "Hat kereskedési nap alatt mintegy 23%-ot esett a Bloom Energy, miközben a SpaceX-megrendelés továbbra sem végleges",
+     "url": "https://world-today-news.com/bloom-energy-shares-fall-23-in-six-days-no-spacex-order-or-forecast-update",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-13T09:45:00Z",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "source": "crypto.news",
+     "summary": "A crypto.news szerint a Farside Investors adatai alapján az amerikai spot bitcoin-ETF-ekbe nettó 571 millió dollár áramlott a december 11-ig tartó héten, ami hat egymást követő kiáramlásos hétnek vetett véget. A Fed decemberi kamatdöntése után azonban csütörtökön és pénteken együtt 238 millió dolláros kivonás volt. A heti összesítést más forrásból nem sikerült megerősíteni, de a The Block és a Crypto Briefing által közölt hét eleji napi adatokkal összhangban van.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "Hat hét után ismét heti beáramlás a bitcoin-ETF-ekbe, de a hét végén újra kivonások jöttek",
+     "url": "https://crypto.news/why-bitcoin-price-up-today-etf-inflows-whale-selling/",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-13T12:50:00Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "source": "SCMP · France 24 · Investing.com",
+     "summary": "Donald Trump szerint Vlagyimir Putyin „Zoomon keresztül” vesz részt a hétfőn kezdődő miami G20-csúcson; a részletekről azt mondta, még nem tudja, hogyan fog működni. Oroszországot személyesen Szergej Lavrov külügyminiszter képviseli, Ukrajna elnökét nem hívták meg, mivel az ország nem G20-tag. A SCMP szerint Hszi Csin-ping elindult Miamiba, kíséretében Vang Ji külügyminiszterrel és Ho Li-feng miniszterelnök-helyettessel; amerikai tisztviselők nem várnak áttörést a kedd esti Trump–Hszi vacsorától.",
+     "symbols": [],
+     "title": "Trump: Putyin videón keresztül csatlakozik a miami G20-csúcshoz, Zelenszkij nem kapott meghívást; Hszi Csin-ping elindult Miamiba",
+     "url": "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-13T12:50:00Z",
+     "category": "Jegybankok",
+     "impact": "negatív",
+     "source": "Bloomberg · Reuters (Investing.com)",
+     "summary": "A Reuters felmérésében mind a 73 megkérdezett közgazdász 25 bázispontos EKB-kamatemelést vár csütörtökre, 2,75%-ra, 3,7%-os eurózónás infláció mellett. A Bank of Japan pénteken a várakozások szerint 1,5%-ra emeli a kamatot, a Bloomberg Economics szerint pedig a Bank of England csütörtöki döntése a kamatemelési várakozás ellenére nehezen megjósolható. A hetet hétfőn a G20-csúcs és Fed-tisztviselők felszólalásai nyitják.",
+     "symbols": [],
+     "title": "Jegybanki szuperhét: az EKB, a Bank of England és a Bank of Japan is kamatemelést fontolgat a Fed lépése után",
+     "url": "https://www.investing.com/news/economy-news/major-central-banks-keep-hiking-rates-but-next-year-could-see-some-cuts-5079572",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-13T12:50:00Z",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "source": "Perion (Business Wire) · Affle",
+     "summary": "A Perion közleménye szerint december 11-én lejárt az az időszak, amelyben más vevőket kereshetett; ezalatt egy harmadik féltől nem kötelező erejű, készpénzes konkurens ajánlatot kapott a teljes cégre. Az igazgatóság szerint ez jobb ajánlathoz vezethet, de a részvényenként 11,70 dolláros Affle-ajánlatot továbbra is támogatja, a közgyűlés december 31-én szavaz. Ha a Perion a másik ajánlatot fogadná el, mintegy 14,7 millió dolláros bontási díjat kellene fizetnie az Affle-nek.",
+     "symbols": [
+      "PERI"
+     ],
+     "title": "Lejárt a Perion „go-shop” időszaka: nem kötelező erejű konkurens ajánlat érkezett az Affle-felvásárlás mellé",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-13-perion-announces-expiration-of-go-shop-period-under-merger-agreement-with-affle",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-13T15:40:00Z",
+     "category": "Magyarország",
+     "impact": "negatív",
+     "source": "Portfolio · hvg · Economx",
+     "summary": "A MEKH december 12-én este, egy nappal az eredményhirdetés határideje előtt módosította az első magyar szélerőmű-pályázatot: Kapitány István gazdasági és energetikai miniszter kezdeményezésére törölték a 200 MVA-s szombathelyi csatlakozási pontot. A miniszter vasárnapi bejegyzésében honvédelmi és természetvédelmi okokra hivatkozott, és jelezte, hogy további pályázati fordulók következnek. Iparági szereplők bírálták a lépést, a fejlesztők veszteségét több millió euróra becsülik.",
+     "symbols": [],
+     "title": "Kapitány István: honvédelmi és természetvédelmi okokból húzták ki az utolsó pillanatban a szombathelyi csatlakozási pontot a széltenderből",
+     "url": "https://www.portfolio.hu/gazdasag/20261213/kapitany-istvan-elarulta-hogy-miert-nyultak-bele-az-utolso-pillanatban-a-szeleromu-palyazatba-883302",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-13T15:40:00Z",
+     "category": "Magyarország",
+     "impact": "semleges",
+     "source": "Portfolio",
+     "summary": "A 2027-es költségvetési terv januártól 3%-os nyugdíjemeléssel és a nyugdíjas SZÉP-kártya 76 milliárd forintos első részletével számol, amelyet 2027 októberének végéig fizetnek ki. Nyugdíjprémiumot nem terveztek, mert a várt gazdasági növekedés elmarad a szükséges 3,5%-os küszöbtől. Az MNB szerint a nyugdíjkassza alultervezett lehet.",
+     "symbols": [],
+     "title": "2027-ben 3%-os nyugdíjemelés és 76 milliárdos nyugdíjas SZÉP-kártya jön, nyugdíjprémium nem lesz",
+     "url": "https://www.portfolio.hu/gazdasag/20261213/ez-var-a-magyar-nyugdijasokra-2027-ben-883272",
+     "verified": true
+    }
+   ],
+   "markets": [
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "Fed célsáv",
+     "note": "December 9-én 25 bp-es emelés; a kamatpálya 2027-re további emeléseket jelez",
+     "value": "4,00–4,25%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "EKB betéti ráta",
+     "note": "Október 29-én változatlan; következő döntés: december 17.",
+     "value": "2,50%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "MNB alapkamat",
+     "note": "November 17-én változatlan; következő döntés: december 15.",
+     "value": "5,50%"
+    }
+   ],
+   "summary": "Hétvégén a piacok zárva voltak, a figyelem a hétfőn Miamiban kezdődő G20-csúcsra irányul, ahol Trump várhatóan aláírja a vietnami kereskedelmi megállapodást, és találkozik Hszi Csin-pinggel; az amerikai–kínai kereskedelmi fegyverszünet január 10-én jár le. Kedden az MNB kamatdöntése következik: a megkérdezett elemzők többsége változatlan, 5,50%-os alapkamatot vár, és a jövő héten az EKB, a Bank of England és a Bank of Japan is dönt. A Reuters szerint Alice Huang hivatalos távozása után is hónapokig irányította a Megaspeedhez kötődő kínai céget, az Anthropic első nagy befektetője, Jaan Tallinn pedig az FT-nek a fejlettebb MI-modellek tanításának leállítását sürgette. Az APEXX fizetési szolgáltatónál történt adatlopás több mint 575 ezer légiutast érintett a Ryanairnél, a Jet2-nél és a Wizz Airnél.",
+   "updatedAt": "2026-12-13T15:40:00Z",
+   "watchlist": []
+  },
   {
    "calendar": [
     {
@@ -46144,9 +46415,9 @@
    "country": "US",
    "date": "2026-12-17",
    "event": "Micron gyorsjelentés, 2027-es pénzügyi év 1. negyedév",
-   "forecast": "EPS 34,83 $ / bevétel 56,6 Mrd $",
+   "forecast": "EPS 38,28 $ / bevétel 61,83 Mrd $",
    "importance": 2,
-   "note": "Konszenzus a Finviz/Zacks szerint (a cég saját iránymutatása: EPS 37,15–39,15 $, bevétel 60,0–63,0 Mrd $). Konferenciahívás 14:30 MT (22:30 magyar idő).",
+   "note": "Konszenzus: EPS az Earnings Whispers, bevétel a MarketBeat szerint (a cég saját iránymutatása: EPS 37,15–39,15 $, bevétel 60,0–63,0 Mrd $). Konferenciahívás 16:30 ET (22:30 magyar idő).",
    "previous": "",
    "source": "Micron (GlobeNewswire)",
    "symbols": [
