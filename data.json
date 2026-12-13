@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-12T09:55:34Z",
+ "builtAt": "2026-12-12T20:55:37Z",
  "digests": [
   {
    "calendar": [
@@ -449,13 +449,179 @@
      "addedAt": "2026-12-12T09:50:00Z",
      "category": "Vállalatok és technológia",
      "impact": "negatív",
-     "source": "Portfolio · Techworld · Pasazer.com (a Wizz Air ügyfélértesítése)",
+     "source": "Portfolio · Techworld · Pasazer.com (a Wizz Air ügyfélértesítése) · Investing.com",
      "summary": "A Wizz Air közlése szerint december 10-én észlelte, hogy illetéktelenek ügyfélfiókokhoz fértek hozzá, és e-mail-címek, valamint jelszó-hash-ek kerülhettek ki; bankkártyaadatok nem érintettek. A légitársaság értesíti az érintetteket és az adatvédelmi hatóságokat, és jelszócserére kéri az utasokat. Az érintett ügyfelek számát nem közölte.",
      "symbols": [
       "WIZZ"
      ],
      "title": "Adatincidens a Wizz Airnél: kiszivároghattak ügyfelek e-mail-címei és jelszó-hash-ei",
      "url": "https://www.portfolio.hu/uzlet/20261212/rendkivuli-figyelmeztetest-adott-ki-a-wizz-air-883200",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T12:45:00Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "source": "Portfolio · LaPresse",
+     "summary": "Az uniós környezetvédelmi miniszterek több mint tízórás tárgyalás után szombat hajnalban sem tudtak megállapodni az EU ETS felülvizsgálatáról, mert az Olaszország és Lengyelország vezette blokkoló kisebbség nem támogatta a kompromisszumot; az ír elnökség 2027-re halasztotta az ügyet. Kapitány István magyar miniszter a Portfolio beszámolója szerint uniós győzelemként értékelte a Magyarország számára kedvezőtlen szabályozás elhalasztását. Az Európai Parlament plenáris szavazása is januárra vagy februárra csúszik.",
+     "symbols": [],
+     "title": "Nem született megállapodás az uniós szén-dioxid-kvótapiac (ETS) reformjáról, a döntés 2027-re csúszik",
+     "url": "https://uk.lapresse.it/world-en/2026/12/12/environment-pichetto-italy-halts-ets-dossier-by-leading-eu-blocking-minority/",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T15:45:00Z",
+     "category": "Magyarország",
+     "impact": "negatív",
+     "source": "Portfolio · Telex · Index · Világgazdaság",
+     "summary": "Az 1858-ban alapított Szekszárdi Nyomda december második felében leállítja a termelést, januártól már nem indulnak újra a gépek. A vezetés a működési és beruházási költségek emelkedésével, a szűkülő fejlesztési lehetőségekkel és a szakemberhiánnyal indokolta a döntést; a beszámolók szerint mintegy száz munkavállalót érint. A cég tavaly 1,078 milliárd forint árbevétel mellett 4 millió forint nyereséget ért el.",
+     "symbols": [],
+     "title": "168 év után bezár a Szekszárdi Nyomda, az ország egyik legrégebbi nyomdája",
+     "url": "https://telex.hu/gazdasag/2026/12/12/szekszardi-nyomda-bezaras-168-ev",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T18:40:00Z",
+     "category": "Magyarország",
+     "impact": "semleges",
+     "source": "Portfolio · Pénzcentrum · Világgazdaság",
+     "summary": "Hegedűs Zsolt egészségügyi miniszter szombati bejegyzésében ismertette: 2027. március 1-jétől a vény nélkül kapható, 2027 végéig pedig a vényköteles gyógyszerek esetében is lehetővé válna a szabályozott csomagküldés. A 2022 eleje óta tilos gyakorlat visszaengedésének részletszabályai még kidolgozás alatt vannak.",
+     "symbols": [],
+     "title": "Két lépcsőben engedné újra a gyógyszerek csomagküldését a kormány: márciustól a vény nélküli készítményeknél",
+     "url": "https://www.penzcentrum.hu/egeszseg/20261212/marciustol-hazhoz-rendelhetjuk-a-veny-nelkuli-gyogyszereket-hegedus-zsolt-ujabb-reszleteket-arult-el-az-intezkedesrol-1210697",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T18:40:00Z",
+     "category": "Kripto",
+     "impact": "negatív",
+     "source": "CoinDesk",
+     "summary": "A CoinDesk értesülése szerint a Solana-alapú Hylo DeFi-protokollt a likvid staking tokenje értékelését célzó támadás érte, amely 9,9 millió dollárnyi stabilcoint érintett. A protokoll a támadás után 13 perccel felfüggesztette működését. Más független forrás egyelőre nem erősítette meg az esetet.",
+     "symbols": [
+      "SOL"
+     ],
+     "title": "CoinDesk: 9,9 millió dollárnyi stabilcoint vittek el a Solana-alapú Hylo protokollból",
+     "url": "https://coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-12T20:35:00Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Investing.com (FT alapján)",
+     "summary": "A Financial Times értesülése szerint Irán az Ománi-öbölben, a fudzsairai horgonyzóhely közelében is támadja a kereskedelmi hajókat, a kikötő környéki vizek kiürülőben vannak, a hajózási vezetők az amerikai haditengerészetnél panaszkodtak. Teherán bejelentette, hogy január 1-jétől az izraeli kikötőket érintő hajók akár két évig korlátozásokkal szembesülnek a Hormuzi-szorosban; a CENTCOM szerint az Irán elleni blokád keretében már 170 kereskedelmi hajót irányítottak el. A Brent pénteken 5%-kal, 85,57 dollárra esett.",
+     "symbols": [
+      "XDW0"
+     ],
+     "title": "Irán a Hormuzi-szoroson túl, a fudzsairai horgonyzóhelyig terjesztette ki a hajók elleni támadásokat",
+     "url": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-5083324",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T20:35:00Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A Fehér Ház szombati közlése szerint Trump kedden, december 15-én szűk körű kétoldalú vacsorát ad Hszi Csin-pingnek a Trump National Doral Miamiban, ahol hétfőn és kedden a G20-csúcsot tartják. Várhatóan szóba kerül a január 10-én lejáró amerikai–kínai kereskedelmi fegyverszünet meghosszabbítása, de egy magas rangú amerikai tisztviselő szerint bejelentés nem várható.",
+     "symbols": [],
+     "title": "Trump vacsorán látja vendégül Hszi Csin-pinget a miami G20-csúcs végén",
+     "url": "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T20:35:00Z",
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "Bart De Wever belga kormányfő szombaton lemondott, miután ötpárti koalíciója nem tudott megállapodni a jövő évi költségvetésről; a király elfogadta a lemondást, a kormány ügyvivőként marad. De Wever szerint a szükséges megszorítás a magasabb kamatok és az infláció miatt 10 milliárdról 13 milliárd euróra nőtt. Egyelőre nem világos, lesznek-e új választások; a 10 éves belga hozam pénteken 4% volt a fél évvel korábbi kb. 3,5%-ról.",
+     "symbols": [],
+     "title": "Összeomlott a belga kormány: lemondott De Wever miniszterelnök a költségvetési vita miatt",
+     "url": "https://www.investing.com/news/economy-news/belgian-government-collapses-premier-de-wever-quits-amid-budget-spat-5083584",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T20:35:00Z",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A kínai kereskedelmi minisztérium szombaton közölte, hogy beidézte a General Motorst és más amerikai autógyártókat, és határozottan ellenzi a kínai összekapcsolt járműveket legalább 2042-ig kitiltó törvényjavaslatot, amelyet a képviselőház szerdán egyhangúlag elfogadott. Rand Paul szenátor csütörtökön és pénteken is megakadályozta a gyorsított szenátusi elfogadást. A GM vezérigazgatója, Mary Barra korábban levélben támogatta a javaslatot.",
+     "symbols": [
+      "GM"
+     ],
+     "title": "Kína berendelte a GM-et és más amerikai autógyártókat az összekapcsolt járművekről szóló amerikai törvényjavaslat miatt",
+     "url": "https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill-5083484",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T20:35:00Z",
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "Az amerikai kereskedelmi képviselet (USTR) pénteken a strukturális túlkapacitásra hivatkozva ésszerűtlennek minősítette Mexikó gyártási gyakorlatát, de Section 301-es vámokat nem jelentett be, intézkedéseket később javasol. A mexikói gazdasági minisztérium szombaton elutasította a megállapításokat; egy amerikai tisztviselő szerint a G20-csúcson nem várható kereskedelmi megállapodás.",
+     "symbols": [],
+     "title": "Az USA ésszerűtlennek nevezte Mexikó gyártási gyakorlatát, de egyelőre nem vet ki új vámokat",
+     "url": "https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T20:35:00Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A húszik által irányított Saba hírügynökség szerint szaúdi légicsapások egy szaadai fogvatartási létesítményt találtak el, legalább 55 ember meghalt és 27 megsebesült. A Reuters az áldozatok számát nem tudta függetlenül ellenőrizni, a helyszínt műholdképekkel azonosította; ez az egyik legsúlyosabb támadás lehet a jemeni háború nyári újraindulása óta.",
+     "symbols": [],
+     "title": "Húszi hírügynökség: legalább 55 halott egy jemeni fogolytábort ért szaúdi légicsapásban",
+     "url": "https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T20:35:00Z",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TheStreet",
+     "summary": "A Micron december 10-én bejelentette, hogy elsőként szállított minősített autóipari LPDDR6 DRAM-mintákat, amelyek kb. 80%-kal nagyobb sávszélességet kínálnak az LPDDR5X-nél, a mintákat többek között a Qualcomm és a Mobileye kapja. Az S&P Global Mobility adatai szerint az autóipari memóriapiacon a Samsung részesedése 40%-ra nőtt, a Microné 36%-ra csökkent; az új termékből érdemi bevétel a források szerint 2027–2028 előtt nem várható.",
+     "symbols": [
+      "MU"
+     ],
+     "title": "A Micron elsőként szállít autóipari LPDDR6-memóriamintákat, válaszul a Samsung előretörésére",
+     "url": "https://www.thestreet.com/technology/micron-fires-back-samsung-car-memory-crown",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T20:35:00Z",
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St.",
+     "summary": "Bill Gates a CNBC-nek adott interjúban azt mondta, hogy az MI lehetővé tette a bitcoin által használt kriptográfia feltörését, és a pénzügyi rendszerek átépítése kb. öt évig tarthat; technikai bizonyítékot nem mutatott be. A Coinbase vezérigazgatója, Brian Armstrong szerint maga a matematika nincs feltörve, Elon Musk is élesen bírálta Gatest.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "Bill Gates szerint az MI képes feltörni a bitcoin titkosítását, a kriptoszektor vitatja",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/12/bill-gates-says-ai-can-break-bitcoins-encryption-is-he-right/",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-12T20:35:00Z",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "Elon Musk az X-en „fake news”-nak nevezte a New York Post rovatát, amely szerint a december 7-én megszakadt egyesülési tárgyalásokon prémiumot akart a Tesla és diszkontot a SpaceX részvényeiért; azt nem részletezte, mit vitat. A cégek december 7-i közleménye szerint az ár és az értékelés körüli nézeteltérés miatt álltak le a tárgyalások; a Tesla árfolyama egy hónap alatt kb. 11%-ot esett.",
+     "symbols": [
+      "SPCX",
+      "TSLA"
+     ],
+     "title": "Musk „álhírnek” nevezte a New York Post cikkét a Tesla–SpaceX egyesülési tárgyalásokról",
+     "url": "https://www.tikr.com/blog/fake-news-musk-attacks-merger-report-and-now-teslas-slide-has-shrunk-the-gap-that-killed-the-spacex-deal",
      "verified": true
     }
    ],
@@ -483,7 +649,7 @@
     }
    ],
    "summary": "Az amerikai szenátus péntek este 82–14 arányban elfogadta a március 19-ig szóló áthidaló költségvetést, így a szövetségi kormány leállása elkerülhető, a törvény Trump aláírására vár. Pénteken a Nasdaq 1,1%-kal, az S&P 500 0,3%-kal emelkedett, a félvezetőindex 4,2%-ot ugrott, a Dow viszont esett, és mindhárom index kb. 2,5–3,5%-os heti veszteséggel zárt; a Brent 6%-os zuhanása az energiaszektort 4,9%-kal húzta le. Waller és Cook Fed-kormányzó további kamatemeléseket sürgetett. A Nasdaq bejelentette, hogy december 21-től bekerül a Nasdaq-100-ba az Anthropic, a GM, a Hilton, a Kimberly-Clark és a Medline, a CoreWeave kiesik. Az FDA jóváhagyta a Lilly Foundayo tablettáját 2-es típusú cukorbetegségre, az USA pedig vizsgálatot indított az akkumulátor-import miatt.",
-   "updatedAt": "2026-12-12T09:50:00Z",
+   "updatedAt": "2026-12-12T20:35:00Z",
    "watchlist": []
   },
   {
