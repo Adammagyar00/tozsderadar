@@ -1,6 +1,272 @@
 {
- "builtAt": "2026-12-13T15:55:34Z",
+ "builtAt": "2026-12-14T07:55:46Z",
  "digests": [
+  {
+   "calendar": [
+    {
+     "date": "dec. 14.",
+     "event": "G20-csúcs Miamiban (dec. 14–15.); Oracle gyorsjelentés zárás után"
+    },
+    {
+     "date": "dec. 15.",
+     "event": "MNB kamatdöntés (14:00); USA PPI; német ZEW"
+    },
+    {
+     "date": "dec. 16.",
+     "event": "USA kiskereskedelmi forgalom; brit CPI; euróövezeti BMI"
+    },
+    {
+     "date": "dec. 17.",
+     "event": "EKB és BoE kamatdöntés; MNB Inflációs jelentés; Micron és Nike gyorsjelentés"
+    },
+    {
+     "date": "dec. 18.",
+     "event": "Bank of Japan kamatdöntés; négyes opciós lejárat"
+    }
+   ],
+   "date": "2026-12-14",
+   "generatedAt": "2026-12-14T06:38:00Z",
+   "headline": "Erős Tankan és chiprali Ázsiában, emelkedő határidős indexek az Oracle- és Micron-hét előtt; Miamiban ma kezdődik a G20",
+   "items": [
+    {
+     "category": "Globális piacok",
+     "impact": "pozitív",
+     "important": true,
+     "source": "AP · investingLive",
+     "summary": "A Bank of Japan negyedéves Tankan-felmérésében a nagy feldolgozóipari vállalatok hangulatindexe a szeptemberi +24-ről +27-re javult, kissé a várt +26 fölé. A tokiói Nikkei 225 mintegy 2,1%-kal, a dél-koreai Kospi 1,9%-kal emelkedett, ahogy a chiprészvények visszapattantak a múlt heti eladási hullám után. Az erős adat alátámasztja a Bank of Japan pénteki kamatemelésére vonatkozó várakozásokat.",
+     "symbols": [],
+     "title": "Mintegy 2%-kal emelkedett a Nikkei: a Tankan szerint +27-re javult a japán nagy gyártók hangulata",
+     "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "important": true,
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Barron's · Investing.com · Reuters",
+     "summary": "Vasárnap este emelkedtek az amerikai határidős indexek, miután a Wall Street két egymást követő vesztes hetet zárt az MI-beruházások finanszírozása és a kamatemelések miatti aggodalmak közepette. A héten az Oracle hétfő zárás után, a Micron csütörtökön jelent, emellett termelői árindex, kiskereskedelmi forgalom és három külföldi jegybank kamatdöntése jön. Howard Lutnick kereskedelmi miniszter a szenátus előtt az exportkorlátozások felügyeletéről tesz tanúvallomást.",
+     "symbols": [],
+     "title": "Emelkedő határidős indexekkel indul a hét az Oracle és a Micron gyorsjelentései előtt",
+     "url": "https://finance.yahoo.com/m/cb3d07fb-f643-30da-9117-f21890cff1fe/stock-futures-are-rising.html",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "pozitív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "Jamieson Greer amerikai kereskedelmi képviselő vasárnap közölte, hogy a tervezett megállapodás alapján Vietnam az összes amerikai ipari termékre eltörli a vámokat, és szinte minden mezőgazdasági termékre is. A megállapodást a héten, a miami G20-csúcstalálkozón írhatják alá.",
+     "symbols": [],
+     "title": "Greer: Vietnam eltörli a vámokat az összes amerikai ipari termékre, az aláírás a G20-csúcson várható",
+     "url": "https://www.investing.com/news/economy-news/vietnam-to-scrap-tariffs-on-us-industrial-goods-under-trade-deal-5084006",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "Washington szerint a tengeri blokád „gyakorlatilag leállította” az iráni olaj Kínába irányuló exportját; Scott Bessent pénzügyminiszter szerint Kína kőolajimportja novemberben 20%-kal, az idei csúcsra nőtt. Az amerikai állításokat független forrás nem erősítette meg. Az iráni gázvállalat vezetője szerint a háborúban megsérült gázkapacitás mintegy felét helyreállították, a hatóságok szerint a téli fennakadások elkerüléséhez 15–20%-kal kell csökkenteni a hazai energiafelhasználást.",
+     "symbols": [],
+     "title": "USA: a tengeri blokád gyakorlatilag leállította az iráni olajexportot Kínába",
+     "url": "https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "Az európai áramtőzsdéken december elején a hideg és a gyenge szélerőművi termelés miatt 2022 óta nem látott szintre ugrottak az árak, ami a tél további részére is mélyebb energiaválságtól való félelmet kelt. A hormuzi blokád miatt akadozó LNG-szállítások tovább szűkítik a kínálatot, ami a jegybankok kamatcsökkentési mozgásterét is nehezíti.",
+     "symbols": [],
+     "title": "Az európai áramár-turbulencia mélyebb téli energiaválságtól való félelmet kelt",
+     "url": "https://www.investing.com/news/economy-news/european-power-market-turmoil-raises-fears-of-deeper-winter-energy-crisis-5083889",
+     "verified": true
+    },
+    {
+     "category": "Jegybankok",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · BeInCrypto · Investing.com · Reuters",
+     "summary": "Neel Kashkari, a minneapolisi Fed elnöke szerint nem látni jeleit annak, hogy az MI-szektor „teljes buborék” lenne, mert a cégek gyakorlati felhasználást és termelékenységi javulást találnak. Hosszú távon pozitív hatást vár a gazdaságra, de rövid távú zökkenőkkel és rossz befektetésekkel is számol. A BeInCrypto összefoglalója szerint a kriptoeszközökről ismét úgy nyilatkozott, hogy nincs valódi felhasználási területük.",
+     "symbols": [],
+     "title": "Kashkari (Fed): nem látja jeleit, hogy az MI-iparág buborék lenne",
+     "url": "https://www.investing.com/news/economy-news/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-a-bubble-5084027",
+     "verified": true
+    },
+    {
+     "category": "Magyarország",
+     "impact": "semleges",
+     "source": "Portfolio",
+     "summary": "Az MNB kedden tartja idei utolsó kamatdöntő ülését, és megvitatja az új Inflációs jelentést is. A Portfolio szerint a novemberi jegyzőkönyv alapján három tanácstag 25 bázispontos vágást támogatott, de a többség a változatlan 5,50%-os alapkamat mellett szavazott; az elemzők többsége most is tartást vár. A novemberi infláció 2,2% volt, és decembertől évi nyolc kamatdöntés lesz, így a következő ülés február közepén várható.",
+     "symbols": [],
+     "title": "Idén utoljára ülésezik kedden a Monetáris Tanács: novemberben már három tag vágást támogatott",
+     "url": "https://www.portfolio.hu/gazdasag/20261214/iden-utoljara-meg-osszeulnek-az-mnb-ben-marad-az-ovatossag-vagy-tobbsegbe-kerulnek-a-galambok-883138",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · The Telegraph",
+     "summary": "A Telegraph értesülése szerint a BP több mint 60 év után kiszállhat az északi-tengeri olajiparból, a nettó zéró célok és az adóterhek nyomására. A BP júliusban indította el északi-tengeri üzletága eladási folyamatát.",
+     "symbols": [],
+     "title": "Telegraph: a BP a 60 év utáni északi-tengeri kivonulás küszöbén áll",
+     "url": "https://www.telegraph.co.uk/business/2026/12/13/bp-brink-north-sea-exit-after-60-years/",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A BPX Energy észak-louisianai és kelet-texasi földgázeszközökben ad részesedést a SOCAR leányvállalatának; a SOCAR nem operátori részesedést kap egy louisianai projektben, amelynek fúrásai 2027-ben fejeződnek be. A felek keretmegállapodást kötöttek kb. 12 ezer acre kelet-texasi terület közös fejlesztéséről is; a pénzügyi feltételeket nem hozták nyilvánosságra. Az aláírásra a miami G20-csúcson került sor.",
+     "symbols": [],
+     "title": "A BP amerikai palaegysége földgázeszközök eladásáról állapodott meg az azeri SOCAR-ral",
+     "url": "https://www.investing.com/news/stock-market-news/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets-5084090",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A Reuters két, az ügyre rálátó forrása szerint akár karácsonyig véglegesíthetik az Armani első, 15%-os részesedésének eladását, bár egyes részletek még nyitottak. Az értesülések szerint a L'Oréal mintegy 10%-ot, az EssilorLuxottica és az Armani-örökösök egyenként 2–3%-ot vehetnek, az LVMH kimarad. Az Armani-csoport nem kommentálta a hírt.",
+     "symbols": [],
+     "title": "Év végéig létrejöhet az Armani 15%-os részesedésének eladása",
+     "url": "https://www.investing.com/news/stock-market-news/armani-could-seal-by-yearend-deal-for-initial-15-stake-sale-sources-say-5083985",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "investing",
+     "source": "Investing.com · Bloomberg",
+     "summary": "A Boeing közlése szerint a vietnami Sun PhuQuoc Airways akár 20 darab 777-9-es széles törzsű gépet rendel, amelynek értékét a légitársaság 19,5 milliárd dollárra tette. A társaság ezzel az első vietnami 777X-üzemeltető lehet; korábban akár 40 Boeing 787-esre is kötelezettséget vállalt.",
+     "symbols": [],
+     "title": "A vietnami Sun PhuQuoc Airways akár 20 Boeing 777-9-est rendel",
+     "url": "https://www.investing.com/news/stock-market-news/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-5084064",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "important": true,
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Investing.com · The Motley Fool",
+     "summary": "A bitcoin vasárnap 48 ezer dollár körül kereskedett, és a heti zárás előtt történelmi, tíz hetes esési sorozat közelében állt. A Chainalysis szerint egy hét alatt több mint 30 milliárd dollárnyi bitcoin költözött a kvantumszámítógépes támadásnak kitett címekről biztonságosabbakra, miközben a nagy staking-protokollokból is gyorsultak a kivonások.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "48 ezer dollár körül a bitcoin: rekordhosszú, 10 hetes esési sorozat fenyeget, közben 30 Mrd dollárnyi BTC költözött biztonságosabb címekre",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-48k-30bn-062943074.html",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "important": true,
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TheStreet",
+     "summary": "Elon Musk X-bejegyzésében azt írta, hogy a memóriagyártók P/E-mutatói árcsökkenésre utalnak, de a piac gyakran téved. A JPMorgan elemzői szerint a DRAM- és NAND-átlagárak lendülete 2027 első felében tetőzik; 2027-re 38%-os DRAM-, 24%-os NAND- és 96%-os HBM-áremelkedést, 2028-ra viszont NAND-oldalon mintegy 23%-os árcsökkenést várnak. A Micron december 17-én jelent.",
+     "symbols": [
+      "MU"
+     ],
+     "title": "Musk és a JPMorgan jelzése a Micron befektetőinek: a memóriaárak lendülete 2027 első felében tetőzhet",
+     "url": "https://www.thestreet.com/investing/stocks/elon-musk-jpmorgan-blunt-signal-micron-stock-investors",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "A FundaAI kutatócég értesülése szerint egy vezető koreai memóriagyártó jelezte beszállítójának, hogy csökkenti NAND-gyártóberendezés-rendeléseit, és egyes gyárbővítéseket töröl. Az indok a hosszú távú NAND-kereslettel kapcsolatos óvatosság, főként a fogyasztói elektronika gyengesége miatt; a gyártót nem nevezték meg, és a vállalat nem erősítette meg a hírt. A kisebb kínálat a NAND-árakat támaszthatja, ami a Micront is érinti.",
+     "symbols": [
+      "MU"
+     ],
+     "title": "FundaAI: egy koreai memóriagyártó csökkenti NAND-berendezésrendeléseit",
+     "url": "https://www.tikr.com/blog/a-korean-memory-maker-will-reduce-nand-equipment-orders-per-fundaai-less-supply-helps-sandisk-the-reason-doesnt",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · The Telegraph",
+     "summary": "A légiközlekedési ágazat szakmai szervezete arra figyelmeztetett, hogy a SpaceX egyre gyakoribb műholdas rakétaindításai fennakadásokat okozhatnak a repülőtereken világszerte.",
+     "symbols": [
+      "SPCX"
+     ],
+     "title": "A légitársaságok szövetsége szerint Musk SpaceX-rakétaindításai globális légiforgalmi káoszt okozhatnak",
+     "url": "https://uk.finance.yahoo.com/news/musk-spacex-launches-threaten-global-152800858.html",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "The Coin Republic · Cointelegraph",
+     "summary": "A The Coin Republic értesülése szerint egy Arthur Hayes-hez kötött tárca mintegy 1 millió dollár értékben vásárolt HYPE tokent, az árfolyam pedig 4% feletti emelkedéssel 61,75 dollárra kúszott. A Cointelegraph szerint a Hyperliquid rekord, 39 millió dolláros heti díjbevételt ért el, miközben a token egy hét alatt közel 10%-ot esett. A tárca és Hayes kapcsolatát más forrás nem erősítette meg.",
+     "symbols": [
+      "HYPE"
+     ],
+     "title": "Arthur Hayes-hez kötött tárca vásárolt HYPE-ot, 4%-kal emelkedett a token",
+     "url": "https://www.thecoinrepublic.com/2026/12/13/hyperliquid-price-rallies-4-as-hayes-linked-wallet-buys-hype/",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-14T07:34:00Z",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "source": "Bloomberg · Xinhua · Business Today",
+     "summary": "A szingapúri Sembcorp hétfőn bejelentette, hogy 33%-os részesedést vásárol a B.Grimm Power laem chabangi erőműves holdingjában (kb. 2,2 GW gáztüzelésű kapacitás, 18 erőmű) és LNG-beszerző egységében, legfeljebb 11,555 milliárd baht (kb. 441 millió S$) készpénzért. A zárás 2027 első felében várható, a bejelentés után a Sembcorp részvénye több mint 3%-kal emelkedett.",
+     "symbols": [],
+     "title": "A Sembcorp 441 millió szingapúri dollárért 33%-os részesedést vesz a thai B.Grimm Power két gázüzletágában",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/sembcorp-to-buy-stakes-in-units-of-thai-power-supplier-b-grimm",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-14T07:34:00Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "source": "Investing.com (Yahoo Finance) · Gulf-sajtó",
+     "summary": "Az azonnali arany unciánkénti ára nagyjából 0,7%-kal, 3705 dollár körülire csökkent az ázsiai kereskedésben az erősebb dollár és a szigorú Fed-várakozások miatt. A nemesfém a múlt héten 1,6%-ot veszített; a piac a héten az EKB, a Bank of England és a Bank of Japan döntésére figyel.",
+     "symbols": [],
+     "title": "Mintegy 0,7%-kal esett az arany hétfőn, 3705 dollár körül jár a jegybanki hét előtt",
+     "url": "https://www.travelsdubai.com/14-Dec-2026/dubai-gold-loses-ground-global-prices-slide-dollar-3-710",
+     "verified": true
+    }
+   ],
+   "markets": [
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "Fed célsáv",
+     "note": "December 9-én 25 bp-es emelés; a kamatpálya 2027-re további emeléseket jelez",
+     "value": "4,00–4,25%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "EKB betéti ráta",
+     "note": "Október 29-én változatlan; következő döntés: december 17.",
+     "value": "2,50%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "MNB alapkamat",
+     "note": "November 17-én változatlan; következő döntés: december 15.",
+     "value": "5,50%"
+    }
+   ],
+   "summary": "Ázsiában a Nikkei mintegy 2%-ot emelkedett hétfőn, miután a Bank of Japan Tankan-felmérésében a nagy feldolgozóipari cégek hangulatindexe +27-re javult, a Kospi is közel 2%-kal nőtt a chipek visszapattanásával. Az amerikai határidős indexek emelkedéssel nyitották a hetet két vesztes hét után; a héten az Oracle (hétfő) és a Micron (csütörtök) gyorsjelentése, valamint az MNB, az EKB, a Bank of England és a Bank of Japan döntése jön. Jamieson Greer amerikai kereskedelmi képviselő szerint Vietnam eltörli a vámokat az összes amerikai ipari termékre, a megállapodást a G20-csúcson írhatják alá. Az USA szerint a tengeri blokád gyakorlatilag leállította az iráni olajexportot Kínába, a bitcoin pedig 48 ezer dollár körül mozog rekordhosszú heti esési sorozat közelében.",
+   "updatedAt": "2026-12-14T07:34:00Z",
+   "watchlist": []
+  },
   {
    "calendar": [
     {
@@ -243,6 +509,53 @@
      "title": "2027-ben 3%-os nyugdíjemelés és 76 milliárdos nyugdíjas SZÉP-kártya jön, nyugdíjprémium nem lesz",
      "url": "https://www.portfolio.hu/gazdasag/20261213/ez-var-a-magyar-nyugdijasokra-2027-ben-883272",
      "verified": true
+    },
+    {
+     "addedAt": "2026-12-13T18:45:00Z",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "source": "Financial Times (Investing.com · City AM · Business Standard)",
+     "summary": "A Financial Times vasárnapi értesülése szerint az AstraZeneca előrehaladott tárgyalásokat folytat a ritka elhízásos betegségekre fókuszáló Rhythm Pharmaceuticals megvásárlásáról, mintegy 10 milliárd dollár értékben, az októberi, részvényenként 124 dolláros készpénzes ajánlatnál jobb feltételekről. A bejelentés akár már a jövő héten megtörténhet, de a források szerint nincs garancia a megállapodásra; a cégek nem kommentálták. Az ügylet az AstraZeneca Alexion-felvásárlása óta a legnagyobb lenne.",
+     "symbols": [
+      "AZN",
+      "RYTM"
+     ],
+     "title": "FT: az AstraZeneca közel jár a Rhythm Pharmaceuticals mintegy 10 milliárd dolláros felvásárlásához",
+     "url": "https://www.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5083865",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-13T18:45:00Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "source": "SCMP · Reuters (Korea Herald) · ANI",
+     "summary": "A kínai elnök vasárnap megérkezett Miamiba a hétfőn kezdődő G20-csúcsra. Trump kedd este a Trump National Doral golfüdülőben vacsorán látja vendégül, a Fehér Ház szerint azonban a „meglehetősen kötetlen” találkozón nem várhatók jelentős bejelentések; a fő téma a január 10-én lejáró kereskedelmi fegyverszünet lehet, amelynek meghosszabbítását Trump csütörtökön megígérte, Peking viszont ezt még nem erősítette meg.",
+     "symbols": [],
+     "title": "Hszi Csin-ping megérkezett Miamiba; a Fehér Ház szerint a keddi Trump–Hszi vacsorán nem várhatók nagy bejelentések",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-13T18:45:00Z",
+     "category": "Magyarország",
+     "impact": "semleges",
+     "source": "Portfolio · Világgazdaság · AzÜzlet",
+     "summary": "A gazdasági és energiaügyi miniszter szerint a kormány a jövőben alacsonyabb támogatási intenzitással és szigorúbb szakmai feltételekkel osztja a beruházási pénzeket, előnyben részesítve a K+F-et, a magyar tulajdonú cégeket és az elmaradott térségeket. A Magyar Közlönyben megjelent döntés szerint 31 milliárd forint vissza nem térítendő támogatást kap 22 beruházási projekt (összesen mintegy 242 milliárd forint értékben); az összeg több mint fele az autóiparba megy, a legnagyobb kedvezményezettek között az Unilever nyírbátori és a Magna vecsési fejlesztése van.",
+     "symbols": [],
+     "title": "Kapitány István: kevesebb állami támogatás, szigorúbb feltételek jönnek a vállalati beruházásoknál",
+     "url": "https://www.portfolio.hu/gazdasag/20261213/uj-vilag-jon-a-magyar-beruhazasoknal-kevesebb-tamogatast-adnanak-szigorubb-feltetelekkel-883310",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-13T20:40:00Z",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "source": "Reuters (US News) · Arab News · Business Recorder",
+     "summary": "A Reuters által idézett iráni Forradalmi Gárda szerint vasárnap hajnal óta öt tanker futott tengeri aknára és gyulladt ki a Hormuzi-szorosban, annak ellenére, hogy egyes hajókat amerikai repülőgépek kísértek; más tudósítások (Arab News) háromról írnak. A Gárda egy amerikai MQ-9 drón elvesztését is állítja. Az iráni állításokat független forrás egyelőre nem erősítette meg, az USA korábban hasonló iráni aknás állítást hamisnak nevezett.",
+     "symbols": [],
+     "title": "Iráni Forradalmi Gárda: vasárnap hajnal óta több tanker aknára futott és kigyulladt a Hormuzi-szorosban",
+     "url": "https://www.brecorder.com/news/40453419/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
+     "verified": false
     }
    ],
    "markets": [
@@ -269,7 +582,7 @@
     }
    ],
    "summary": "Hétvégén a piacok zárva voltak, a figyelem a hétfőn Miamiban kezdődő G20-csúcsra irányul, ahol Trump várhatóan aláírja a vietnami kereskedelmi megállapodást, és találkozik Hszi Csin-pinggel; az amerikai–kínai kereskedelmi fegyverszünet január 10-én jár le. Kedden az MNB kamatdöntése következik: a megkérdezett elemzők többsége változatlan, 5,50%-os alapkamatot vár, és a jövő héten az EKB, a Bank of England és a Bank of Japan is dönt. A Reuters szerint Alice Huang hivatalos távozása után is hónapokig irányította a Megaspeedhez kötődő kínai céget, az Anthropic első nagy befektetője, Jaan Tallinn pedig az FT-nek a fejlettebb MI-modellek tanításának leállítását sürgette. Az APEXX fizetési szolgáltatónál történt adatlopás több mint 575 ezer légiutast érintett a Ryanairnél, a Jet2-nél és a Wizz Airnél.",
-   "updatedAt": "2026-12-13T15:40:00Z",
+   "updatedAt": "2026-12-13T20:41:00Z",
    "watchlist": []
   },
   {
@@ -46060,13 +46373,13 @@
    "id": "2026-12-11-us-funding-deadline"
   },
   {
-   "actual": "",
+   "actual": "+27",
    "country": "JP",
    "date": "2026-12-14",
    "event": "BoJ Tankan felmérés (december) – nagy feldolgozóipari vállalatok",
-   "forecast": "",
+   "forecast": "+26",
    "importance": 2,
-   "note": "A cégek szeptemberben decemberre +21-et vártak.",
+   "note": "A nagy feldolgozóipari cégek hangulatindexe szeptember +24 után +27; a konszenzus +26 volt (Jiji-felmérés). Forrás: investingLive, AP-tudósítás.",
    "previous": "+24 (szept.)",
    "source": "Bank of Japan · Jiji",
    "symbols": [],
@@ -46178,8 +46491,9 @@
    "country": "HU",
    "date": "2026-12-15",
    "event": "MNB kamatdöntés",
-   "forecast": "",
+   "forecast": "5,50% (változatlan)",
    "importance": 3,
+   "note": "Az elemzők többsége tartást vár (Portfolio, VG); az ülésen az új Inflációs jelentést is megvitatják. 2027-től évi nyolc kamatdöntés.",
    "previous": "5,50%",
    "source": "MNB (2026-os ülésnaptár)",
    "time": "14:00",
