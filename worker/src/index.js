@@ -235,12 +235,16 @@ function parseFeed(xml, symbols) {
 }
 // A hírfolyamok összefésülése a korábbi listával (link szerint egyedi), 48 órára visszamenőleg
 async function collectFeeds(old, list, headers) {
-  const got = await Promise.all(list.map(async ([url, symbols]) => {
+  const log = [];
+  const got = await Promise.all(list.map(async ([url, symbols], i) => {
     try {
       const r = await fetch(url, { headers });
       const xml = r.ok ? await r.text() : "";
-      return /<rss[\s>]|<channel[\s>]/i.test(xml) ? parseFeed(xml, symbols) : null; // HTML (pl. robotszűrő) = hiba
-    } catch { return null; }
+      const rss = /<rss[\s>]|<channel[\s>]/i.test(xml);
+      const items = rss ? parseFeed(xml, symbols) : null; // HTML (pl. robotszűrő, beleegyezési oldal) = hiba
+      log[i] = r.status + (r.ok && !rss ? " html " + new URL(r.url || url).host : "") + (items ? " " + items.length : "");
+      return items;
+    } catch (e) { log[i] = "hiba: " + String(e && e.message || e).slice(0, 60); return null; }
   }));
   const items = new Map((old || []).map((x) => [x.link, { ...x }]));
   for (const g of got) for (const x of g || []) {
@@ -250,7 +254,7 @@ async function collectFeeds(old, list, headers) {
   }
   const cutoff = isoSec(Date.now() - FEED_KEEP_MS);
   const keep = [...items.values()].filter((x) => x.published >= cutoff).sort((a, b) => (a.published < b.published ? 1 : a.published > b.published ? -1 : 0)).slice(0, FEED_MAX);
-  return { ok: got.filter(Boolean).length, keep };
+  return { ok: got.filter(Boolean).length, keep, log };
 }
 const feedWords = (t) => new Set((String(t).toLowerCase().match(/[a-z0-9]+/g) || []).filter((w) => w.length > 2));
 // Szinte azonos cím (a szavak legalább 60%-a közös): ugyanaz a hír, más kiadónál
@@ -894,7 +898,9 @@ export class Store {
       const keep = inv.keep.filter((x) => { const w = feedWords(x.title); return !ylinks.has(x.link) && !FEED_NOISE.test(x.title) && !yw.some((v) => sameStory(w, v)); });
       await this.feedPut("investing", { source: "Investing.com RSS", updatedAt: same(oldI.items, keep) && oldI.updatedAt || iso, fetchedAt: iso, items: keep });
     }
-    await this.state.storage.put("feed:meta", { at: now, last: { at: iso, yahooFeeds: y.ok + "/" + list.length, yahooItems: ykeep.length, investingFeeds: inv.ok + "/" + INVESTING_FEEDS.length } });
+    const short = (u) => u.replace(/^https:\/\/(www\.)?/, "").replace(/\?s=([^&]*).*/, (m, s) => "?s=" + decodeURIComponent(s).slice(0, 24));
+    await this.state.storage.put("feed:meta", { at: now, last: { at: iso, yahooFeeds: y.ok + "/" + list.length, yahooItems: ykeep.length, investingFeeds: inv.ok + "/" + INVESTING_FEEDS.length,
+      detail: [...list.map(([u], i) => short(u) + ": " + y.log[i]), ...INVESTING_FEEDS.map((u, i) => short(u) + ": " + inv.log[i])] } });
   }
 
   // A napi kiadás: a közzétett (frissebb) példány, ha van, különben a GitHubos data.json
