@@ -177,6 +177,90 @@ async function news(url, origin) {
   return json({ source: "Yahoo Finance", news: out }, origin);
 }
 
+// ---- Yahoo Finance és Investing.com hírfolyamok (a Claude-frissítések forrása) ----
+// Ugyanaz, mint a tools/fetch_news.py, csak nem a GitHub ütemezése futtatja (az naponta csak 1-2-szer
+// indult el), hanem a worker percenkénti időzítője, 15 percenként: az elmúlt 48 óra hírei, link szerint
+// egyedi, legfeljebb 250. Az Investing.com-hírekből kimarad, ami a Yahoo-hírfolyamban már szerepel.
+const FEED_KEEP_MS = 48 * 3600000;
+const FEED_MAX = 250;
+const FEED_UA = { "User-Agent": "Mozilla/5.0 (TozsdeRadar news fetcher)" };
+const FEED_BROWSER = { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", Accept: "application/rss+xml, application/xml;q=0.9, */*;q=0.8" };
+const INVESTING_FEEDS = [
+  "https://www.investing.com/rss/news.rss", // minden hír
+  "https://www.investing.com/rss/news_25.rss", // tőzsde
+  "https://www.investing.com/rss/news_14.rss", // gazdaság
+  "https://www.investing.com/rss/news_95.rss", // makroadatok
+  "https://www.investing.com/rss/news_1.rss", // deviza
+  "https://www.investing.com/rss/news_11.rss", // nyersanyagok
+  "https://www.investing.com/rss/news_301.rss", // kripto
+];
+// Automatikusan generált, tömeges rövidhírek (átiratok, 52 hetes csúcs/mélypont, elemzői célár-módosítások)
+const FEED_NOISE = /^earnings call transcript|hits 52-week (high|low)|^stock (market )?today|price target (raised|lowered|cut|maintained)|^(earnings|ex-dividend) (reminder|alert)/i;
+const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“", ndash: "–", mdash: "—", hellip: "…", euro: "€", pound: "£", copy: "©", reg: "®", trade: "™" };
+const unentity = (s) => s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => {
+  if (e[0] !== "#") return ENTITIES[e] ?? m;
+  const c = e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+  try { return String.fromCodePoint(c); } catch { return m; }
+});
+// Egy elem szövege egy RSS-tételből (CDATA szó szerint, különben az XML-entitások feloldásával)
+const feedTag = (xml, tag) => {
+  const m = xml.match(new RegExp("<" + tag + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + tag + ">", "i"));
+  if (!m) return "";
+  const s = m[1].trim(), cd = s.match(/^<!\[CDATA\[([\s\S]*?)\]\]>$/);
+  return (cd ? cd[1] : unentity(s)).trim();
+};
+const feedClean = (s, n = 400) => unentity(String(s || "").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim().slice(0, n);
+const isoSec = (t) => new Date(t).toISOString().replace(/\.\d{3}Z$/, "Z");
+// RFC 822 (Yahoo) vagy "ÉÉÉÉ-HH-NN ÓÓ:PP:MM" (Investing.com, UTC)
+const feedTime = (pub) => {
+  const s = String(pub || "").trim();
+  const t = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/.test(s) ? Date.parse(s.replace(" ", "T") + "Z") : Date.parse(s);
+  return isoSec(isNaN(t) ? Date.now() : t);
+};
+function parseFeed(xml, symbols) {
+  const out = [];
+  for (const it of xml.match(/<item(?:\s[^>]*)?>[\s\S]*?<\/item>/gi) || []) {
+    const title = feedClean(feedTag(it, "title"), 300), link = feedTag(it, "link");
+    if (!title || !link) continue;
+    out.push({
+      title,
+      link: link.includes("finance.yahoo.com") ? link.split("?")[0] : link,
+      published: feedTime(feedTag(it, "pubDate")),
+      publisher: feedTag(it, "source") || feedTag(it, "author"),
+      summary: feedClean(feedTag(it, "description")),
+      symbols: symbols || [],
+    });
+  }
+  return out;
+}
+// A hírfolyamok összefésülése a korábbi listával (link szerint egyedi), 48 órára visszamenőleg
+async function collectFeeds(old, list, headers) {
+  const got = await Promise.all(list.map(async ([url, symbols]) => {
+    try {
+      const r = await fetch(url, { headers });
+      const xml = r.ok ? await r.text() : "";
+      return /<rss[\s>]|<channel[\s>]/i.test(xml) ? parseFeed(xml, symbols) : null; // HTML (pl. robotszűrő) = hiba
+    } catch { return null; }
+  }));
+  const items = new Map((old || []).map((x) => [x.link, { ...x }]));
+  for (const g of got) for (const x of g || []) {
+    const prev = items.get(x.link);
+    if (prev) prev.symbols = [...new Set([...(prev.symbols || []), ...x.symbols])].sort();
+    else items.set(x.link, x);
+  }
+  const cutoff = isoSec(Date.now() - FEED_KEEP_MS);
+  const keep = [...items.values()].filter((x) => x.published >= cutoff).sort((a, b) => (a.published < b.published ? 1 : a.published > b.published ? -1 : 0)).slice(0, FEED_MAX);
+  return { ok: got.filter(Boolean).length, keep };
+}
+const feedWords = (t) => new Set((String(t).toLowerCase().match(/[a-z0-9]+/g) || []).filter((w) => w.length > 2));
+// Szinte azonos cím (a szavak legalább 60%-a közös): ugyanaz a hír, más kiadónál
+const sameStory = (wa, wb) => {
+  if (!wa.size || !wb.size) return false;
+  let n = 0;
+  for (const w of wa) if (wb.has(w)) n++;
+  return n / Math.min(wa.size, wb.size) >= 0.6;
+};
+
 // A CNN „Fear & Greed” részvénypiaci hangulatindexe (a böngésző közvetlenül nem kérheti le)
 let fngCache = null;
 async function fng(origin) {
@@ -216,6 +300,11 @@ export default {
       if (request.method === "OPTIONS") return new Response(null, { headers: { "access-control-allow-origin": "*", "access-control-allow-methods": "GET, POST", "access-control-allow-headers": "content-type, x-publish-key", "access-control-max-age": "86400" } });
       const res = await store(env).fetch("https://store" + url.pathname, { method: request.method, headers: request.method === "POST" ? { "x-publish-key": request.headers.get("x-publish-key") || "" } : {}, body: request.method === "POST" ? request.body : undefined });
       return new Response(res.body, { status: res.status, headers: { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": "*", "cache-control": "no-store" } });
+    }
+    // A Yahoo Finance és az Investing.com hírfolyama (15 percenként frissül), a Claude-frissítések innen olvassák
+    if (url.pathname === "/yahoo_news.json" || url.pathname === "/investing_news.json" || url.pathname === "/feedmeta") {
+      const res = await store(env).fetch("https://store" + url.pathname);
+      return new Response(res.body, { status: res.status, headers: { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": "*", "cache-control": "max-age=60" } });
     }
     if (url.pathname === "/widget") {
       // Az Android-widget adatai; a szinkronkód a kulcs, ugyanúgy, mint a /sync-nél
@@ -268,6 +357,8 @@ export default {
   // Percenként: a szerveroldali riasztások (Telegram) és az esti összefoglaló
   async scheduled(event, env, ctx) {
     ctx.waitUntil(store(env).fetch("https://store/cron", { method: "POST" }));
+    // külön kérésben, hogy a hírfolyamok letöltése ne a riasztások és az összefoglalók keretéből menjen
+    ctx.waitUntil(store(env).fetch("https://store/newscron", { method: "POST" }));
   },
 };
 
@@ -665,6 +756,12 @@ export class Store {
     const reply = (obj, status = 200) => new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json; charset=utf-8" } });
     try {
       if (url.pathname === "/cron") { await this.cron(); return reply({ ok: true }); }
+      if (url.pathname === "/newscron") { await this.newsCron(); return reply({ ok: true }); }
+      if (url.pathname === "/feedmeta") return reply((await this.state.storage.get("feed:meta")) || {});
+      if (url.pathname === "/yahoo_news.json" || url.pathname === "/investing_news.json") {
+        const f = await this.feedGet(url.pathname.slice(1, -"_news.json".length));
+        return f ? reply(f) : reply({ error: "még nincs adat" }, 404);
+      }
       if (url.pathname === "/tg") { await this.telegram(JSON.parse(await request.text() || "{}")); return reply({ ok: true }); }
       const id = request.method === "POST" ? null : url.searchParams.get("id");
       if (url.pathname === "/sync" && request.method === "GET") {
@@ -743,6 +840,61 @@ export class Store {
     const text = await new Response(new Blob([all]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
     this.pubCache = { builtAt: meta.builtAt, text, data: null };
     return text;
+  }
+
+  // ---- Hírfolyamok (Yahoo Finance, Investing.com): gzip-pel tömörítve a tárolóban ----
+  async feedGet(name) {
+    const v = await this.state.storage.get("feed:" + name);
+    if (!v) return null;
+    try { return JSON.parse(await new Response(new Blob([v]).stream().pipeThrough(new DecompressionStream("gzip"))).text()); } catch { return null; }
+  }
+  async feedPut(name, obj) {
+    for (;;) {
+      const gz = await new Response(new Blob([JSON.stringify(obj)]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();
+      // egy tárolt érték legfeljebb ~128 KB lehet: ha nem fér el, a legrégebbi hírek maradnak ki
+      if (gz.byteLength <= 120000 || obj.items.length <= 20) { await this.state.storage.put("feed:" + name, gz); return; }
+      obj = { ...obj, items: obj.items.slice(0, Math.floor(obj.items.length * 0.8)) };
+    }
+  }
+  // 15 percenként (:11, :26, :41, :56), hogy a :30-as Claude-frissítések friss hírfolyamot kapjanak; kimaradás után azonnal
+  async newsCron() {
+    const st = (await this.state.storage.get("feed:meta")) || {};
+    const now = Date.now();
+    if (st.at && now - st.at < 5 * 60000) return;
+    if (st.at && budapest().minute % 15 !== 11 && now - st.at < 20 * 60000) return;
+    await this.state.storage.put("feed:meta", { ...st, at: now });
+    // a figyelőlista Yahoo-jelöléssel: kriptónál -USD, európai ETF-nél a tőzsdei jelölés (prices.json)
+    let data = {}, P = {};
+    try { data = (await this.siteData()) || {}; } catch { data = {}; }
+    try { const r = await fetch(SITE + "prices.json?t=" + now); P = r.ok ? (await r.json()).quotes || {} : {}; } catch { P = {}; }
+    const syms = new Map();
+    for (const w of data.watchlist || []) {
+      const sym = String(w.symbol || "").toUpperCase();
+      if (!sym) continue;
+      if (String(w.type || "").toLowerCase().startsWith("kripto")) syms.set(sym + "-USD", sym);
+      else if (P[sym] && P[sym].listing) syms.set(P[sym].listing, sym);
+      else syms.set(sym.replace(/\./g, "-"), sym);
+    }
+    const hl = (s) => "https://feeds.finance.yahoo.com/rss/2.0/headline?" + new URLSearchParams({ s, region: "US", lang: "en-US" });
+    const list = [["https://finance.yahoo.com/news/rssindex", null], [hl("^GSPC,^IXIC,^DJI,GC=F,CL=F,EURUSD=X"), null]];
+    const keys = [...syms.keys()];
+    for (let i = 0; i < keys.length; i += 8) { const c = keys.slice(i, i + 8); list.push([hl(c.join(",")), c.map((k) => syms.get(k))]); }
+    // első futáskor a GitHubon lévő utolsó fájlból indulunk, hogy meglegyen a 48 órás előzmény
+    const seed = async (name) => { try { const r = await fetch("https://raw.githubusercontent.com/Adammagyar00/tozsderadar/main/" + name + "_news.json"); return r.ok ? await r.json() : null; } catch { return null; } };
+    const iso = isoSec(now), same = (a, b) => JSON.stringify(a || []) === JSON.stringify(b || []);
+    const oldY = (await this.feedGet("yahoo")) || (await seed("yahoo")) || {};
+    const y = await collectFeeds(oldY.items, list, FEED_UA);
+    if (y.ok) await this.feedPut("yahoo", { source: "Yahoo Finance RSS", updatedAt: same(oldY.items, y.keep) && oldY.updatedAt || iso, fetchedAt: iso, items: y.keep });
+    // Investing.com: ami a Yahoo-hírek között már megvan (ugyanaz a link vagy szinte azonos cím), az kimarad
+    const ykeep = y.ok ? y.keep : oldY.items || [];
+    const oldI = (await this.feedGet("investing")) || (await seed("investing")) || {};
+    const inv = await collectFeeds(oldI.items, INVESTING_FEEDS.map((u) => [u, null]), FEED_BROWSER);
+    if (inv.ok) {
+      const ylinks = new Set(ykeep.map((x) => x.link)), yw = ykeep.map((x) => feedWords(x.title));
+      const keep = inv.keep.filter((x) => { const w = feedWords(x.title); return !ylinks.has(x.link) && !FEED_NOISE.test(x.title) && !yw.some((v) => sameStory(w, v)); });
+      await this.feedPut("investing", { source: "Investing.com RSS", updatedAt: same(oldI.items, keep) && oldI.updatedAt || iso, fetchedAt: iso, items: keep });
+    }
+    await this.state.storage.put("feed:meta", { at: now, last: { at: iso, yahooFeeds: y.ok + "/" + list.length, yahooItems: ykeep.length, investingFeeds: inv.ok + "/" + INVESTING_FEEDS.length } });
   }
 
   // A napi kiadás: a közzétett (frissebb) példány, ha van, különben a GitHubos data.json
