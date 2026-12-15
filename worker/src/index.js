@@ -236,9 +236,9 @@ function parseFeed(xml, symbols) {
 // A hírfolyamok összefésülése a korábbi listával (link szerint egyedi), 48 órára visszamenőleg
 async function collectFeeds(old, list, headers) {
   const log = [];
-  const got = await Promise.all(list.map(async ([url, symbols], i) => {
+  const got = await Promise.all(list.map(async ([url, symbols, h], i) => {
     try {
-      const r = await fetch(url, { headers });
+      const r = await fetch(url, { headers: h || headers });
       const xml = r.ok ? await r.text() : "";
       const rss = /<rss[\s>]|<channel[\s>]/i.test(xml);
       const items = rss ? parseFeed(xml, symbols) : null; // HTML (pl. robotszűrő, beleegyezési oldal) = hiba
@@ -256,6 +256,16 @@ async function collectFeeds(old, list, headers) {
   const keep = [...items.values()].filter((x) => x.published >= cutoff).sort((a, b) => (a.published < b.published ? 1 : a.published > b.published ? -1 : 0)).slice(0, FEED_MAX);
   return { ok: got.filter(Boolean).length, keep, log };
 }
+// Két hírlista egyesítése link szerint (a jelölések összevonásával)
+const mergeFeedItems = (a, b) => {
+  const m = new Map((a || []).map((x) => [x.link, { ...x }]));
+  for (const x of b || []) {
+    const p = m.get(x.link);
+    if (p) p.symbols = [...new Set([...(p.symbols || []), ...(x.symbols || [])])].sort();
+    else m.set(x.link, { ...x });
+  }
+  return [...m.values()];
+};
 const feedWords = (t) => new Set((String(t).toLowerCase().match(/[a-z0-9]+/g) || []).filter((w) => w.length > 2));
 // Szinte azonos cím (a szavak legalább 60%-a közös): ugyanaz a hír, más kiadónál
 const sameStory = (wa, wb) => {
@@ -880,14 +890,17 @@ export class Store {
       else syms.set(sym.replace(/\./g, "-"), sym);
     }
     const hl = (s) => "https://feeds.finance.yahoo.com/rss/2.0/headline?" + new URLSearchParams({ s, region: "US", lang: "en-US" });
-    const list = [["https://finance.yahoo.com/news/rssindex", null], [hl("^GSPC,^IXIC,^DJI,GC=F,CL=F,EURUSD=X"), null]];
+    // az általános hírindex a Cloudflare felől 404-et ad a robot-azonosítóra, ezért ezt böngészőként kérjük
+    const list = [["https://finance.yahoo.com/news/rssindex", null, FEED_BROWSER], [hl("^GSPC,^IXIC,^DJI,GC=F,CL=F,EURUSD=X"), null]];
     const keys = [...syms.keys()];
     for (let i = 0; i < keys.length; i += 8) { const c = keys.slice(i, i + 8); list.push([hl(c.join(",")), c.map((k) => syms.get(k))]); }
-    // első futáskor a GitHubon lévő utolsó fájlból indulunk, hogy meglegyen a 48 órás előzmény
+    // A GitHubon futó régi letöltő (tools/fetch_news.py) fájlja: első futáskor ebből indulunk (48 órás előzmény),
+    // a Yahoo-nál pedig minden futáskor beolvassuk, mert az a Yahoo általános hírindexét is hozza, ha innen nem érhető el
     const seed = async (name) => { try { const r = await fetch("https://raw.githubusercontent.com/Adammagyar00/tozsderadar/main/" + name + "_news.json"); return r.ok ? await r.json() : null; } catch { return null; } };
     const iso = isoSec(now), same = (a, b) => JSON.stringify(a || []) === JSON.stringify(b || []);
-    const oldY = (await this.feedGet("yahoo")) || (await seed("yahoo")) || {};
-    const y = await collectFeeds(oldY.items, list, FEED_UA);
+    const storedY = await this.feedGet("yahoo"), ghY = await seed("yahoo");
+    const oldY = storedY || ghY || {};
+    const y = await collectFeeds(mergeFeedItems(storedY && storedY.items, ghY && ghY.items), list, FEED_UA);
     if (y.ok) await this.feedPut("yahoo", { source: "Yahoo Finance RSS", updatedAt: same(oldY.items, y.keep) && oldY.updatedAt || iso, fetchedAt: iso, items: y.keep });
     // Investing.com: ami a Yahoo-hírek között már megvan (ugyanaz a link vagy szinte azonos cím), az kimarad
     const ykeep = y.ok ? y.keep : oldY.items || [];
