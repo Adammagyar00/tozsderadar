@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-19T09:56:00Z",
+ "builtAt": "2026-12-19T15:56:00Z",
  "digests": [
   {
    "calendar": [
@@ -635,6 +635,178 @@
      "title": "A First Brands csődgondnoka megtámadja a Weil ügyvédi iroda 165 millió dolláros díjigényét",
      "url": "https://www.investing.com/news/company-news/first-brands-trustee-challenges-165-million-in-weil-bankruptcy-fees-5096338",
      "verified": true
+    },
+    {
+     "addedAt": "2026-12-19T13:34:32+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Investing.com",
+     "summary": "A Bouygues Telecom, az Iliad-csoporthoz tartozó Free és az Orange aláírta az Altice France-szal az SFR megvásárlásáról szóló megállapodást 20,35 milliárd eurós vállalatértéken; aláíráskor 750 millió eurót fizetnek előlegként. Az eszközök kb. 42%-a a Bouygues-hoz, 31%-a a Free-hez, 27%-a az Orange-hoz kerül. Az ügylet versenyhatósági jóváhagyásra vár, mert négyről háromra csökkentené a francia mobilszolgáltatók számát; a zárás 2027 végéig várható.",
+     "symbols": [
+      "EN.PA",
+      "ORA.PA",
+      "ILD.PA"
+     ],
+     "title": "Aláírták: 20,35 milliárd euróért veszi meg az SFR-t a Bouygues, a Free és az Orange",
+     "url": "https://www.investing.com/news/stock-market-news/bouygues-iliads-free-orange-sign-deal-to-buy-sfr-for-2035-bln-5096453",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-19T13:34:32+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Investing.com",
+     "summary": "Az amerikai kereskedelmi minisztérium pénteken 10 tajvani céget és két magánszemélyt vett fel az Entity Listre, hogy megakadályozza a fejlett MI-chipek Kínába jutását. Tajvan gazdasági minisztériuma szombaton bejelentette, hogy a hatóságok felkeresik a listázott cégeket és megvizsgálják exportjukat; két cég, a Flying Tiger és a Long Wins, a tajvani hatóságok szerint érintett lehet az Nvidia-chipek csempészésében.",
+     "symbols": [
+      "NVDA"
+     ],
+     "title": "Tajvan vizsgálja az amerikai feketelistára tett cégeket MI-chipek csempészése miatt",
+     "url": "https://www.investing.com/news/economy-news/taiwan-to-investigate-usblacklisted-firms-over-alleged-ai-chip-smuggling-5096435",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-19T13:34:32+01:00",
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Investing.com",
+     "summary": "A kínai kereskedelmi minisztérium a felülvizsgálat lezárásával 2031-ig fenntartja a szintetikus EPDM-gumi importjára kivetett vámokat december 20-tól. Az amerikai gyártókra (Dow, ExxonMobil) 214,9–222%, az uniósokra 14,7–31,7%, a dél-koreaiakra 12,5–24,5% vonatkozik.",
+     "symbols": [
+      "DOW",
+      "XOM"
+     ],
+     "title": "Kína további öt évre meghosszabbította az amerikai, uniós és dél-koreai EPDM-gumira kivetett dömpingellenes vámokat",
+     "url": "https://www.investing.com/news/economy-news/china-extends-rubber-antidumping-duties-on-us-eu-and-south-korea-5096395",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-19T13:34:32+01:00",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Stocktwits",
+     "summary": "Az ether kéthetes csúcsra drágult, miközben ismét pénz áramlik az ETH-alapú ETF-ekbe. A fordulat az S&P Global Ratings jelentését követte, amely a kriptohitelezésre használt négy blokklánc közül az Ethereumnak adta a legalacsonyabb kockázati pontszámot (1-es a hatfokú skálán; a Solana és az Arbitrum 2-es, a Base 3-as értékelést kapott).",
+     "symbols": [
+      "ETH"
+     ],
+     "title": "Kéthetes csúcsra emelkedett az ether, visszatértek az ETF-beáramlások; az S&P Global az Ethereumot ítélte a legkisebb kockázatúnak",
+     "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/ethereum-hits-2-week-high-as-etf-inflows-return-s-and-p-ranks-eth-lowest-risk-score/cNdIYAURadP",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-19T13:34:32+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "A Micron a december 17-i gyorsjelentési konferenciahíváson közölte, hogy az évtized végéig lekötötte az ASML DUV- és EUV-gépeit, és előlegfizetéssel biztosítja az EUV-kapacitást. A TIKR elemzése szerint ez az ASML-nek is kedvező.",
+     "symbols": [
+      "MU",
+      "ASML"
+     ],
+     "title": "A Micron előre fizet, hogy az évtized végéig biztosítsa az ASML EUV-kapacitását",
+     "url": "https://www.tikr.com/blog/micron-is-paying-in-advance-to-secure-euv-capacity-through-the-end-of-the-decade-thats-great-news-for-asml",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-19T13:34:32+01:00",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "Az amerikai energiaszabályozó (FERC) december 17-én 5–0 arányban engedélyezte a 17,8 mérföldes gázvezetéket az Oracle új-mexikói Project Jupiter adatközpont-kampuszához; az Oracle részvénye aznap 7%-ot emelkedett. A kampuszt a Bloom Energy üzemanyagcellái látnák el árammal (az Oracle áprilisi közleménye szerint legfeljebb 2,45 GW kapacitással), ezek üzemeltetéséhez azonban még új-mexikói légszennyezési engedély kell, amelynek vizsgálata 2027-ben is folytatódik.",
+     "symbols": [
+      "BE",
+      "ORCL"
+     ],
+     "title": "Jóváhagyták az Oracle Project Jupiter gázvezetékét, a Bloom Energy üzemanyagcellái a kulcsszereplők",
+     "url": "https://www.tikr.com/blog/oracles-jupiter-pipeline-approval-is-bigger-news-for-bloom-energy-than-for-oracle",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-19T13:34:32+01:00",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "The Crypto Times",
+     "summary": "A The Crypto Times szerint a HYPE szombaton közel 5%-kal, nagyjából 66 dollárra drágult, miközben hat tárca összesen 1,93 millió HYPE-ot (kb. 128 millió dollár) stake-elt a Bitwise validátoránál. A stake-elési adatot független forrás nem erősítette meg, a Bitwise nem kommentálta.",
+     "symbols": [
+      "HYPE"
+     ],
+     "title": "Mintegy 5%-kal 66 dollár fölé erősödött a HYPE, értesülések szerint 128 millió dollárnyi tokent stake-eltek a Bitwise validátoránál",
+     "url": "https://cryptotimes.io/2026/12/19/hyperliquid-hype-price-recovers-above-66-amid-128m-bitwise-staking-move",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-19T13:34:32+01:00",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "source": "IRGC közlése (PressTV, Shafaq News)",
+     "summary": "Az IRGC haditengerészete közölte, hogy két, általa „engedély nélküli útvonalon” haladó tanker aknára futott és kigyulladt a Hormuzi-szorosban, az egyik az ománi Umm al-Ganam-sziget közelében. A hajókat nem nevezték meg; az állítást független forrás nem erősítette meg, és az amerikai Központi Parancsnokság korábban több hasonló iráni aknás bejelentést vitatott.",
+     "symbols": [
+      "BZ=F",
+      "CL=F"
+     ],
+     "title": "Az iráni Forradalmi Gárda szerint szombaton újabb két tanker futott aknára a Hormuzi-szorosban",
+     "url": "https://presstv.co.uk/Detail/2026/12/19/783534/irgc-navy-two-more-trespassing-oil-tankers-hit-naval-mines-in-strait-of-hormuz-go-up-in-flames",
+     "verified": false
+    },
+    {
+     "addedAt": "2026-12-19T16:34:06+01:00",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A chilei környezetvédelmi hatóság (SMA) bírósági úton kéri a Los Bronces bánya 30 napos felfüggesztését, miután szombaton újabb kiömlést jelentettek: savas, fémtartalmú oldat került a Santiago ivóvizét adó Mapocho folyó egyik mellékágába. A november vége óta ismétlődő szennyezéseket az Anglo American a szokatlanul gyors andoki hóolvadással magyarázza. A bánya tavaly mintegy 165 ezer tonna rezet termelt.",
+     "symbols": [
+      "AAL.L"
+     ],
+     "title": "Chilei hatóság 30 napos leállítást kér az Anglo American Los Bronces rézbányájánál",
+     "url": "https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-19T16:34:06+01:00",
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "Szombat reggel tűz keletkezett a Safran Landing Systems kelet-franciaországi, magas kockázatú (Seveso) besorolású molsheimi telephelyén, egy oldószereket és savakat tároló raktárrészben; négyen könnyebben megsérültek. A tüzet helyi idő szerint 11 óra körül eloltották, a lakosságra vonatkozó bent tartózkodási utasítást feloldották, mert a mérések nem mutattak ki mérgező anyagot. Az üzem repülőgép-kerekeket, karbonfékeket és hidraulikus rendszereket gyárt, többek között a Rafale és az Eurofighter Typhoon vadászgépekhez.",
+     "symbols": [
+      "DFEN",
+      "SAF.PA"
+     ],
+     "title": "Tűz ütött ki a Safran Rafale- és Eurofighter-alkatrészeket gyártó molsheimi üzemében",
+     "url": "https://www.investing.com/news/stock-market-news/fire-breaks-out-at-safran-aerospace-plant-in-highrisk-french-industrial-zone-5096510",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-19T16:34:06+01:00",
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A kolumbiai szenátus 53–24, a képviselőház 102–40 arányban fogadta el a mintegy 50 billió peso (kb. 14,5 milliárd dollár) értékű kiadáscsökkentési és bevételnövelő csomagot, amely nagyjából fele a kormány eredeti céljának. A legnagyobb cégekre ideiglenes, 5 százalékpontos pótadó vonatkozik, a reform pedig kulcsfontosságú egy IMF-hitelkerethez. A független költségvetési bizottság szerint a csomag nem elegendő, a Moody's további reformokat vár.",
+     "symbols": [],
+     "title": "Megszavazta a kolumbiai törvényhozás a megnyirbált adóreformot",
+     "url": "https://www.investing.com/news/economy-news/colombias-congress-passes-watereddown-tax-reform-bill-5096517",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-19T16:34:06+01:00",
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance",
+     "summary": "A Yahoo Finance napi grafikonja szerint a Micron csütörtöki, erős gyorsjelentése után is esett a részvény, ami a Wall Streetet is meglepte. A cikk szerint maguk a memóriaárak figyelmeztető jelet mutatnak, ezek alakulása döntheti el a papír további irányát.",
+     "symbols": [
+      "MU"
+     ],
+     "title": "Yahoo Finance: a memóriaárak a kulcsai a Micron zuhanó árfolyamának",
+     "url": "https://finance.yahoo.com/markets/article/microns-blowout-earnings-show-why-memory-prices-hold-the-key-to-its-crashing-stock-chart-of-the-day-140000095.html",
+     "verified": true
     }
    ],
    "markets": [
@@ -661,7 +833,7 @@
     }
    ],
    "summary": "Az amerikai tőzsdék pénteken harmadik napja emelkedtek: az S&P 500 1,46%-kal 7301 pontra nőtt és a héten mintegy 3,3%-ot erősödött, a Micron és a Nike azonban esett. A Brent 6,8%-os heti drágulással szeptember óta legjobb hetét zárta az iráni tankertámadások miatt. Szombat reggelre élénk kriptoemelkedés jött: a bitcoin 47 ezer dollár fölé, az ether közel 10%-kal ugrott. A SEC eltörölte a régi trade-through szabályt, Trump pedig csapatkivonással fenyegette Dél-Koreát egy kereskedelmi megállapodás hiányában.",
-   "updatedAt": "2026-12-19T10:45:00+01:00",
+   "updatedAt": "2026-12-19T16:34:06+01:00",
    "watchlist": []
   },
   {
