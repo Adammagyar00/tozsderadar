@@ -1,345 +1,345 @@
 {
  "source": "Finnhub",
- "updatedAt": "2026-12-23T09:40:11Z",
+ "updatedAt": "2026-12-23T16:53:13Z",
  "quotes": {
   "VUAA": {
-   "price": 142.16,
-   "change": 0.49,
+   "price": 142.2,
+   "change": 0.52,
    "prevClose": 141.46,
-   "t": 1798017831,
+   "t": 1798043703,
    "listing": "VUAA.L",
    "currency": "USD",
-   "local": 142.16,
+   "local": 142.2,
    "source": "Yahoo Finance (VUAA.L)"
   },
   "DFND": {
-   "price": 9.3624,
-   "change": 0.85,
-   "prevClose": 9.2832,
-   "t": 1798017862,
+   "price": 9.4007,
+   "change": 1.53,
+   "prevClose": 9.2592,
+   "t": 1798043704,
    "listing": "DFND.L",
    "currency": "GBP",
-   "local": 7.327,
+   "local": 7.376,
    "source": "Yahoo Finance (DFND.L)"
   },
   "EQQQ": {
-   "price": 673.5156,
-   "change": 0.73,
-   "prevClose": 668.66,
-   "t": 1798017825,
+   "price": 675.7781,
+   "change": 1.33,
+   "prevClose": 666.9331,
+   "t": 1798043706,
    "listing": "EQQQ.L",
    "currency": "GBp",
-   "local": 52709.0,
+   "local": 53023.0,
    "source": "Yahoo Finance (EQQQ.L)"
   },
   "XDW0": {
-   "price": 74.3057,
-   "change": -0.56,
-   "prevClose": 74.7227,
-   "t": 1798017779,
+   "price": 74.7964,
+   "change": 0.29,
+   "prevClose": 74.5829,
+   "t": 1798043746,
    "listing": "XDW0.DE",
    "currency": "EUR",
-   "local": 69.49,
+   "local": 70.08,
    "source": "Yahoo Finance (XDW0.DE)"
   },
   "DFEN": {
-   "price": 61.6451,
-   "change": 0.65,
-   "prevClose": 61.2495,
-   "t": 1798017783,
+   "price": 61.9247,
+   "change": 1.29,
+   "prevClose": 61.1349,
+   "t": 1798043770,
    "listing": "DFEN.DE",
    "currency": "EUR",
-   "local": 57.65,
+   "local": 58.02,
    "source": "Yahoo Finance (DFEN.DE)"
   },
   "SEMI": {
-   "price": 15.476,
-   "change": 0.23,
+   "price": 15.498,
+   "change": 0.38,
    "prevClose": 15.44,
-   "t": 1798017470,
+   "t": 1798043713,
    "listing": "SEMI.AS",
    "currency": "USD",
-   "local": 15.476,
+   "local": 15.498,
    "source": "Yahoo Finance (SEMI.AS)"
   },
   "MEUD": {
-   "price": 346.8809,
-   "change": 0.79,
-   "prevClose": 344.1542,
-   "t": 1798017821,
+   "price": 347.2461,
+   "change": 1.09,
+   "prevClose": 343.5105,
+   "t": 1798043721,
    "listing": "MEUD.PA",
    "currency": "EUR",
-   "local": 324.4,
+   "local": 325.35,
    "source": "Yahoo Finance (MEUD.PA)"
   },
   "SMH": {
-   "price": 84.62,
-   "change": 0.57,
+   "price": 84.91,
+   "change": 0.92,
    "prevClose": 84.14,
-   "t": 1798017849,
+   "t": 1798043709,
    "listing": "SMH.L",
    "currency": "USD",
-   "local": 84.62,
+   "local": 84.91,
    "source": "Yahoo Finance (SMH.L)"
   },
   "LLY": {
-   "price": 1321.72,
-   "change": 0.5516,
-   "prevClose": 1314.47,
-   "t": 1797973200
+   "price": 1328.17,
+   "change": 0.488,
+   "prevClose": 1321.72,
+   "t": 1798044742
   },
   "MU": {
-   "price": 773.915,
-   "change": -3.2606,
-   "prevClose": 800,
-   "t": 1797973200
+   "price": 763.23,
+   "change": -1.3806,
+   "prevClose": 773.915,
+   "t": 1798044742
   },
   "MRVL": {
-   "price": 161.53,
-   "change": -7.6444,
-   "prevClose": 174.9,
-   "t": 1797973200
+   "price": 159.68,
+   "change": -1.1453,
+   "prevClose": 161.53,
+   "t": 1798044738
   },
   "SPCX": {
-   "price": 150.35,
-   "change": -0.9356,
-   "prevClose": 151.77,
-   "t": 1797973200
+   "price": 157.67,
+   "change": 4.8686,
+   "prevClose": 150.35,
+   "t": 1798044742
   },
   "BE": {
-   "price": 207.01,
-   "change": -1.7606,
-   "prevClose": 210.72,
-   "t": 1797973200
+   "price": 209.7,
+   "change": 1.2995,
+   "prevClose": 207.01,
+   "t": 1798044742
   },
   "JPM": {
-   "price": 307.5,
-   "change": 0.5132,
-   "prevClose": 305.93,
-   "t": 1797973200
+   "price": 308.04,
+   "change": 0.1756,
+   "prevClose": 307.5,
+   "t": 1798044737
   },
   "VOO": {
-   "price": 669.94,
-   "change": -0.3807,
-   "prevClose": 672.5,
-   "t": 1797973200
+   "price": 671.06,
+   "change": 0.1672,
+   "prevClose": 669.94,
+   "t": 1798044743
   },
   "QQQ": {
-   "price": 669.19,
-   "change": -1.298,
-   "prevClose": 677.99,
-   "t": 1797973200
+   "price": 671.96,
+   "change": 0.4139,
+   "prevClose": 669.19,
+   "t": 1798044740
   },
   "NVDA": {
-   "price": 134.93,
-   "change": -4.6027,
-   "prevClose": 141.44,
-   "t": 1797973200
+   "price": 135.74,
+   "change": 0.6003,
+   "prevClose": 134.93,
+   "t": 1798044743
   },
   "MSFT": {
-   "price": 458.91,
-   "change": 0.0327,
-   "prevClose": 458.76,
-   "t": 1797973200
+   "price": 457.55,
+   "change": -0.2964,
+   "prevClose": 458.91,
+   "t": 1798044742
   },
   "AAPL": {
-   "price": 341.54,
-   "change": -0.1374,
-   "prevClose": 342.01,
-   "t": 1797973200
+   "price": 341.61,
+   "change": 0.0205,
+   "prevClose": 341.54,
+   "t": 1798044743
   },
   "GOOGL": {
-   "price": 289.92,
-   "change": -0.0827,
-   "prevClose": 290.16,
-   "t": 1797973200
+   "price": 287.99,
+   "change": -0.6657,
+   "prevClose": 289.92,
+   "t": 1798044743
   },
   "AMZN": {
-   "price": 272.83,
-   "change": 1.1906,
-   "prevClose": 269.62,
-   "t": 1797973200
+   "price": 270.81,
+   "change": -0.7404,
+   "prevClose": 272.83,
+   "t": 1798044742
   },
   "META": {
-   "price": 732.04,
-   "change": 1.3218,
-   "prevClose": 722.49,
-   "t": 1797973200
+   "price": 726.77,
+   "change": -0.7199,
+   "prevClose": 732.04,
+   "t": 1798044765
   },
   "TSLA": {
-   "price": 392.16,
-   "change": 0.1583,
-   "prevClose": 391.54,
-   "t": 1797973200
+   "price": 391.76,
+   "change": -0.102,
+   "prevClose": 392.16,
+   "t": 1798044765
   },
   "AVGO": {
-   "price": 388.94,
-   "change": -2.7139,
-   "prevClose": 399.79,
-   "t": 1797973200
+   "price": 395.3,
+   "change": 1.6352,
+   "prevClose": 388.94,
+   "t": 1798044760
   },
   "BRK.B": {
-   "price": 584.17,
-   "change": 1.113,
-   "prevClose": 577.74,
-   "t": 1797973200
+   "price": 587.84,
+   "change": 0.6282,
+   "prevClose": 584.17,
+   "t": 1798044759
   },
   "V": {
-   "price": 438.72,
-   "change": 1.3913,
-   "prevClose": 432.7,
-   "t": 1797973200
+   "price": 441.1,
+   "change": 0.5425,
+   "prevClose": 438.72,
+   "t": 1798044764
   },
   "NFLX": {
-   "price": 63.2,
-   "change": 0.2061,
-   "prevClose": 63.07,
-   "t": 1797973200
+   "price": 64.56,
+   "change": 2.1519,
+   "prevClose": 63.2,
+   "t": 1798044765
   },
   "AMD": {
-   "price": 475.64,
-   "change": -5.8027,
-   "prevClose": 504.94,
-   "t": 1797973200
+   "price": 474.56,
+   "change": -0.2271,
+   "prevClose": 475.64,
+   "t": 1798044764
   },
   "ORCL": {
-   "price": 118.06,
-   "change": -2.4136,
-   "prevClose": 120.98,
-   "t": 1797973200
+   "price": 117.16,
+   "change": -0.7623,
+   "prevClose": 118.06,
+   "t": 1798044765
   },
   "TSM": {
-   "price": 347.09,
-   "change": -3.0583,
-   "prevClose": 358.04,
-   "t": 1797973200
+   "price": 344.51,
+   "change": -0.7433,
+   "prevClose": 347.09,
+   "t": 1798044759
   }
  },
  "market": {
   "EURHUF=X": {
-   "price": 367.134,
+   "price": 366.361,
    "prevClose": 367.14,
-   "t": 1798018800,
+   "t": 1798044781,
    "currency": "HUF"
   },
   "USDHUF=X": {
-   "price": 343.52,
+   "price": 343.437,
    "prevClose": 343.24,
-   "t": 1798018801,
+   "t": 1798044783,
    "currency": "HUF"
   },
   "CHFHUF=X": {
-   "price": 396.744,
+   "price": 396.304,
    "prevClose": 396.85,
-   "t": 1798018795,
+   "t": 1798044783,
    "currency": "HUF"
   },
   "GBPHUF=X": {
-   "price": 438.95,
+   "price": 437.7,
    "prevClose": 439.02,
-   "t": 1798018798,
+   "t": 1798044783,
    "currency": "HUF"
   },
   "EURUSD=X": {
-   "price": 1.0693,
+   "price": 1.0673,
    "prevClose": 1.0705,
-   "t": 1798018751,
+   "t": 1798044730,
    "currency": "USD"
   },
   "BZ=F": {
-   "price": 88.63,
+   "price": 88.51,
    "prevClose": 91.34,
-   "t": 1798018199,
+   "t": 1798044180,
    "currency": "USD"
   },
   "CL=F": {
-   "price": 81.94,
+   "price": 81.35,
    "prevClose": 84.34,
-   "t": 1798018203,
+   "t": 1798044183,
    "currency": "USD"
   },
   "GC=F": {
-   "price": 3619.4,
+   "price": 3602.6,
    "prevClose": 3607.3,
-   "t": 1798018197,
+   "t": 1798044175,
    "currency": "USD"
   },
   "SI=F": {
-   "price": 41.495,
+   "price": 41.47,
    "prevClose": 41.345,
-   "t": 1798018195,
+   "t": 1798044182,
    "currency": "USD"
   },
   "HG=F": {
-   "price": 5.448,
+   "price": 5.444,
    "prevClose": 5.454,
-   "t": 1798018177,
+   "t": 1798044181,
    "currency": "USD"
   },
   "NG=F": {
-   "price": 3.172,
+   "price": 3.179,
    "prevClose": 3.181,
-   "t": 1798018165,
+   "t": 1798044184,
    "currency": "USD"
   },
   "^TNX": {
-   "price": 5.011,
-   "prevClose": 5.0099998,
-   "t": 1797969594,
+   "price": 5.04,
+   "prevClose": 5.011,
+   "t": 1798043876,
    "currency": "USD"
   },
   "^GSPC": {
-   "price": 7318.07,
-   "prevClose": 7301.33,
-   "t": 1797975415,
+   "price": 7329.66,
+   "prevClose": 7318.07,
+   "t": 1798044776,
    "currency": "USD"
   },
   "^IXIC": {
-   "price": 24745.98,
-   "prevClose": 25017.283,
-   "t": 1797977759,
+   "price": 24818.8,
+   "prevClose": 24745.98,
+   "t": 1798044776,
    "currency": "USD"
   },
   "^DJI": {
-   "price": 49781.23,
-   "prevClose": 49574.6,
-   "t": 1797975424,
+   "price": 49869.52,
+   "prevClose": 49781.23,
+   "t": 1798044787,
    "currency": "USD"
   },
   "^RUT": {
-   "price": 2676.866,
-   "prevClose": 2687.17,
-   "t": 1797975008,
+   "price": 2674.0352,
+   "prevClose": 2676.8665,
+   "t": 1798043885,
    "currency": "USD"
   },
   "^GDAXI": {
-   "price": 26239.61,
+   "price": 26305.62,
    "prevClose": 25939.93,
-   "t": 1798017907,
+   "t": 1798043414,
    "currency": "EUR"
   },
   "^FTSE": {
-   "price": 10863.63,
+   "price": 10907.42,
    "prevClose": 10802.32,
-   "t": 1798017907,
+   "t": 1798043730,
    "currency": "GBP"
   },
   "^FCHI": {
-   "price": 8328.2,
+   "price": 8355.68,
    "prevClose": 8267.09,
-   "t": 1798017900,
+   "t": 1798043880,
    "currency": "EUR"
   },
   "^STOXX50E": {
-   "price": 6225.79,
+   "price": 6241.5,
    "prevClose": 6173.03,
-   "t": 1798017900,
-   "currency": "EUR"
+   "t": 1798043400,
+   "currency": null
   },
   "^BUX.BD": {
-   "price": 146354.89,
+   "price": 145730.19,
    "prevClose": 144580.81,
-   "t": 1798017887,
+   "t": 1798042800,
    "currency": "HUF"
   },
   "^N225": {
@@ -361,21 +361,21 @@
    "currency": "CNY"
   },
   "OTP.BD": {
-   "price": 39710.0,
+   "price": 39200.0,
    "prevClose": 39000.0,
-   "t": 1798016665,
+   "t": 1798041927,
    "currency": "HUF"
   },
   "MOL.BD": {
-   "price": 4850.0,
+   "price": 4870.0,
    "prevClose": 4830.0,
-   "t": 1798016594,
+   "t": 1798042164,
    "currency": "HUF"
   },
   "RICHT.BD": {
-   "price": 15170.0,
+   "price": 15210.0,
    "prevClose": 15060.0,
-   "t": 1798016495,
+   "t": 1798042102,
    "currency": "HUF"
   }
  }
