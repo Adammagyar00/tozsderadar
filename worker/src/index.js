@@ -81,13 +81,17 @@ const RANGES = { "1d": "5m", "5d": "60m", "1mo": "1d", "3mo": "1d", "6mo": "1d",
 // Gyertyás grafikonhoz külön idősík is kérhető
 const INTERVALS = new Set(["5m", "15m", "60m", "1d", "1wk"]);
 const historyCache = new Map();
+// A Yahoo az OTP BUX ETF élő árát az ETFB.BD jelölésen adja, a napi múltbeli adatait viszont (deviza és
+// mostani ár nélkül) csak a régi ETFBUXOTP.BD-n
+const DAILY_HISTORY = { "ETFB.BD": { y: "ETFBUXOTP.BD", cur: "HUF" } };
 
 async function yahooHistory(ticker, range, iv, ohlc) {
   iv = INTERVALS.has(iv) ? iv : RANGES[range];
+  const alt = iv === "1d" || iv === "1wk" ? DAILY_HISTORY[ticker] : null;
   const key = ticker + "|" + range + "|" + iv + "|" + (ohlc ? 1 : 0);
   const hit = historyCache.get(key);
   if (hit && Date.now() - hit.at < 15 * 60000) return hit.h;
-  const res = await fetch("https://query1.finance.yahoo.com/v8/finance/chart/" + encodeURIComponent(ticker) + "?range=" + range + "&interval=" + iv, {
+  const res = await fetch("https://query1.finance.yahoo.com/v8/finance/chart/" + encodeURIComponent(alt ? alt.y : ticker) + "?range=" + range + "&interval=" + iv, {
     headers: { "User-Agent": "Mozilla/5.0 (TozsdeRadar)" },
   });
   if (!res.ok) return hit ? hit.h : null;
@@ -107,7 +111,8 @@ async function yahooHistory(ticker, range, iv, ohlc) {
       v.push(qq.volume && typeof qq.volume[i] === "number" ? qq.volume[i] : 0);
     }
   });
-  const h = t.length ? (ohlc ? { t, o, h: hi, l: lo, c, v, currency: r.meta && r.meta.currency } : { t, c, currency: r.meta && r.meta.currency }) : null;
+  const currency = alt ? alt.cur : r && r.meta && r.meta.currency;
+  const h = t.length ? (ohlc ? { t, o, h: hi, l: lo, c, v, currency } : { t, c, currency }) : null;
   historyCache.set(key, { h, at: Date.now() });
   return h;
 }
@@ -541,13 +546,15 @@ async function weekQuotes(tickers) {
   const from = Date.now() / 1000 - 7 * 86400;
   await Promise.all([...new Set(tickers)].slice(0, 40).map(async (t) => {
     try {
-      const res = await fetch("https://query1.finance.yahoo.com/v8/finance/chart/" + encodeURIComponent(t) + "?range=1mo&interval=1d", { headers: { "User-Agent": "Mozilla/5.0 (TozsdeRadar)" } });
+      const alt = DAILY_HISTORY[t];
+      const res = await fetch("https://query1.finance.yahoo.com/v8/finance/chart/" + encodeURIComponent(alt ? alt.y : t) + "?range=1mo&interval=1d", { headers: { "User-Agent": "Mozilla/5.0 (TozsdeRadar)" } });
       if (!res.ok) return;
       const r = (await res.json()).chart.result[0];
       const ts = r.timestamp || [], cl = (r.indicators.quote[0] || {}).close || [];
       let base = null;
       for (let i = 0; i < ts.length; i++) if (ts[i] <= from && typeof cl[i] === "number") base = cl[i];
-      if (base && typeof r.meta.regularMarketPrice === "number") out[t] = { price: r.meta.regularMarketPrice, base, cur: r.meta.currency || "USD" };
+      const price = alt ? cl.filter((c) => typeof c === "number").pop() : r.meta.regularMarketPrice;
+      if (base && typeof price === "number") out[t] = { price, base, cur: alt ? alt.cur : r.meta.currency || "USD" };
     } catch { /* kimarad */ }
   }));
   return out;
@@ -607,7 +614,8 @@ async function valuePf(pf, env, week, px, pre = {}) {
   const rest = pf.filter((h) => !out.has(h) && h.y);
   const need = [...new Set(rest.map((h) => h.y))].filter((t) => !pre[t]);
   const q = { ...pre, ...(need.length ? await (week ? weekQuotes : freshQuotes)(need) : {}) };
-  const fxKey = (c) => (c === "GBp" || c === "GBX" ? "GBP" : c === "ILA" ? "ILS" : c === "ZAc" ? "ZAR" : c.toUpperCase()) + "USD=X";
+  // a HUFUSD=X két számjegyre kerekített (0,0029), ezért a forintot az USD/HUF reciprokával váltjuk
+  const fxKey = (c) => c === "HUF" ? "USDHUF=X" : (c === "GBp" || c === "GBX" ? "GBP" : c === "ILA" ? "ILS" : c === "ZAc" ? "ZAR" : c.toUpperCase()) + "USD=X";
   const curs = [...new Set(rest.map((h) => q[h.y] && q[h.y].cur).filter((c) => c && c !== "USD"))];
   const fxNeed = [...new Set(curs.map(fxKey))].filter((k) => !pre[k]);
   const fx = { ...pre, ...(fxNeed.length ? await freshQuotes(fxNeed) : {}) };
@@ -615,7 +623,8 @@ async function valuePf(pf, env, week, px, pre = {}) {
     if (!c || c === "USD") return v;
     const sub = c === "GBp" || c === "GBX" || c === "ILA" || c === "ZAc";
     const k = fxKey(c);
-    return fx[k] ? v * fx[k].price / (sub ? 100 : 1) : null;
+    if (!fx[k]) return null;
+    return c === "HUF" ? v / fx[k].price : v * fx[k].price / (sub ? 100 : 1);
   };
   for (const h of rest) {
     const x = q[h.y];

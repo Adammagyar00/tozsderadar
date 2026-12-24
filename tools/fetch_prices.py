@@ -91,9 +91,11 @@ def ucits_quotes():
         return {}
     # Árfolyam dollárban: a londoni papírok gyakran pennyben (GBp) jegyzettek
     fx = {"USD": 1.0}
-    for cur, pair in (("GBP", "GBPUSD=X"), ("EUR", "EURUSD=X")):
+    for cur, pair in (("GBP", "GBPUSD=X"), ("EUR", "EURUSD=X"), ("HUF", "USDHUF=X")):
         try:
-            fx[cur] = yahoo(pair)[0]
+            rate = yahoo(pair)[0]
+            # A HUFUSD=X két számjegyre kerekített (0,0029), ezért a forintnál az USD/HUF reciproka kell
+            fx[cur] = 1 / rate if cur == "HUF" else rate
         except Exception as e:
             print(f"{pair}: {e}", file=sys.stderr)
     out = {}
