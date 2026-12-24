@@ -133,30 +133,104 @@ async function history(url, origin) {
 
 // Kereső a Piacok oldalhoz: részvény, ETF, kriptó, deviza, index, határidős (nyersanyag) a Yahoo Finance-ből
 const searchCache = new Map();
+async function yahooSearch(q) {
+  const hit = searchCache.get(q.toLowerCase());
+  if (hit && Date.now() - hit.at < 10 * 60000) return hit.out;
+  const res = await fetch("https://query2.finance.yahoo.com/v1/finance/search?quotesCount=20&newsCount=0&listsCount=0&q=" + encodeURIComponent(q), {
+    headers: { "User-Agent": "Mozilla/5.0 (TozsdeRadar)" },
+  });
+  if (!res.ok) return [];
+  const j = await res.json();
+  const out = (j.quotes || []).filter((x) => x.symbol && x.quoteType).map((x) => ({
+    symbol: x.symbol, name: x.shortname || x.longname || x.symbol, type: x.quoteType, exch: x.exchDisp || x.exchange || "",
+  }));
+  searchCache.set(q.toLowerCase(), { out, at: Date.now() });
+  return out;
+}
 async function search(url, origin) {
   const q = (url.searchParams.get("q") || "").trim().slice(0, 40);
-  let out = [];
-  if (q) {
-    const hit = searchCache.get(q.toLowerCase());
-    if (hit && Date.now() - hit.at < 10 * 60000) out = hit.out;
-    else {
-      const res = await fetch("https://query2.finance.yahoo.com/v1/finance/search?quotesCount=20&newsCount=0&listsCount=0&q=" + encodeURIComponent(q), {
-        headers: { "User-Agent": "Mozilla/5.0 (TozsdeRadar)" },
-      });
-      if (res.ok) {
-        const j = await res.json();
-        out = (j.quotes || []).filter((x) => x.symbol && x.quoteType).map((x) => ({
-          symbol: x.symbol, name: x.shortname || x.longname || x.symbol, type: x.quoteType, exch: x.exchDisp || x.exchange || "",
-        }));
-        searchCache.set(q.toLowerCase(), { out, at: Date.now() });
-      }
-    }
-  }
+  const out = q ? await yahooSearch(q) : [];
   return new Response(JSON.stringify({ source: "Yahoo Finance", results: out }), {
     headers: { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": origin, vary: "Origin" },
   });
 }
 
+
+// Deviza dollárra váltása. Az eurót és a fontot közvetlenül, a többit az USD/xxx reciprokával váltjuk, mert a kis
+// értékű devizák dollárára túl kerekített (HUFUSD=X: 0,0029). fx: Yahoo-pár → { price }; ismeretlen devizánál null.
+const SUBUNIT = { GBp: "GBP", GBX: "GBP", ILA: "ILS", ZAc: "ZAR" };
+const fxPair = (c) => { const m = SUBUNIT[c] || String(c).toUpperCase(); return m === "EUR" || m === "GBP" ? m + "USD=X" : "USD" + m + "=X"; };
+const toUsd = (v, c, fx) => {
+  if (c === "USD") return v;
+  const pair = c && fxPair(c), rate = pair && fx[pair] && fx[pair].price;
+  if (!rate) return null;
+  const m = v / (SUBUNIT[c] ? 100 : 1);
+  return pair.startsWith("USD") ? m / rate : m * rate;
+};
+
+// ---- Papír keresése a jelölése alapján (új tétel a portfolióban vagy a figyelőlistán) ----
+// Ugyanaz a jelölés több tőzsdén más papírt jelenthet: az SMH az USA-ban és Londonban két külön ETF, a DTE az USA-ban
+// a DTE Energy, Frankfurtban a Deutsche Telekom. A Yahoo keresője ezeknek csak egy részét adja vissza, ezért a fő
+// tőzsdéket közvetlenül is megnézzük. A válaszban papíronként egy tétel van; ha több van, a felhasználó választ.
+const PLACES = { BD: "Budapest", DE: "Xetra", L: "London", PA: "Párizs", AS: "Amszterdam", MI: "Milánó", SW: "Zürich", VI: "Bécs", MC: "Madrid" };
+const PAPER_TYPES = new Set(["EQUITY", "ETF", "MUTUALFUND"]);
+const paperCache = new Map();
+
+// Egy jegyzés adatai; null, ha nincs ilyen, kivétel, ha a Yahoo nem válaszolt rendesen
+async function paper(ticker) {
+  const res = await fetch("https://query1.finance.yahoo.com/v8/finance/chart/" + encodeURIComponent(ticker) + "?range=1d&interval=1d", { headers: { "User-Agent": "Mozilla/5.0 (TozsdeRadar)" } });
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error("Yahoo " + res.status);
+  const j = await res.json();
+  const m = j && j.chart && j.chart.result && j.chart.result[0] && j.chart.result[0].meta;
+  if (!m || typeof m.regularMarketPrice !== "number" || !m.currency || !PAPER_TYPES.has(m.instrumentType)) return null;
+  const suf = ticker.includes(".") ? ticker.split(".").pop() : "";
+  return { symbol: ticker, name: m.longName || m.shortName || ticker, type: m.instrumentType, place: suf ? PLACES[suf] || m.fullExchangeName || suf : "USA", price: m.regularMarketPrice, currency: m.currency, t: m.regularMarketTime || 0, vol: m.regularMarketVolume || 0 };
+}
+
+// Ugyanannak a papírnak a jegyzéseit (hasonló név, dollárban közel azonos ár) összevonja, a legnagyobb forgalmú marad elöl.
+// Az amerikai és az európai ETF mindig külön papír, akkor is, ha épp hasonló az áruk, mert két külön alap.
+function groupPapers(list) {
+  const out = [], etf = (p) => p.type !== "EQUITY", us = (p) => p.place === "USA";
+  const turnover = (p) => (p.usd || 0) * p.vol;
+  for (const p of list.slice().sort((a, b) => turnover(b) - turnover(a))) {
+    const g = out.find((x) => etf(x) === etf(p) && (!etf(p) || us(x) === us(p)) && Math.max(x.usd, p.usd) / Math.min(x.usd, p.usd) < 1.15
+      && (x.name.toLowerCase() === p.name.toLowerCase() || sameStory(feedWords(x.name), feedWords(p.name))));
+    if (g) g.also.push(p.place); else out.push({ ...p, also: [] });
+  }
+  return out.sort((a, b) => (etf(a) && etf(b) ? us(a) - us(b) : 0)); // ETF-nél az európai előre: itthonról többnyire az vehető meg
+}
+
+async function listings(url, origin) {
+  const q = (url.searchParams.get("q") || "").trim().toUpperCase();
+  if (!/^[A-Z0-9.\-]{1,20}$/.test(q)) return json({ options: [], sure: false }, origin);
+  const hit = paperCache.get(q);
+  if (hit && Date.now() - hit.at < 10 * 60000) return json(hit.out, origin);
+  let failed = 0;
+  const look = (t) => paper(t).catch(() => { failed++; return null; });
+  // A pont utáni rész tőzsde (SMH.L), kivéve az amerikai részvényosztályt (BRK.B, a Yahoo-n BRK-B)
+  const suf = q.includes(".") ? q.split(".").pop() : "", cls = /^[ABC]$/.test(suf), isin = /^[A-Z]{2}[A-Z0-9]{9}[0-9]$/.test(q);
+  const tickers = isin ? [] : cls ? [q.replace(/\./g, "-")] : suf ? [q] : [q, ...Object.keys(PLACES).map((x) => q + "." + x)];
+  const [direct, found] = await Promise.all([Promise.all(tickers.map(look)), suf ? [] : yahooSearch(q).catch(() => { failed++; return []; })]);
+  const list = direct.filter(Boolean), papers = found.filter((x) => PAPER_TYPES.has(x.type) && !tickers.includes(x.symbol));
+  // Budapesten a Yahoo gyakran rövidebb jelölést használ, a tőzsdeit a névben adja (ETFBUXOTP → ETFB.BD, MTELEKOM → MTEL.BD)
+  let more = papers.filter((x) => x.name.toUpperCase() === q), similar = false;
+  if (isin) more = papers.filter((x) => !x.symbol.startsWith(q)); // az ISIN-nel jelölt stuttgarti sor nem igazi tőzsdei jelölés
+  else if (!list.length && !more.length) more = papers.filter((x) => x.symbol.split(".")[0] === q);
+  if (!list.length && !more.length && !isin) { more = papers; similar = true; } // pontos találat nincs: a hasonlók
+  list.push(...(await Promise.all(more.slice(0, 6).map((x) => look(x.symbol)))).filter(Boolean));
+  const pairs = [...new Set(list.map((p) => p.currency).filter((c) => c !== "USD").map(fxPair))], fx = {};
+  await Promise.all(pairs.map(async (p) => { fx[p] = await yahoo(p).catch(() => null); }));
+  for (const p of list) p.usd = toUsd(p.price, p.currency, fx);
+  // hónapok óta nem kereskedett jegyzés ne zavarjon be, ha van frissebb
+  const newest = Math.max(0, ...list.map((p) => p.t)), live = list.filter((p) => newest - p.t < 30 * 86400);
+  // sym: ezen a néven kerül az oldalra; a beírt jelölés, ISIN-nél és hasonló találatnál a papír saját jelölése
+  const options = groupPapers(live).map(({ symbol, name, type, place, also, price, currency }) => ({ symbol, sym: isin || similar ? symbol.split(".")[0] : q, name, type, place, also: [...new Set(also)], price, currency }));
+  // Bizonytalan, ha csak hasonló találat van, vagy ha valamelyik tőzsdét nem sikerült megnézni: ilyenkor mindig kérdezünk
+  const out = { options, sure: !similar && !failed, similar };
+  if (!failed) paperCache.set(q, { out, at: Date.now() });
+  return json(out, origin);
+}
 
 // Hírek egy eszközről (Piacok oldal): a Yahoo Finance keresőjének hírtalálatai, angolul
 const newsCache = new Map();
@@ -348,6 +422,11 @@ export default {
       const origin = request.headers.get("Origin") || "";
       if (!allowed(origin)) return new Response("Nem engedélyezett oldal", { status: 403 });
       return search(url, origin);
+    }
+    if (url.pathname === "/listings") {
+      const origin = request.headers.get("Origin") || "";
+      if (!allowed(origin)) return new Response("Nem engedélyezett oldal", { status: 403 });
+      return listings(url, origin);
     }
     if (url.pathname === "/history") {
       const origin = request.headers.get("Origin") || "";
@@ -574,6 +653,7 @@ async function cgId(h) {
     return c.length ? c[0].id : null;
   } catch { return null; }
 }
+const usTicker = (h) => String(h.symbol).toUpperCase().replace(/\./g, "-");
 async function valuePf(pf, env, week, px, pre = {}) {
   const out = new Map();
   const crypto = pf.filter((h) => h.type === "crypto");
@@ -606,7 +686,7 @@ async function valuePf(pf, env, week, px, pre = {}) {
   let P = {};
   try { const r = await fetch(SITE + "prices.json?t=" + Date.now()); P = r.ok ? (await r.json()).quotes || {} : {}; } catch { P = {}; }
   for (const h of pf) {
-    if (h.type === "crypto") continue;
+    if (h.type === "crypto" || h.own) continue; // own: a felhasználó maga választotta ki a papírt az oldalon
     const x = P[String(h.symbol).toUpperCase()];
     if (x && x.listing) h.y = x.listing; // a valódi jegyzés (pl. MEUD.PA), nem egy azonos jelölésű amerikai papír
   }
@@ -614,18 +694,9 @@ async function valuePf(pf, env, week, px, pre = {}) {
   const rest = pf.filter((h) => !out.has(h) && h.y);
   const need = [...new Set(rest.map((h) => h.y))].filter((t) => !pre[t]);
   const q = { ...pre, ...(need.length ? await (week ? weekQuotes : freshQuotes)(need) : {}) };
-  // a HUFUSD=X két számjegyre kerekített (0,0029), ezért a forintot az USD/HUF reciprokával váltjuk
-  const fxKey = (c) => c === "HUF" ? "USDHUF=X" : (c === "GBp" || c === "GBX" ? "GBP" : c === "ILA" ? "ILS" : c === "ZAc" ? "ZAR" : c.toUpperCase()) + "USD=X";
-  const curs = [...new Set(rest.map((h) => q[h.y] && q[h.y].cur).filter((c) => c && c !== "USD"))];
-  const fxNeed = [...new Set(curs.map(fxKey))].filter((k) => !pre[k]);
+  const fxNeed = [...new Set(rest.map((h) => q[h.y] && q[h.y].cur).filter((c) => c && c !== "USD").map(fxPair))].filter((k) => !pre[k]);
   const fx = { ...pre, ...(fxNeed.length ? await freshQuotes(fxNeed) : {}) };
-  const usd = (v, c) => {
-    if (!c || c === "USD") return v;
-    const sub = c === "GBp" || c === "GBX" || c === "ILA" || c === "ZAc";
-    const k = fxKey(c);
-    if (!fx[k]) return null;
-    return c === "HUF" ? v / fx[k].price : v * fx[k].price / (sub ? 100 : 1);
-  };
+  const usd = (v, c) => toUsd(v, c, fx);
   for (const h of rest) {
     const x = q[h.y];
     if (!x) continue;
@@ -637,10 +708,10 @@ async function valuePf(pf, env, week, px, pre = {}) {
   for (const h of pf) {
     if (h.type === "crypto" || out.has(h)) continue;
     const x = P[String(h.symbol).toUpperCase()];
-    if (x && typeof x.price === "number") out.set(h, { now: x.price * h.qty, base: !week && typeof x.prevClose === "number" && x.prevClose ? x.prevClose * h.qty : null });
+    if (x && typeof x.price === "number" && (!h.own || (x.listing || usTicker(h)) === h.y)) out.set(h, { now: x.price * h.qty, base: !week && typeof x.prevClose === "number" && x.prevClose ? x.prevClose * h.qty : null });
   }
   // végső tartalék részvénynél: Finnhub (dollár), mint az oldalon
-  await Promise.all(pf.filter((h) => !out.has(h) && h.type !== "crypto" && SYMBOL_RE.test(String(h.symbol).toUpperCase())).map(async (h) => {
+  await Promise.all(pf.filter((h) => !out.has(h) && h.type !== "crypto" && (!h.own || h.y === usTicker(h)) && SYMBOL_RE.test(String(h.symbol).toUpperCase())).map(async (h) => {
     try { const f = await quote(String(h.symbol).toUpperCase(), env); if (f) out.set(h, { now: f.price * h.qty, base: week ? null : f.prevClose ? f.prevClose * h.qty : null }); } catch { /* kimarad */ }
   }));
   // Ellenőrzés az oldal/app saját áraival (srv.px, legfeljebb 3 napos): ha a szerver ára több mint 15%-kal
