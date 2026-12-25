@@ -1,6 +1,446 @@
 {
- "builtAt": "2026-12-24T20:55:53Z",
+ "builtAt": "2026-12-25T07:55:48Z",
  "digests": [
+  {
+   "calendar": [
+    {
+     "date": "dec. 25.",
+     "event": "Karácsony – zárva az amerikai tőzsdék; bitcoinopciók lejárata"
+    },
+    {
+     "date": "dec. 28.",
+     "event": "Japán: a jegybanki ülés véleményösszefoglalója"
+    },
+    {
+     "date": "dec. 30.",
+     "event": "FOMC-jegyzőkönyv"
+    },
+    {
+     "date": "dec. 31.",
+     "event": "Kína: hivatalos feldolgozóipari BMI"
+    },
+    {
+     "date": "jan. 6.",
+     "event": "Eurózóna: inflációs gyorsbecslés"
+    },
+    {
+     "date": "jan. 8.",
+     "event": "USA munkaerőpiaci jelentés"
+    },
+    {
+     "date": "jan. 13.",
+     "event": "USA infláció (CPI)"
+    },
+    {
+     "date": "jan. 14.",
+     "event": "Magyar infláció (december); JPMorgan gyorsjelentés"
+    },
+    {
+     "date": "jan. 27.",
+     "event": "Fed-kamatdöntés"
+    },
+    {
+     "date": "jan. 29.",
+     "event": "Magyar és eurózónás GDP, 4. negyedév"
+    }
+   ],
+   "date": "2026-12-25",
+   "generatedAt": "2026-12-25T07:38:53+01:00",
+   "headline": "18 havi csúcson a tokiói infláció, rekordköltségvetést fogadott el a japán kormány; Kína jövőre többet költ",
+   "items": [
+    {
+     "category": "Jegybankok",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters · Trading Economics",
+     "summary": "A friss élelmiszerek nélküli fogyasztói árindex decemberben 3,1%-kal emelkedett Tokióban éves alapon, a novemberi 2,9% után. A piac 3,2%-ot várt, de 2025 júniusa óta most először járt 3% fölött a mutató. A Bank of Japan egy hete 1,50%-ra emelte a kamatot, a következő ülése január 21–22-én lesz.",
+     "symbols": [],
+     "title": "18 havi csúcson a tokiói infláció, újabb japán kamatemelés jöhet",
+     "url": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters · Xinhua",
+     "summary": "A 2027-es pénzügyi év tervezete mintegy 30 ezer milliárd jennel nagyobb az ideinél, a védelmi kiadás 13,4 ezer milliárd jen. Az új államkötvény-kibocsátást 39,5 ezer milliárd jenre tervezik. A Reuters szerint a terv kérdéseket vet fel az államháztartás fenntarthatóságáról; a parlamentnek még el kell fogadnia.",
+     "symbols": [],
+     "title": "Jóváhagyta a japán kormány a rekordméretű, 151,7 ezer milliárd jenes költségvetést",
+     "url": "https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "pozitív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters · Xinhua",
+     "summary": "A pénzügyminisztérium kétnapos munkaértekezlete után közölte, hogy 2027-ben növeli a költségvetési kiadásokat. A fogyasztást és a magánberuházásokat ösztönöznék, és több pénz jutna a gyermekgondozási támogatásokra és az alapnyugdíjakra. Konkrét hiánycélt nem közöltek.",
+     "symbols": [],
+     "title": "Kína jövőre többet költ a gazdaság élénkítésére",
+     "url": "https://www.investing.com/news/economy-news/china-plans-to-boost-spending-next-year-to-prop-up-economy-5104062",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Bloomberg · Japan Times",
+     "summary": "A lap forrásai szerint a japán csoport elhalasztotta az SB Energy részvénykibocsátását, amely az 500 milliárd dolláros ohiói adatközpont-beruházást vezeti. A lépés kérdésessé teszi a projekt finanszírozását. A SoftBank részvénye Tokióban esett a hírre.",
+     "symbols": [],
+     "title": "Bloomberg: a SoftBank felfüggesztette MI-adatközponti cége tőzsdére vitelét",
+     "url": "https://www.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5104060",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Yahoo Finance",
+     "summary": "A China Rare Earth Resources 10%-ot is emelkedett, a China Northern Rare Earth 7,7%-ot erősödött pénteken. A befektetők arra számítanak, hogy Peking a ritkaföldfémek exportjának korlátozásával válaszol az amerikai chipexport-törvényre. Kína „határozott ellenintézkedéseket” ígért, de konkrét lépést még nem jelentett be.",
+     "symbols": [],
+     "title": "Megugrottak a kínai ritkaföldfém-részvények: válaszlépéstől tart a piac",
+     "url": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · AP · Yahoo Finance",
+     "summary": "A Nikkei 225 mintegy fél százalékos mínuszban volt a karácsonyi, gyér forgalmú kereskedésben, a Shanghai Composite 0,4%-ot veszített. A chippapírokat az amerikai exporttörvény hírére bekövetkezett csütörtöki esés nyomta. A japán bankrészvények a kamatemelési várakozások miatt erősödtek, több ázsiai piac zárva tart.",
+     "symbols": [],
+     "title": "Esett a tokiói és a sanghaji tőzsde, a chipgyártók húzták le az indexeket",
+     "url": "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A Tokyo Electron forgalmának 36,4%-a, a Lam Research közel 30%-a, az Applied Materials több mint negyede származik Kínából a legutóbbi negyedévben. Az ASML gépeladásainak 23%-a ment oda. A karbantartási üzletág is veszélyben lehet, mert az új törvény a már Kínában lévő gépek szervizelését is engedélyhez kötheti.",
+     "symbols": [],
+     "title": "A szigorúbb kínai chipkorlátozás a gépgyártók bevételének jelentős részét érintheti",
+     "url": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "Tokió öt év alatt 1,66 ezer milliárd jennel járul hozzá az amerikai haderő költségeihez, ez több mint 50%-kal magasabb az előző ötéves összegnél. Japán lapok szerint a Trump-kormány eredetileg akár 3 ezer milliárd jent kért.",
+     "symbols": [],
+     "title": "Rekordösszeget, 10 milliárd dollárt fizet Japán az amerikai csapatok állomásoztatásáért",
+     "url": "https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "pozitív",
+     "source": "France 24 · AFP · Japan Times",
+     "summary": "Kijev és Moszkva is azt közölte, hogy a 48 órás fegyvernyugvás nagyjából tartja magát, bár mindkét fél a másikat vádolja megsértésével. A tűzszünet péntek késő este jár le. Oroszország egyelőre nem válaszolt a meghosszabbítására vonatkozó felhívásokra.",
+     "symbols": [],
+     "title": "Kisebb sértésekkel, de kitart a karácsonyi tűzszünet Ukrajnában",
+     "url": "https://www.france24.com/en/live-news/20261225-ukraine-and-russia-say-christmas-truce-holds-despite-violations",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "source": "Xinhua · húszi közlemény",
+     "summary": "A jemeni felkelők állítása szerint eltalálták a keleti országrészben lévő Shedgum gázüzemet, és nagy tüzek keletkeztek. A szaúdi hatóságok és az Aramco ezt nem erősítették meg. A szaúdi vezetésű koalíció közölte, hogy elfogott egy kelet felé kilőtt ballisztikus rakétát.",
+     "symbols": [],
+     "title": "A húszik szerint újabb szaúdi Aramco-gázüzemet támadtak meg",
+     "url": "https://english.news.cn/20261224/5075b416375649968ed0ef3cc854b0ad/c.html",
+     "verified": false
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Motley Fool",
+     "summary": "A részvény csütörtökön új záró csúcsot ért el, a cég piaci értéke 2000 milliárd dollár fölött maradt. Napközben ennél is magasabban járt, de a nyereség egy részét zárásig leadta. A papír a novemberi tőzsdei bevezetés óta mintegy 62%-ot drágult.",
+     "symbols": [],
+     "title": "Rekordzárás: 2,7%-ot emelkedett az Anthropic",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters · Financial Times",
+     "summary": "A Financial Times értesülése szerint a nemzetközi központ mentőcsomagot hagyott jóvá az ausztrál tagcégnek, amely egy könyvvizsgálati botrány után nagy ügyfeleket veszített. A csomag méretét a KPMG nem közölte. A cég szerint a támogatás az ausztrál üzletág iránti bizalmat mutatja.",
+     "symbols": [],
+     "title": "FT: a KPMG globális vezetése kimenti a bajba jutott ausztrál céget",
+     "url": "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Yahoo Finance · GuruFocus",
+     "summary": "A bróker teljesítményhez kötött részvénycsomagot ad Vlad Tenevnek. A teljes összeghez a részvényárfolyamnak a mostani több mint tízszeresére kellene emelkednie, és üzleti célokat is teljesíteni kell. A cég egyelőre egyik részlet kifizetését sem tartja valószínűnek.",
+     "symbols": [],
+     "title": "Akár 17 milliárd dollárt is kereshet a Robinhood vezérigazgatója",
+     "url": "https://www.investing.com/news/stock-market-news/robinhood-ceo-vlad-tenev-could-earn-17-billion-in-muskstyle-pay-deal-5103888",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "source": "Moderna-közlemény (GlobeNewswire) · Seeking Alpha · Benzinga",
+     "summary": "Az mRNA-3927 jelű szer 54%-kal csökkentette a propionsavas acidémia súlyos anyagcsere-kríziseinek éves számát, a kórházi kezeléseket pedig 52%-kal. A 24 fős vizsgálatban nem volt placebocsoport. A cégek a hatóságokkal egyeztetnek az engedélykérelemről; a betegségnek ma nincs jóváhagyott gyógyszere.",
+     "symbols": [],
+     "title": "Sikeres vizsgálatot jelentett a Moderna és a Recordati egy ritka anyagcsere-betegségben",
+     "url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "A részvény 1,3%-kal emelkedett pénteken, miközben a tokiói tőzsde esett. Az Imperial igazgatósága csütörtökön jelezte, hogy támogatná a Japan Tobacco és az Altria mintegy 30 milliárd fontos ajánlatát. A végleges ajánlat határideje január 15.",
+     "symbols": [],
+     "title": "Tovább erősödött a Japan Tobacco az Imperial Brands-ajánlat után",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "A japán mérnöki cég részvényét az hajtotta fel, hogy a piac kínai ritkaföldfém-korlátozásoktól tart az amerikai chipexport-törvény után. A cég neve korábban a japán mélytengeri ritkaföldfém-kitermelési tervek kapcsán került előtérbe.",
+     "symbols": [],
+     "title": "Közel 10%-ot ugrott a Toyo Engineering a ritkaföldfém-aggodalmak miatt",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Motley Fool · Lazard",
+     "summary": "Ronald Temple, a Lazard Asset Management vezető stratégája szerint tovább nőnek az MI-beruházások, de a befektetett tőke nagy része nem hoz majd vonzó megtérülést. További Fed-kamatemelésekre is számít a makacs infláció miatt. Összeomlást nem jósol.",
+     "symbols": [],
+     "title": "Lazard: 2027-ben kisebb hozam jöhet az MI-ből, a kamatok magasan maradnak",
+     "url": "https://www.fool.com/investing/2026/12/24/lazard-s-2027-outlook-sees-lower-expectations-for-ai-boom-higher-interest-rates/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Stocktwits",
+     "summary": "A vártnál kissé magasabb PCE-infláció megerősítette a várakozást, hogy a Fed 2027-ben tovább emeli a kamatot. A tízéves hozam 5% körül maradt. A piac több mint 80%-os esélyt ad egy januári emelésnek.",
+     "symbols": [],
+     "title": "Szűk sávban mozogtak az amerikai államkötvények a karácsonyi héten",
+     "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Stocktwits · Mizuho",
+     "summary": "Jordan Klein elemző a Bloom Energyben látja a legnagyobb emelkedési lehetőséget, a chipgyártók közül a Broadcomot tartja a legbiztonságosabbnak. Az első negyedévre viszont óvatosságot javasol az Nvidia, az Intel, a Micron és a Marvell esetében. Az év elején is ingadozó piacra számít.",
+     "symbols": [
+      "BE",
+      "MU",
+      "MRVL"
+     ],
+     "title": "Mizuho: a Bloom Energy a legjobb ötlet 2027-re, a Micron és a Marvell kerülendő az év elején",
+     "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Zacks",
+     "summary": "A részvény csütörtökön mínuszban zárta a rövidített kereskedési napot, pedig az S&P 500 0,7%-kal erősödött. Előző nap a papír még nagyot emelkedett.",
+     "symbols": [
+      "BE"
+     ],
+     "title": "2,3%-ot esett a Bloom Energy, miközben a piac emelkedett",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-dips-while-220002243.html",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Zacks",
+     "summary": "A gyógyszergyártó részvénye csütörtökön a rövidített kereskedésben jobban teljesített, mint a 0,7%-kal erősödő S&P 500 index.",
+     "symbols": [
+      "LLY"
+     ],
+     "title": "1,55%-ot emelkedett az Eli Lilly, felülmúlta a piacot",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-surpasses-market-214506871.html",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance",
+     "summary": "A Potomac befektetési cég szerint a vezető amerikai bankok részvényindexe továbbra is medvepiacon van. A szektort a Fed decemberi, 25 bázispontos kamatemelése is terheli. A JPMorgan január 14-én közli negyedéves eredményét.",
+     "symbols": [
+      "JPM"
+     ],
+     "title": "24,6%-kal van augusztusi csúcsa alatt az amerikai bankindex",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-just-entered-bear-021652793.html",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "crypto.news · CoinCodex · KuCoin",
+     "summary": "A bitcoin egy nap alatt több mint 4%-ot erősödött, péntek reggel valamivel 50 ezer dollár alatt járt. A becslések többsége szerint nagyjából 9–10 milliárd dollárnyi opció jár le ma. Elemzők szerint a gyér ünnepi forgalomban nagyobb kilengések jöhetnek.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "50 ezer dollár közelében a bitcoin, reggel 9-kor járnak le a karácsonyi opciók",
+     "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "Farside · SoSoValue · KuCoin",
+     "summary": "Ez már a második egymást követő nap tőkebeáramlással. A Fidelity alapjába mintegy 141, a BlackRock alapjába 136 millió dollár érkezett. Az ether-alapokba a Farside adatai szerint 36,4 millió dollár jött.",
+     "symbols": [
+      "BTC",
+      "ETH"
+     ],
+     "title": "282 millió dollár áramlott az amerikai bitcoin-ETF-ekbe szenteste",
+     "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-see-282m-net-inflow-on-dec-24-fidelity-s-fbtc-leads-with-141m",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TheStreet · EDaily",
+     "summary": "A Binance alapítója szerint a hálózat vészhelyzetben akár négy nap alatt is átállhatna kvantumbiztos megoldásra. Azt is mondta: ha a közösség ragaszkodik ahhoz, hogy a bitcoin soha ne változzon, az a végét jelentheti.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "CZ: csak akkor végez a bitcoinnal az MI és a kvantumgép, ha nem fejlődik",
+     "url": "https://www.thestreet.com/crypto/markets/cz-ai-quantum-will-kill-a-bitcoin-that-never-changes?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · BeInCrypto · BitOK",
+     "summary": "A BitOK elemzőcég szerint az OMG!OMG! nevű oldal a 2022-ben lekapcsolt Hydra helyére lépett. A valós forgalmat 466 és 491 millió dollár közé teszik. A piactér tárcáját december közepén kezdték kiüríteni.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "480 millió dollárnyi bitcoin ment át egy orosz sötétwebes piactéren",
+     "url": "https://beincrypto.com/russia-dark-web-bitcoin-480-million-investigation/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TheStreet · U.Today",
+     "summary": "A támadók a hálózat szoftverének hibáját kihasználva szereztek meg privát kulcsokat, majd egy második támadás is érte a rendszert. Az Evernode új hálózatot és új tokent tervez. Maga az XRP Ledger nem sérült; a Ripple korábbi technológiai vezetője, David Schwartz „gyomrosnak” nevezte az esetet.",
+     "symbols": [
+      "XRP"
+     ],
+     "title": "Leáll az XRP Ledgerhez kötődő Evernode, miután hackerek több mint 2000 fiókot fosztottak ki",
+     "url": "https://www.thestreet.com/crypto/markets/ripple-veteran-calls-xrp-linked-firms-collapse-a-punch-in-the-gut?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "Cryptonomist · ad-hoc-news · TokenPost",
+     "summary": "A HYPE péntek reggel 70,8 dollár körül járt. A TokenPost szerint az OKX-en november 17. óta nem zárt napot 70 dollár fölött, ezért a mai záróérték fontos lehet.",
+     "symbols": [
+      "HYPE"
+     ],
+     "title": "70 dollár fölé jutott a Hyperliquid",
+     "url": "https://en.cryptonomist.ch/2026/12/25/hyperliquid-price-gains-month-but-volume-trails-december-25-2026",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-25T08:34:51+01:00",
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "source": "Xinhua · Jiji Press · BigGo Finance",
+     "summary": "A ráta 0,1 százalékponttal emelkedett az októberi 2,4%-ról, a piac változatlan értéket várt. Az álláskínálat viszont kissé javult: 100 álláskeresőre 120 betöltetlen hely jutott, a várt 119 helyett.",
+     "symbols": [],
+     "title": "A vártnál magasabb, 2,5% lett a japán munkanélküliség novemberben",
+     "url": "https://english.news.cn/20261225/8be743ee504a43c990d750a8103db9bd/c.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-25T08:34:51+01:00",
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "source": "CoinDesk · Bitcoin.com News · Crowdfund Insider",
+     "summary": "A kínai tervezési hatóság (NDRC) tervezete a bányagépek gyártására, eladására, tárolására és javítására is kiterjesztené a kriptobányászat tilalmát. Ez a világ bányászait ellátó gyárakat is érintheti. A december 22-én közzétett szöveg még nem végleges, január 21-ig lehet véleményezni.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "Kína a bitcoinbányász gépek gyártását és tárolását is tiltaná",
+     "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+     "verified": true
+    },
+    {
+     "addedAt": "2026-12-25T08:34:51+01:00",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "source": "AOL · Oneindia",
+     "summary": "Sajtóbeszámolók szerint az elnök Mar-a-Lagóban azt mondta: ha Irán nem viselkedik, „nem lesz itt sokáig”. Azt is állította, hogy az Egyesült Államok ellenőrzi az iráni olajat és a Hormuzi-szorost; ezt független forrás nem erősítette meg. Újabb csapásokra szerinte nincs azonnali terv.",
+     "symbols": [],
+     "title": "Trump szenteste újra megfenyegette Iránt, de azonnali csapást nem tervez",
+     "url": "https://www.aol.co.uk/articles/donald-trump-warns-iran-wont-011427000.html",
+     "verified": false
+    }
+   ],
+   "markets": [
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "Fed célsáv",
+     "note": "December 9-én 25 bp-es emelés",
+     "value": "4,00–4,25%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "EKB betéti ráta",
+     "note": "December 17-én 25 bp-es emelés (hatályos december 23-tól)",
+     "value": "2,75%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "MNB alapkamat",
+     "note": "December 15-én változatlan; következő kamatdöntés: 2027. február 16.",
+     "value": "5,50%"
+    }
+   ],
+   "summary": "A tokiói maginfláció decemberben 3,1%-ra gyorsult, ami újabb japán kamatemelést vetít előre. A japán kormány jóváhagyta a rekordméretű, 151,7 ezer milliárd jenes költségvetést, Peking pedig nagyobb állami kiadásokat ígért 2027-re. A Bloomberg szerint a SoftBank felfüggesztette MI-adatközponti cégének tőzsdére vitelét. Az amerikai chipexport-törvény miatt estek a japán chipgyártók, a kínai ritkaföldfém-papírok viszont megugrottak. Az amerikai és a legtöbb európai tőzsde karácsony miatt zárva tart.",
+   "updatedAt": "2026-12-25T08:34:51+01:00",
+   "watchlist": []
+  },
   {
    "calendar": [
     {
@@ -66355,7 +66795,7 @@
    "id": "2026-12-24-nl-meta-glasses-ruling"
   },
   {
-   "actual": "",
+   "actual": "Maginfláció: 3,1%; teljes: 3,1%; energia nélkül is: 2,6%",
    "country": "Japán",
    "date": "2026-12-25",
    "event": "Tokiói fogyasztói árindex (december)",
@@ -66363,7 +66803,7 @@
    "importance": 2,
    "note": "08:30 tokiói idő. Az előrejelzés a friss élelmiszer nélküli éves mutatóra vonatkozik (QUICK-felmérés mediánja); energia nélkül is számolva 2,6% a várakozás.",
    "previous": "Maginfláció (friss élelmiszer nélkül): 2,9%",
-   "source": "Nikkei (QUICK) · investingLive",
+   "source": "Nikkei (QUICK) · investingLive · Reuters · Trading Economics",
    "symbols": [],
    "time": "00:30",
    "type": "Makroadat",
@@ -66403,6 +66843,22 @@
    "type": "Egyéb",
    "url": "https://earnings-watcher.com/wiki/stock-market-holidays",
    "id": "2026-12-25-us-holiday"
+  },
+  {
+   "actual": "",
+   "country": "Japán",
+   "date": "2026-12-28",
+   "event": "Bank of Japan: a december 17–18-i ülés véleményösszefoglalója",
+   "forecast": "",
+   "importance": 2,
+   "note": "08:50 tokiói idő. Az ülésen 1,50%-ra emelték a kamatot.",
+   "previous": "",
+   "source": "Bank of Japan közzétételi naptár",
+   "symbols": [],
+   "time": "00:50",
+   "type": "Jegybank",
+   "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+   "id": "2026-12-28-jp-boj-opinions"
   },
   {
    "actual": "",
@@ -67134,6 +67590,24 @@
   },
   {
    "actual": "",
+   "country": "CN",
+   "date": "2027-01-21",
+   "event": "Kína: lezárul a kriptobányászati tilalom kiterjesztéséről szóló tervezet véleményezése",
+   "forecast": "",
+   "importance": 1,
+   "note": "Az NDRC december 22-én közzétett tervezete a bányagépek gyártására, eladására és tárolására is kiterjedne.",
+   "previous": "",
+   "source": "CoinDesk, Coinotag",
+   "symbols": [
+    "BTC"
+   ],
+   "time": "",
+   "type": "Politika",
+   "url": "https://en.coinotag.com/china-ndrc-wider-bitcoin-btc-mining-ban-draft-comment-january-21",
+   "id": "2027-01-21-cn-mining-ban-comments"
+  },
+  {
+   "actual": "",
    "country": "Japán",
    "date": "2027-01-22",
    "event": "Japán országos fogyasztói árindex (december)",
@@ -67155,8 +67629,8 @@
    "event": "Bank of Japan kamatdöntés és negyedéves Outlook Report (kétnapos ülés jan. 21–22.)",
    "forecast": "",
    "importance": 3,
-   "note": "A BoJ hivatalos ülésnaptára szerint; a döntés pontos időpontja nincs rögzítve (általában a tokiói délidőben). Az előző érték a dec. 18-i döntés után frissítendő.",
-   "previous": "",
+   "note": "A BoJ hivatalos ülésnaptára szerint; a döntés pontos időpontja nincs rögzítve (általában a tokiói délidőben). A kamatot december 18-án emelték 1,50%-ra.",
+   "previous": "1,50%",
    "source": "Bank of Japan ülésnaptár",
    "symbols": [],
    "time": "",
@@ -67227,6 +67701,22 @@
    "type": "Makroadat",
    "url": "https://www.bea.gov/news/schedule",
    "id": "2027-01-28-us-gdp-pce"
+  },
+  {
+   "actual": "",
+   "country": "HU",
+   "date": "2027-01-29",
+   "event": "Magyar GDP, 2026. 4. negyedév (első becslés, KSH)",
+   "forecast": "",
+   "importance": 3,
+   "note": "A KSH GDP-oldalán megadott következő megjelenési nap.",
+   "previous": "",
+   "source": "KSH",
+   "symbols": [],
+   "time": "08:30",
+   "type": "Makroadat",
+   "url": "https://www.ksh.hu/gyorstajekoztatok/gde/gde2609.html",
+   "id": "2027-01-29-hu-gdp"
   },
   {
    "actual": "",
