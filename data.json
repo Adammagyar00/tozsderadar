@@ -1,6 +1,393 @@
 {
- "builtAt": "2026-12-25T20:55:54Z",
+ "builtAt": "2026-12-26T06:56:02Z",
  "digests": [
+  {
+   "calendar": [
+    {
+     "date": "dec. 28.",
+     "event": "Japán: a jegybanki ülés véleményösszefoglalója; USA külkereskedelmi adat"
+    },
+    {
+     "date": "dec. 30.",
+     "event": "FOMC-jegyzőkönyv"
+    },
+    {
+     "date": "dec. 31.",
+     "event": "Kína: hivatalos feldolgozóipari BMI"
+    },
+    {
+     "date": "jan. 6.",
+     "event": "Eurózóna: inflációs gyorsbecslés"
+    },
+    {
+     "date": "jan. 8.",
+     "event": "USA munkaerőpiaci jelentés"
+    },
+    {
+     "date": "jan. 13.",
+     "event": "USA infláció (CPI)"
+    },
+    {
+     "date": "jan. 14.",
+     "event": "Magyar infláció (december); JPMorgan és TSMC gyorsjelentés"
+    },
+    {
+     "date": "jan. 22.",
+     "event": "Bank of Japan kamatdöntés"
+    },
+    {
+     "date": "jan. 27.",
+     "event": "Fed-kamatdöntés"
+    },
+    {
+     "date": "jan. 29.",
+     "event": "Magyar és eurózónás GDP, 4. negyedév"
+    }
+   ],
+   "date": "2026-12-26",
+   "generatedAt": "2026-12-26T07:38:44+01:00",
+   "headline": "Véget ért a karácsonyi tűzszünet: rakéták Kijevre, feszültség Kuvaitban és Kuba partjainál",
+   "items": [
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Khaama Press",
+     "summary": "Szombaton éjfél után ballisztikus rakétákkal támadta Oroszország az ukrán fővárost, nagyjából egy órával a 48 órás karácsonyi tűzszünet vége után. A helyi katonai vezetés szerint legalább 11-en megsérültek, egy infrastrukturális létesítményt is találat ért, sok helyen nincs víz és áram. Moszkva elutasította a fegyvernyugvás meghosszabbítását.",
+     "symbols": [],
+     "title": "Egy órával a tűzszünet lejárta után rakéták csapódtak Kijevbe",
+     "url": "https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters · Anadolu",
+     "summary": "Az Irán által támogatott Kataib Hezbollah közölte, hogy csütörtökön dróntámadást hajtott végre egy kuvaiti amerikai bázis ellen, válaszul egy dél-iraki amerikai csapásra. Kuvait elítélte a dróntámadásokat, és önvédelmi jogára hivatkozott. A milícia állítását független forrás nem igazolta, a károkról nincs adat.",
+     "symbols": [],
+     "title": "Iraki milícia: mi támadtuk meg az amerikai bázist Kuvaitban",
+     "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters · Al Jazeera",
+     "summary": "A Reuters által ellenőrzött felvételeken a USS Hershel „Woody” Williams látható mintegy 12 kilométerre a kubai Playa Covarrubiastól; a videó december 24-én készült egy üdülőhajóról. Az amerikai déli parancsnokság egyelőre nem közölte, miért van ott a hajó. Trump korábban azt mondta, heteken belül dönt egy esetleges katonai akcióról.",
+     "symbols": [],
+     "title": "Amerikai hadihajó tűnt fel Kuba partjainál",
+     "url": "https://www.investing.com/news/economy-news/us-navy-warship-spotted-off-cuba-coast-amid-rising-tensions--report-5104131",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Bloomberg",
+     "summary": "A kínai adatügyi hivatal gyorsítaná azokat a szabályokat, amelyek alapján a jogszerűen megszerzett adatok felhasználhatók a mesterséges intelligencia tanítására. 2027-es fő céljai között szerepel az egységes országos adatpiac és a jó minőségű adatkészletek létrehozása. Végleges szabály és határidő még nincs.",
+     "symbols": [],
+     "title": "Kína felgyorsítja az MI-adatszabályok kidolgozását, egységes adatpiacot építene",
+     "url": "https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters · Korea Herald",
+     "summary": "I Dzsemjong elnök szombaton közölte, hogy elindult a program: következik a finanszírozás előkészítése és a részletes tervezés. A dúsított uránhoz a kétoldalú nukleáris megállapodás miatt Washington hozzájárulása kell, erről tárgyalnak. A cél az Észak-Koreával szembeni védelem erősítése.",
+     "symbols": [],
+     "title": "Dél-Korea nekilát az atommeghajtású tengeralattjárónak, amerikai üzemanyagot kér",
+     "url": "https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "source": "Xinhua · ANI (a Forradalmi Gárda közlése)",
+     "summary": "Az iráni Forradalmi Gárda szerint a szorostól nyugatra újabb két olajszállító futott aknára és kapott lángra, így péntek reggel óta négyre nőtt a számuk. Az állítást független forrás nem igazolta.",
+     "symbols": [],
+     "title": "Irán szerint már négy tankhajó gyulladt ki aknák miatt a Hormuzi-szorosnál",
+     "url": "https://english.news.cn/20261226/cdbc968530a1442ea79d54233237fdcf/c.html",
+     "verified": false
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "important": true,
+     "source": "Cointelegraph · crypto.news",
+     "summary": "A Launchnodes leállítja a Lidónál működtetett összes validátorát, miután betörtek a rendszerébe. A BlockPinned elemzése szerint 1164 validátorról és mintegy 185 ezer etherről van szó, más forrás nagyobb összeget említ. A Lido szerint nincs jele annak, hogy a kulcsokhoz hozzáfértek volna; az átállás nagyjából 20 napig tart, az stETH-tulajdonosoknak nincs teendőjük.",
+     "symbols": [
+      "ETH"
+     ],
+     "title": "Biztonsági incidens után kilép a Lido egyik üzemeltetője az Ethereum-hálózatból",
+     "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St.",
+     "summary": "A 24/7 Wall St. összesítése szerint a tizenegy ágazatból tíz emelkedik október óta, az index mégis mínuszban van. A visszaesésért néhány chipgyártó felel, köztük az Nvidia, amelynek gyengülése egymaga nagyobb veszteséget okozott az indexnek, mint a teljes negyedéves csökkenés.",
+     "symbols": [
+      "VOO",
+      "QQQ"
+     ],
+     "title": "Csak a technológiai szektor esik a negyedévben, mégis lehúzza az S&P 500-at",
+     "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St.",
+     "summary": "A 24/7 Wall St. szerint a VIX heti záróértékei alapján 1990 óta nem volt ekkora ötheti csökkenés. A lap szerint a múltban ezután többnyire emelkedtek a részvények, de akadtak kedvezőtlen kivételek is.",
+     "symbols": [
+      "VOO"
+     ],
+     "title": "Öt hét alatt 59%-ot esett a Wall Street félelemindexe",
+     "url": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Benzinga",
+     "summary": "A Tesla és a SpaceX részvényeinek emelkedése húzta fel a vagyonát, miután a befektetők túltették magukat a két cég egyesülése körüli bizonytalanságon. A tárgyalások a hónap elején értek véget, mert a cégek független bizottságai nem tudtak megegyezni az értékelésről és a feltételekről.",
+     "symbols": [
+      "SPCX"
+     ],
+     "title": "Ismét ezermilliárd dollár közelében Elon Musk vagyona",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · BeInCrypto",
+     "summary": "A lap szerint a várakozást a Starlink nemzetközi terjeszkedése támasztja alá, és az, hogy a sikeres orbitális indítások közel felét a cég hajtja végre. Ez elemzői előrejelzés, nem garantált hozam.",
+     "symbols": [
+      "SPCX"
+     ],
+     "title": "BeInCrypto: 56%-os emelkedést várnak az elemzők a SpaceX-től 2027-ben",
+     "url": "https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance",
+     "summary": "A cég idén a Foundayo engedélyeivel, a GLP-1 alapú szerek erős eladásaival és több nagy klinikai vizsgálattal került a hírekbe. Az összefoglaló szerint ehhez képest a részvényesek hozama első ránézésre szerényebbnek tűnik.",
+     "symbols": [
+      "LLY"
+     ],
+     "title": "Osztalékkal együtt 26,1%-ot hozott egy év alatt az Eli Lilly",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-bulls-got-210746027.html",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "Az ARK Invest vezetője szerint a távközlési lufi felesleges kapacitással ért véget, a mostani MI-ciklusban viszont sokáig hiány lehet chipekből. A TIKR ezt a memóriagyártó Micron szempontjából tartja kedvezőnek.",
+     "symbols": [
+      "MU"
+     ],
+     "title": "Cathie Wood: az MI-nél tartós chiphiány jöhet, nem túlkínálat",
+     "url": "https://www.tikr.com/blog/cathie-wood-ai-faces-chip-shortages-that-could-persist-not-the-telecom-bubbles-glut-microns-bears-should-listen?ref=yahoofinance&tlnk=yf-261225-wj528wf5&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "MarketBeat",
+     "summary": "A MarketBeat szerint a Zacks Research tartásról erős vételre emelte a Marvell ajánlását, a Wall Street Zen pedig szombaton tartásról vételre. A lap által számolt átlagos elemzői célár 267,59 dollár. A felminősítéseket más, független forrásból nem tudtuk megerősíteni.",
+     "symbols": [
+      "MRVL"
+     ],
+     "title": "MarketBeat: „erős vételre” javította a Marvellt a Zacks Research",
+     "url": "https://www.marketbeat.com/instant-alerts/analyst-marvell-technology-nasdaq-mrvl-upgraded-at-wall-street-zen-2026-12-26/",
+     "verified": false
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "Defense World",
+     "summary": "A lap szerint a Zacks Research tartásról erős vételre emelte az üzemanyagcella-gyártó ajánlását. Ugyanez az összefoglaló emlékeztet arra, hogy a Jefferies december elején 242-ről 227 dollárra vágta a célárát, tartás ajánlással. A felminősítésre más forrást nem találtunk.",
+     "symbols": [
+      "BE"
+     ],
+     "title": "Defense World: a Bloom Energyt is felminősítette a Zacks Research",
+     "url": "https://www.defenseworld.net/2026/12/25/bloom-energy-nysebe-upgraded-at-zacks-research.html",
+     "verified": false
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "TronWeekly",
+     "summary": "A lap szerint az Ondo határidős kereskedési platformja átlépte a 40 milliárd dolláros összesített forgalmat. December elején más forrás még 32 milliárd dollár körüli értékről írt, a friss számot független adat egyelőre nem erősíti meg.",
+     "symbols": [
+      "ONDO"
+     ],
+     "title": "TronWeekly: 40 milliárd dollár fölött az Ondo Perps összforgalma",
+     "url": "https://www.tronweekly.com/ondo-perps-surpasses-40-billion-in-volume/",
+     "verified": false
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Unchained",
+     "summary": "Nadim Kobeissi, a Symbolic Software igazgatója támogatja a kvantumbiztos titkosításra való gyorsabb átállást. Szerinte viszont az Ethereum Alapítvány kutatója, Justin Drake érzelmi érvekre és tekintélyekre támaszkodva figyelmeztet az MI-alapú támadásokra.",
+     "symbols": [
+      "ETH"
+     ],
+     "title": "Bírálat érte az Ethereum „kriptográfiai háborús üzemmódját”",
+     "url": "https://unchainedcrypto.com/is-cryptography-war-mode-the-wrong-way-to-warn-crypto-users-about-ai-attacks/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Coinspeaker",
+     "summary": "Az amerikai pénzügyminisztérium legfeljebb 12 hónapig engedi tovább működni az állami engedéllyel rendelkező kibocsátókat a GENIUS törvény január 18-i hatálybalépése után. Az új kibocsátást az előző évi mennyiséghez kötött plafon korlátozza. A szabály a Ripple RLUSD-jéhez hasonló tokeneket is érintheti.",
+     "symbols": [
+      "XRP"
+     ],
+     "title": "Egyéves haladékot kaptak az állami engedélyű stabilkripto-kibocsátók az USA-ban",
+     "url": "https://www.coinspeaker.com/treasury-genius-act-safe-harbor-issuers/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "Brit engedély nélkül nem szponzorálhatnak majd a szerencsejátékcégek futballklubokat, sport-, zenei és művészeti eseményeket. A tilalom a már meglévő szerződésekre is vonatkozik, megszegése bűncselekmény lesz. Az online hirdetésekre ez a szabály még nem terjed ki.",
+     "symbols": [],
+     "title": "2027. augusztustól tiltja az engedély nélküli fogadócégek szponzorációját Nagy-Britannia",
+     "url": "https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A laboratóriumi gyémántok már 90–95%-kal olcsóbbak a természetesnél, egy évtizede még csak 10% volt a különbség. A globális gyártókapacitás mintegy 63%-a kínai kézben van, miközben ott a gyémántkereslet nagyjából fele a 2021-esnek. A De Beers átlagos eladási ára az első kilenc hónapban 37%-kal esett.",
+     "symbols": [],
+     "title": "A kínai mesterséges gyémánt szorongatja a világ gyémántiparát",
+     "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance",
+     "summary": "Mike Simonsen, a Compass vezető közgazdásza szerint 2027-ben átlagosan 7% lehet a lakáshitelek kamata. Emiatt a lakáseladások és a vevői kereslet továbbra is nyomás alatt maradhat. A hiteleket az infláció tartja drágán.",
+     "symbols": [],
+     "title": "Compass: jövőre is 7% körül maradhatnak az amerikai jelzálogkamatok",
+     "url": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-above-7-slumping-065049459.html",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "A novemberi áruforgalmi hiányt 145,7 milliárd dollárra várják az előző havi 149,5 milliárd után. Ugyanekkor jönnek a készletadatok, később pedig a dallasi Fed feldolgozóipari indexe. Kiemelt fontosságú adat hétfőn nem érkezik.",
+     "symbols": [],
+     "title": "Hétfőn az amerikai külkereskedelmi adattal indul az év utolsó hete",
+     "url": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St.",
+     "summary": "Az amerikai energiaügyi minisztérium külföldi hálózati berendezésekre vonatkozó tervezete nem érinti a tartalék áramfejlesztőket. A Jefferies szerint ezzel elhárult egy fontos kockázat a cég feje fölül. A 24/7 Wall St. ugyanakkor a szűkülő haszonkulcsra és a magas értékeltségre figyelmeztet.",
+     "symbols": [],
+     "title": "Kormányzati tervezet lendítette fel a Generac részvényét",
+     "url": "https://247wallst.com/investing/2026/12/25/the-bulk-power-overhang-is-over-why-generac-stock-keeps-surging/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Kripto",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Cryptonews",
+     "summary": "A projekt közlése alapján a támadók több mint 6 milliárd XCN-t mozgattak meg, de csak mintegy 29 200 dollárnyi érték jutott ki az Ethereum-hálózatra. Az Onyx az igazolt veszteségeket teljes egészében megtérítené.",
+     "symbols": [],
+     "title": "Az Onyx szerint a megtámadott XCN-tokenek 99,85%-át sikerült megfogni",
+     "url": "https://cryptonews.com/news/onyx-xcn-exploit-bridge-99-85-contained/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Kripto",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Cryptonews",
+     "summary": "A bitcoinbányász cég 2026-tól az amerikai számviteli szabályokat követi, és ezek szerint a 2025-ös évet is újraszámolta. Az eredmény 179,2 millió dolláros nettó veszteség, miközben a nemzetközi szabályok szerint 65,6 millió dolláros nyereséget mutatott ki.",
+     "symbols": [],
+     "title": "179 milliós veszteség lett a Bitdeer 65,6 milliós nyereségéből",
+     "url": "https://cryptonews.com/news/bitdeer-us-gaap-restatement-179m-loss/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Kripto",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 99Bitcoins",
+     "summary": "A brit adóhatóság szabályai szerint a platformoknak adóügyi nyilatkozatot kell kérniük mindenkitől, akinek 2026. január 1-jén már volt számlája. Az új ügyfeleknél a nyilatkozat már a kereskedés előtt kötelező.",
+     "symbols": [],
+     "title": "December 31-ig kell begyűjteniük ügyfeleik adóadatait a brit kriptotőzsdéknek",
+     "url": "https://99bitcoins.com/news/uk-crypto-exchanges-tax-details-deadline-december-31/?.tsrc=rss",
+     "verified": true
+    }
+   ],
+   "markets": [
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "Fed célsáv",
+     "note": "December 9-én 25 bp-es emelés",
+     "value": "4,00–4,25%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "EKB betéti ráta",
+     "note": "December 17-én 25 bp-es emelés (hatályos december 23-tól)",
+     "value": "2,75%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "MNB alapkamat",
+     "note": "December 15-én változatlan; következő kamatdöntés: 2027. február 16.",
+     "value": "5,50%"
+    }
+   ],
+   "summary": "A karácsonyi tűzszünet lejárta után nagyjából egy órával Oroszország ballisztikus rakétákkal támadta Kijevet, legalább 11-en megsérültek. Egy Irán által támogatott iraki milícia magára vállalta a csütörtöki támadást egy kuvaiti amerikai bázis ellen, Kuba partjainál pedig amerikai hadihajó tűnt fel. Kína gyorsítaná a mesterséges intelligencia tanításához szükséges adatok szabályozását, Dél-Korea pedig nekilát az atommeghajtású tengeralattjáró tervezésének. A tőzsdék a hétvége miatt zárva vannak; hétfőn amerikai külkereskedelmi adat, szerdán a Fed jegyzőkönyve jön.",
+   "updatedAt": "2026-12-26T07:38:44+01:00",
+   "watchlist": []
+  },
   {
    "calendar": [
     {
@@ -67806,6 +68193,22 @@
   },
   {
    "actual": "",
+   "country": "Kína",
+   "date": "2026-12-28",
+   "event": "A kínai törvényhozás állandó bizottságának ülése (dec. 28–31.): napirenden az MI-törvény tervezete",
+   "forecast": "",
+   "importance": 2,
+   "note": "Az első átfogó kínai MI-törvény tervezete; tárgyalásról van szó, nem elfogadásról.",
+   "previous": "",
+   "source": "Xinhua / China.org.cn",
+   "symbols": [],
+   "time": "",
+   "type": "Politika",
+   "url": "http://www.china.org.cn/2026-12/22/content_118823229.shtml",
+   "id": "2026-12-28-cn-npc-ai-law"
+  },
+  {
+   "actual": "",
    "country": "USA",
    "date": "2026-12-29",
    "event": "Volatility Shares XRP ETF (XRPI) 1:10 arányú részvényösszevonása",
@@ -67903,6 +68306,25 @@
    "type": "Egyéb",
    "url": "https://earnings-watcher.com/wiki/stock-market-holidays",
    "id": "2027-01-01-us-holiday"
+  },
+  {
+   "actual": "",
+   "country": "USA",
+   "date": "2027-01-01",
+   "event": "Határidő: Trump eddig írhatja alá vagy vétózhatja meg a Kínának szánt MI-chipek exportját szigorító törvényt",
+   "forecast": "",
+   "importance": 3,
+   "note": "Trump december 24-én azt mondta, aláírja a törvényt.",
+   "previous": "",
+   "source": "Reuters / Investing.com",
+   "symbols": [
+    "MU",
+    "MRVL"
+   ],
+   "time": "",
+   "type": "Politika",
+   "url": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
+   "id": "2027-01-01-us-chip-bill-deadline"
   },
   {
    "actual": "",
@@ -68181,6 +68603,38 @@
    "type": "Makroadat",
    "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
    "id": "2027-01-13-us-cpi"
+  },
+  {
+   "actual": "",
+   "country": "USA",
+   "date": "2027-01-13",
+   "event": "Fed Bézs könyv (Beige Book)",
+   "forecast": "",
+   "importance": 2,
+   "note": "A Fed körzeteinek gazdasági helyzetképe a januári kamatdöntés előtt.",
+   "previous": "",
+   "source": "Chicagói Fed",
+   "symbols": [],
+   "time": "20:00",
+   "type": "Jegybank",
+   "url": "https://www.chicagofed.org/research/data/data-release-calendar",
+   "id": "2027-01-13-us-beige-book"
+  },
+  {
+   "actual": "",
+   "country": "Tajvan",
+   "date": "2027-01-14",
+   "event": "TSMC Q4 2026 gyorsjelentés és befektetői konferencia",
+   "forecast": "",
+   "importance": 3,
+   "note": "Kezdés tajvani idő szerint 14:00-kor.",
+   "previous": "",
+   "source": "TSMC (befektetői kapcsolatok)",
+   "symbols": [],
+   "time": "07:00",
+   "type": "Gyorsjelentés",
+   "url": "https://investor.tsmc.com/english",
+   "id": "2027-01-14-tsm-earnings"
   },
   {
    "actual": "",
@@ -68515,6 +68969,22 @@
    "type": "Jegybank",
    "url": "https://www.mnb.hu/monetaris-politika/a-monetaris-tanacs/a-monetaris-tanacs-ulesezesi-rendje-a-korabbi-evekbol/a-monetaris-tanacs-2027-evi-ulesrendje",
    "id": "2027-01-20-hu-mnb-minutes"
+  },
+  {
+   "actual": "",
+   "country": "EU",
+   "date": "2027-01-21",
+   "event": "EKB: a decemberi kamatdöntő ülés jegyzőkönyve",
+   "forecast": "",
+   "importance": 2,
+   "note": "A december 16–17-i ülésről.",
+   "previous": "",
+   "source": "EKB",
+   "symbols": [],
+   "time": "13:30",
+   "type": "Jegybank",
+   "url": "https://www.ecb.europa.eu/press/accounts/html/index.en.html",
+   "id": "2027-01-21-eu-ecb-accounts"
   },
   {
    "actual": "",
