@@ -1,6 +1,6 @@
 {
  "source": "Finnhub",
- "updatedAt": "2026-12-25T21:15:52Z",
+ "updatedAt": "2026-12-26T01:20:38Z",
  "quotes": {
   "VUAA": {
    "price": 143.44,
@@ -13,9 +13,9 @@
    "source": "Yahoo Finance (VUAA.L)"
   },
   "DFND": {
-   "price": 9.4456,
+   "price": 9.4486,
    "change": 0.11,
-   "prevClose": 9.4354,
+   "prevClose": 9.4383,
    "t": 1798115116,
    "listing": "DFND.L",
    "currency": "GBP",
@@ -23,9 +23,9 @@
    "source": "Yahoo Finance (DFND.L)"
   },
   "EQQQ": {
-   "price": 683.4446,
+   "price": 683.6583,
    "change": 0.76,
-   "prevClose": 678.2702,
+   "prevClose": 678.4823,
    "t": 1798115350,
    "listing": "EQQQ.L",
    "currency": "GBp",
@@ -33,9 +33,9 @@
    "source": "Yahoo Finance (EQQQ.L)"
   },
   "XDW0": {
-   "price": 75.0977,
+   "price": 75.0136,
    "change": 0.29,
-   "prevClose": 74.8834,
+   "prevClose": 74.7996,
    "t": 1798043746,
    "listing": "XDW0.DE",
    "currency": "EUR",
@@ -43,9 +43,9 @@
    "source": "Yahoo Finance (XDW0.DE)"
   },
   "DFEN": {
-   "price": 62.1742,
+   "price": 62.1046,
    "change": 1.29,
-   "prevClose": 61.3812,
+   "prevClose": 61.3125,
    "t": 1798043770,
    "listing": "DFEN.DE",
    "currency": "EUR",
@@ -63,9 +63,9 @@
    "source": "Yahoo Finance (SEMI.AS)"
   },
   "MEUD": {
-   "price": 350.0917,
+   "price": 349.6997,
    "change": 0.41,
-   "prevClose": 348.6451,
+   "prevClose": 348.2546,
    "t": 1798117224,
    "listing": "MEUD.PA",
    "currency": "EUR",
@@ -229,31 +229,31 @@
   "EURHUF=X": {
    "price": 365.4,
    "prevClose": 364.93,
-   "t": 1798194188,
+   "t": 1798237690,
    "currency": "HUF"
   },
   "USDHUF=X": {
    "price": 341.68,
    "prevClose": 341.01,
-   "t": 1798233329,
+   "t": 1798243182,
    "currency": "HUF"
   },
   "CHFHUF=X": {
    "price": 396.37,
    "prevClose": 395.18,
-   "t": 1798187291,
+   "t": 1798237690,
    "currency": "HUF"
   },
   "GBPHUF=X": {
    "price": 437.34,
    "prevClose": 436.13,
-   "t": 1798233189,
+   "t": 1798244887,
    "currency": "HUF"
   },
   "EURUSD=X": {
-   "price": 1.0716,
+   "price": 1.0704,
    "prevClose": 1.07,
-   "t": 1798184950,
+   "t": 1798237750,
    "currency": "USD"
   },
   "BZ=F": {
@@ -344,7 +344,7 @@
    "price": 6257.19,
    "prevClose": 6173.03,
    "t": 1798131600,
-   "currency": null
+   "currency": "EUR"
   },
   "^BUX.BD": {
    "price": 145730.19,
