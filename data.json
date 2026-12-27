@@ -1,6 +1,249 @@
 {
- "builtAt": "2026-12-26T20:56:06Z",
+ "builtAt": "2026-12-27T06:56:10Z",
  "digests": [
+  {
+   "calendar": [
+    {
+     "date": "dec. 28.",
+     "event": "Japán: a jegybanki ülés véleményösszefoglalója; USA külkereskedelmi adat"
+    },
+    {
+     "date": "dec. 30.",
+     "event": "FOMC-jegyzőkönyv"
+    },
+    {
+     "date": "dec. 31.",
+     "event": "Kína: hivatalos feldolgozóipari BMI"
+    },
+    {
+     "date": "jan. 6.",
+     "event": "Eurózóna: inflációs gyorsbecslés"
+    },
+    {
+     "date": "jan. 8.",
+     "event": "USA munkaerőpiaci jelentés"
+    },
+    {
+     "date": "jan. 13.",
+     "event": "USA infláció (CPI)"
+    },
+    {
+     "date": "jan. 14.",
+     "event": "Magyar infláció (december); JPMorgan és TSMC gyorsjelentés"
+    },
+    {
+     "date": "jan. 22.",
+     "event": "Bank of Japan kamatdöntés"
+    },
+    {
+     "date": "jan. 27.",
+     "event": "Fed-kamatdöntés"
+    },
+    {
+     "date": "jan. 29.",
+     "event": "Magyar és eurózónás GDP, 4. negyedév"
+    }
+   ],
+   "date": "2026-12-27",
+   "generatedAt": "2026-12-27T07:38:01+01:00",
+   "headline": "Izrael megölte a Hezbollah katonai vezetőjét, Kínában lassul az ipari nyereségek növekedése",
+   "items": [
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Al Jazeera · CBS News",
+     "summary": "Az izraeli hadsereg szombaton Bejrúttól délre mért csapást Bilal Abu Isszára. A Hezbollah vasárnap kora reggel megerősítette a halálát. A júniusi tűzszünet óta ez volt a libanoni fővároshoz legközelebbi támadás; Izrael megtorlásra készülve fokozta a készültséget.",
+     "symbols": [],
+     "title": "Izrael megölte a Hezbollah vezérkari főnökét Bejrút közelében",
+     "url": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters · CGTN",
+     "summary": "Január–novemberben 14,8%-kal nőtt a kínai iparvállalatok nyeresége, az első tíz hónapban még 16% volt az ütem. Novemberben a növekedés az októberi 20,1%-ról 4,9%-ra esett vissza. Az elektronikai gyártók nyeresége nagyjából megduplázódott, az autógyártóké 28,5%-kal csökkent.",
+     "symbols": [],
+     "title": "Lassul a kínai ipar: novemberben már csak 4,9%-kal nőtt a cégek nyeresége",
+     "url": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters · Bloomberg · Caixin",
+     "summary": "A Caixin iparági forrásai szerint a támadók a cégek vállalatirányítási rendszereibe törtek be, és jogosulatlan utalási megbízásokat küldtek a bankoknak. A legutóbbi hullám december 24-én este érkezett, egy cég több millió jüant veszített. A pénzügyi felügyelet pénteken a védelem megerősítésére szólított fel.",
+     "symbols": [],
+     "title": "MI-vel segített hackertámadás ért több mint 50 kínai fizetési céget",
+     "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters · SK hynix",
+     "summary": "A Micron dél-koreai versenytársa először a 8 rétegű, 32 gigabájtos változatot gyártja, a 12 rétegű később következik. A cég szerint a chip 20%-kal energiatakarékosabb az előző nemzedéknél. A lépés élezi a versenyt a Samsunggal az MI-gyorsítókhoz használt memóriák piacán.",
+     "symbols": [
+      "MU"
+     ],
+     "title": "Megkezdte a HBM4E memóriachipek tömeggyártását az SK hynix",
+     "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Investing.com",
+     "summary": "A bitcoin vasárnap az ázsiai kereskedésben 49 ezer dollár közelében mozgott, és nem tudott tartósan 50 ezer fölé kerülni. A befektetőket a szűkülő likviditás és a további amerikai kamatemelések várakozása teszi óvatossá.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "49 ezer dollár körül ragadt a bitcoin",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-49-000-041215645.html",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Investing.com · Benzinga",
+     "summary": "Elon Musk szerint a SpaceX a lehető leghamarabb átad két részvényt minden olyan amerikai gyereknek, akinek a számláját a múlt heti első kiosztás után igényelték. Pontos időpontot nem mondott.",
+     "symbols": [
+      "SPCX"
+     ],
+     "title": "Musk: a később igényelt gyerekszámlákra is mielőbb megérkezik a két SpaceX-részvény",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-spacex-two-shares-033924759.html",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Coinspeaker",
+     "summary": "A japán SBI ügyfelei először utalhatják külső Ethereum-tárcákba a JPYSC-t, amely eddig csak a cég saját tőzsdéjén volt használható. A forgalomban lévő mennyiség mintegy 32,5 milliárd jen.",
+     "symbols": [
+      "ETH"
+     ],
+     "title": "Január 6-tól az Ethereum-hálózaton is mozgatható az SBI jenhez kötött stabilkriptója",
+     "url": "https://www.coinspeaker.com/sbi-jpysc-yen-stablecoin-ethereum-january-6/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "BSC News · TradingView",
+     "summary": "December 24-én nettó 4,44 millió dollár áramlott az azonnali XRP-ETF-ekbe, három hét óta először. A december ennek ellenére mínuszos: eddig több mint 30 millió dollárt vontak ki. Az indulás óta összesen mintegy 1,76 milliárd dollár érkezett.",
+     "symbols": [
+      "XRP"
+     ],
+     "title": "Három hét után ismét pénz érkezett az amerikai XRP-ETF-ekbe",
+     "url": "https://bsc.news/news/xrp-etf-inflows-bitwise-christmas-eve",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "source": "World Today Journal · aktiencheck.de",
+     "summary": "A német védelmi cég részvénye a beszámolók szerint 47–50%-ot esett 2026-ban. Az okok között a csúszó német állami megrendelések és a visszavágott bevételi célok szerepelnek. A 78 milliárd eurós rendelésállomány szeptember végi adat.",
+     "symbols": [
+      "DFEN"
+     ],
+     "title": "Nagyjából megfeleződött idén a Rheinmetall árfolyama, pedig 78 milliárd eurós a rendelésállománya",
+     "url": "https://world-today-journal.com/rheinmetall-stock-falls-50-year-record-78-billion-order/",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "source": "TokenPost",
+     "summary": "A lap értesülése szerint egy tárca 510 200 HYPE lekötését szüntette meg, mintegy 7,5 millió dolláros becsült nyereség mellett. A lépés nem jelent feltétlenül eladást, és független megerősítést nem találtunk rá.",
+     "symbols": [
+      "HYPE"
+     ],
+     "title": "TokenPost: 35 millió dollárnyi HYPE-ot vett ki a lekötésből egy nagybefektető",
+     "url": "https://www.tokenpost.com/news/investing/82575",
+     "verified": false
+    },
+    {
+     "category": "Magyarország",
+     "impact": "semleges",
+     "source": "Portfolio · kormany.hu",
+     "summary": "A lap áttekintése szerint a Tisza a választási győzelme után rögzítette, hogy 2030-ra teljesíthetőnek tartja az euró feltételeit. Ez a feltételek céldátuma; a forint tényleges leváltásának hivatalos időpontja nincs.",
+     "symbols": [],
+     "title": "Portfolio: évtizedek után valós céllá vált az euró magyarországi bevezetése",
+     "url": "https://www.portfolio.hu/gazdasag/20261227/evtizedekig-csak-suttogva-mertunk-beszelni-rola-most-valosagga-valt-eurot-akar-magyarorszag-884520",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Motley Fool",
+     "summary": "Az amerikai urán- és ritkaföldfém-cég részvényét a bővülő ritkaföldfém-beszerzési megállapodások és az amerikai–kínai kereskedelmi feszültség hírei segítették. December 21-én ausztráliai monacitvásárlási szerződést jelentettek be.",
+     "symbols": [],
+     "title": "14,2%-ot emelkedett a héten az Energy Fuels",
+     "url": "https://www.fool.com/coverage/market-movers/2026/12/26/why-energy-fuels-stock-rocketed-14-2-higher-this-week/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Motley Fool",
+     "summary": "Az üzemanyagcella-gyártó a vártnál nagyobb negyedéves veszteséget közölt. Az ExxonMobil emellett jelezte, hogy felmondhatja a közös szén-dioxid-leválasztási együttműködést.",
+     "symbols": [],
+     "title": "12,9%-ot esett a héten a FuelCell Energy",
+     "url": "https://www.fool.com/coverage/market-movers/2026/12/26/why-fuelcell-energy-stock-slid-12-9-this-week/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Kripto",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Stocktwits",
+     "summary": "A TAO szombaton 24 óra alatt nagyjából 10–11%-ot erősödött. A Stocktwits a kínálatot csökkentő napi tokenégetéssel és Elon Musk egyik elismerő válaszával magyarázza. Michaël van de Poppe elemző szerint a token a következő hónapokban a bitcoint is felülmúlhatja.",
+     "symbols": [],
+     "title": "Nagyot emelkedett a Bittensor tokenje, a TAO",
+     "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bittensor-s-tao-rallies-on-token-burns-elon-musk-s-ai-nod-analyst-sees-200-upside/cNdAPhrRaBS?.tsrc=rss",
+     "verified": true
+    }
+   ],
+   "markets": [
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "Fed célsáv",
+     "note": "December 9-én 25 bp-es emelés",
+     "value": "4,00–4,25%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "EKB betéti ráta",
+     "note": "December 17-én 25 bp-es emelés (hatályos december 23-tól)",
+     "value": "2,75%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "MNB alapkamat",
+     "note": "December 15-én változatlan; következő kamatdöntés: 2027. február 16.",
+     "value": "5,50%"
+    }
+   ],
+   "summary": "Izrael Bejrút közelében megölte a Hezbollah vezérkari főnökét; a szervezet vasárnap megerősítette a hírt, Izrael megtorlásra készül. A kínai iparcégek nyeresége novemberben már csak 4,9%-kal nőtt az októberi 20,1% után. Több mint 50 kínai fizetési céget ért MI-vel segített hackertámadás, az SK hynix pedig megkezdte a HBM4E memóriachipek tömeggyártását. A tőzsdék a hétvége miatt zárva vannak; hétfőn amerikai külkereskedelmi adat, szerdán a Fed decemberi ülésének jegyzőkönyve jön.",
+   "updatedAt": "2026-12-27T07:38:01+01:00",
+   "watchlist": []
+  },
   {
    "calendar": [
     {
@@ -68828,6 +69071,24 @@
   },
   {
    "actual": "",
+   "country": "USA",
+   "date": "2026-12-28",
+   "event": "Micron: osztalék-fordulónap (0,15 $/részvény, kifizetés január 13-án)",
+   "forecast": "",
+   "importance": 1,
+   "note": "A december 17-én bejelentett negyedéves osztalék a december 28-i részvényeseknek jár.",
+   "previous": "",
+   "source": "Micron",
+   "symbols": [
+    "MU"
+   ],
+   "time": "",
+   "type": "Egyéb",
+   "url": "https://last10k.com/sec-filings/mu/0000723125-26-000042.htm",
+   "id": "2026-12-28-us-mu-dividend"
+  },
+  {
+   "actual": "",
    "country": "Kína",
    "date": "2026-12-28",
    "event": "A kínai törvényhozás állandó bizottságának ülése (dec. 28–31.): napirenden az MI-törvény tervezete",
@@ -69047,6 +69308,24 @@
   },
   {
    "actual": "",
+   "country": "Japán",
+   "date": "2027-01-06",
+   "event": "SBI: megnyílnak a JPYSC jen-stabilkripto külső átutalásai az Ethereum-hálózaton",
+   "forecast": "",
+   "importance": 1,
+   "note": "Japán idő szerint 16:00 körül indul.",
+   "previous": "",
+   "source": "SBI · Coinspeaker · crypto.news",
+   "symbols": [
+    "ETH"
+   ],
+   "time": "08:00",
+   "type": "Egyéb",
+   "url": "https://www.coinspeaker.com/sbi-jpysc-yen-stablecoin-ethereum-january-6/",
+   "id": "2027-01-06-jp-jpysc-ethereum"
+  },
+  {
+   "actual": "",
    "country": "HU",
    "date": "2027-01-06",
    "event": "Ipari termelői árak (november, KSH)",
@@ -69142,6 +69421,22 @@
    "type": "Makroadat",
    "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
    "id": "2027-01-07-us-ism-services"
+  },
+  {
+   "actual": "",
+   "country": "USA",
+   "date": "2027-01-07",
+   "event": "Gyáripari megrendelések (november)",
+   "forecast": "",
+   "importance": 1,
+   "note": "",
+   "previous": "",
+   "source": "US Census Bureau",
+   "symbols": [],
+   "time": "16:00",
+   "type": "Makroadat",
+   "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
+   "id": "2027-01-07-us-factory-orders"
   },
   {
    "actual": "",
@@ -69607,6 +69902,38 @@
   },
   {
    "actual": "",
+   "country": "USA",
+   "date": "2027-01-20",
+   "event": "Megkezdett lakásépítések és építési engedélyek (december)",
+   "forecast": "",
+   "importance": 2,
+   "note": "",
+   "previous": "",
+   "source": "US Census Bureau",
+   "symbols": [],
+   "time": "14:30",
+   "type": "Makroadat",
+   "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
+   "id": "2027-01-20-us-housing-starts"
+  },
+  {
+   "actual": "",
+   "country": "USA",
+   "date": "2027-01-20",
+   "event": "Truist Financial Q4 2026 gyorsjelentés (nyitás előtt)",
+   "forecast": "",
+   "importance": 1,
+   "note": "A cég közleménye szerint.",
+   "previous": "",
+   "source": "Truist",
+   "symbols": [],
+   "time": "",
+   "type": "Gyorsjelentés",
+   "url": "https://ffnews.com/news/truist-announces-fourth-quarter-2026-earnings-call-details-03adc82c",
+   "id": "2027-01-20-tfc-earnings"
+  },
+  {
+   "actual": "",
    "country": "EU",
    "date": "2027-01-21",
    "event": "EKB: a decemberi kamatdöntő ülés jegyzőkönyve",
@@ -69672,6 +69999,22 @@
    "type": "Makroadat",
    "url": "https://www.stat.go.jp/english/data/cpi/1582.htm",
    "id": "2027-01-22-jp-cpi"
+  },
+  {
+   "actual": "",
+   "country": "USA",
+   "date": "2027-01-22",
+   "event": "SLB Q4 2026 gyorsjelentés",
+   "forecast": "",
+   "importance": 2,
+   "note": "A cég közleménye szerint New York-i idő szerint 7:00-kor.",
+   "previous": "",
+   "source": "SLB",
+   "symbols": [],
+   "time": "13:00",
+   "type": "Gyorsjelentés",
+   "url": "https://investorcenter.slb.com/news-releases/news-release-details/slb-announces-date-fourth-quarter-and-full-year-2026-results",
+   "id": "2027-01-22-slb-earnings"
   },
   {
    "actual": "",
