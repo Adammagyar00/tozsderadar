@@ -1762,7 +1762,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
     let order = Math.max(0, ...list.map((w) => w.order || 0));
     for (const h of add) {
       const y = h.type === "crypto" ? null : h.y || ucitsListing(h.symbol) || plainY(h.symbol);
-      list.push({ symbol: h.symbol, name: h.name || h.symbol, type: { crypto: "Kripto", etf: "ETF" }[h.type] || "Részvény", order: ++order, ...(y ? { y } : {}), ...(h.cg ? { cg: h.cg } : {}) });
+      list.push({ symbol: h.symbol, name: h.name || h.symbol, type: { crypto: "Kripto", etf: "ETF" }[h.type] || "Részvény", order: ++order, at: Date.now(), ...(y ? { y } : {}), ...(h.cg ? { cg: h.cg } : {}) });
     }
     myWl = list; saveMyWl(); watchlist = effWl(); onWlChange();
   }
@@ -3742,7 +3742,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       const type = $("wlType").value;
       const list = myWl || (serverWl || []).map((x) => ({ ...x }));
       if (list.some((x) => String(x.symbol).toUpperCase() === sym)) { $("wlMsg").textContent = sym + " már a listán van."; return; }
-      const item = { symbol: sym, name: name || sym, type, order: Math.max(0, ...list.map((x) => x.order || 0)) + 1 };
+      const item = { symbol: sym, name: name || sym, type, order: Math.max(0, ...list.map((x) => x.order || 0)) + 1, at: Date.now() };
       const ucL = type !== "Kripto" && ucitsListing(sym);
       $("wlMsg").textContent = "Keresés…";
       if (type === "Kripto") {
@@ -3771,7 +3771,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       }
       myWl = [...list, item]; saveMyWl(); watchlist = effWl();
       $("wlSym").value = ""; $("wlName").value = "";
-      $("wlMsg").textContent = "Hozzáadva: " + item.name + (item.y && item.y !== sym ? " (" + item.y + ")" : "") + ". Az élő ára pár másodpercen belül megjelenik.";
+      $("wlMsg").textContent = "Hozzáadva: " + item.name + (item.y && item.y !== sym ? " (" + item.y + ")" : "") + ". Az élő ára pár másodpercen belül megjelenik. " + (tgInfo && tgInfo.linked ? "Hírek a következő frissítéstől jönnek róla." : "Hogy hírek is jöjjenek róla, kapcsold össze a Telegramot a ⚙ Beállításokban.");
       renderWatchlist(); onWlChange();
       return;
     }

@@ -394,6 +394,12 @@ export default {
       const res = await store(env).fetch("https://store" + url.pathname, { method: request.method, headers: request.method === "POST" ? { "x-publish-key": request.headers.get("x-publish-key") || "" } : {}, body: request.method === "POST" ? request.body : undefined });
       return new Response(res.body, { status: res.status, headers: { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": "*", "cache-control": "no-store" } });
     }
+    // A tulajdonos figyelőlistája a hírfrissítőknek (jelölés, név, típus; mennyiség nincs benne)
+    if (url.pathname === "/followed") {
+      if (await sha256(url.searchParams.get("k") || "") !== FOLLOW_KEY_SHA256) return new Response("tiltott", { status: 403 });
+      const res = await store(env).fetch("https://store/followed");
+      return new Response(res.body, { status: res.status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
+    }
     // A Yahoo Finance és az Investing.com hírfolyama (15 percenként frissül), a Claude-frissítések innen olvassák
     if (url.pathname === "/yahoo_news.json" || url.pathname === "/investing_news.json" || url.pathname === "/feedmeta") {
       const res = await store(env).fetch("https://store" + url.pathname);
@@ -577,6 +583,9 @@ const MAX_KEYS = 400;
 const MAX_VALUE = 200000;
 const SITE = "https://adammagyar00.github.io/tozsderadar/";
 // A feltöltő titkos kulcsának SHA-256 lenyomata (maga a kulcs csak a feltöltő ütemezett feladatában van)
+const sha256 = async (s) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)))].map((b) => b.toString(16).padStart(2, "0")).join("");
+// A figyelőlistát (/followed) csak a hírfrissítők olvashatják; a kulcsuk az ütemezett feladatok utasításában van
+const FOLLOW_KEY_SHA256 = "e2557e5d57abfe6f5b990a45856ac5f822620a9636cb349a53a7043a39527695";
 const PUBLISH_KEY_SHA256 = "13d81add493a33ad3ffc155d80338a936217328cf7b564062a244b7429098ceb";
 
 const store = (env) => env.STORE.get(env.STORE.idFromName("main"));
@@ -857,6 +866,7 @@ export class Store {
     try {
       if (url.pathname === "/cron") { await this.cron(); return reply({ ok: true }); }
       if (url.pathname === "/newscron") { await this.newsCron(); return reply({ ok: true }); }
+      if (url.pathname === "/followed") return reply(await this.followed());
       if (url.pathname === "/feedmeta") return reply((await this.state.storage.get("feed:meta")) || {});
       if (url.pathname === "/yahoo_news.json" || url.pathname === "/investing_news.json") {
         const f = await this.feedGet(url.pathname.slice(1, -"_news.json".length));
@@ -909,8 +919,7 @@ export class Store {
   // ---- Közzétett napi kiadás: gzip-pel tömörítve, 120 KB-os darabokban a Durable Object tárolójában ----
   async publish(request) {
     const key = request.headers.get("x-publish-key") || "";
-    const h = [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(key)))].map((b) => b.toString(16).padStart(2, "0")).join("");
-    if (h !== PUBLISH_KEY_SHA256) return { ok: false, error: "tiltott" };
+    if (await sha256(key) !== PUBLISH_KEY_SHA256) return { ok: false, error: "tiltott" };
     const text = await request.text();
     let j;
     try { j = JSON.parse(text); } catch { return { ok: false, error: "nem JSON" }; }
@@ -956,6 +965,20 @@ export class Store {
       obj = { ...obj, items: obj.items.slice(0, Math.floor(obj.items.length * 0.8)) };
     }
   }
+  // A követett papírok: a tulajdonos figyelőlistája, ahogy az oldalon látja (a szinkronnal kerül ide), különben az oldal
+  // alaplistája. Tulajdonos: a legrégebben összekapcsolt Telegram. A szövegek tisztítva, mert a hírfrissítők olvassák
+  async followed() {
+    const text = (v, n) => String(v || "").replace(/[^\p{L}\p{N} &().,:;'’/+%-]/gu, "").trim().slice(0, n);
+    const clean = (list) => (Array.isArray(list) ? list : []).filter((w) => w && /^[A-Z0-9.-]{1,15}$/.test(String(w.symbol || "").toUpperCase())).slice(0, 80).map((w) => {
+      const symbol = String(w.symbol).toUpperCase(), y = /^[A-Z0-9.-]{1,20}$/.test(w.y || "") ? w.y : null;
+      return { symbol, name: text(w.name, 70) || symbol, type: text(w.type, 40), ...(y && y !== symbol ? { y } : {}), ...(Date.now() - (w.at || 0) < 86400000 ? { new: true } : {}) };
+    });
+    for (const id of await this.linked()) {
+      const own = await this.state.storage.get("k:" + id + ":mywl"), items = clean(own && own.v);
+      if (items.length) return { source: "saját figyelőlista", items };
+    }
+    return { source: "alaplista", items: clean(((await this.siteData()) || {}).watchlist) };
+  }
   // 15 percenként (:11, :26, :41, :56), hogy a :30-as Claude-frissítések friss hírfolyamot kapjanak; kimaradás után azonnal
   async newsCron() {
     const st = (await this.state.storage.get("feed:meta")) || {};
@@ -964,14 +987,14 @@ export class Store {
     if (st.at && budapest().minute % 15 !== 11 && now - st.at < 20 * 60000) return;
     await this.state.storage.put("feed:meta", { ...st, at: now });
     // a figyelőlista Yahoo-jelöléssel: kriptónál -USD, európai ETF-nél a tőzsdei jelölés (prices.json)
-    let data = {}, P = {};
-    try { data = (await this.siteData()) || {}; } catch { data = {}; }
+    let watch = [], P = {};
+    try { watch = (await this.followed()).items; } catch { watch = []; }
     try { const r = await fetch(SITE + "prices.json?t=" + now); P = r.ok ? (await r.json()).quotes || {} : {}; } catch { P = {}; }
     const syms = new Map();
-    for (const w of data.watchlist || []) {
-      const sym = String(w.symbol || "").toUpperCase();
-      if (!sym) continue;
-      if (String(w.type || "").toLowerCase().startsWith("kripto")) syms.set(sym + "-USD", sym);
+    for (const w of watch) {
+      const sym = w.symbol;
+      if (w.type.toLowerCase().startsWith("kripto")) syms.set(sym + "-USD", sym);
+      else if (w.y) syms.set(w.y, sym);
       else if (P[sym] && P[sym].listing) syms.set(P[sym].listing, sym);
       else syms.set(sym.replace(/\./g, "-"), sym);
     }
