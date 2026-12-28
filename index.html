@@ -269,6 +269,14 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
 .pf-form label span { font-family: var(--font-data); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
 .pf-form input, .pf-form select { font: inherit; font-size: 15px; padding: 7px 9px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); min-width: 0; width: 100%; }
 .pf-form input:focus-visible, .pf-form select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.pf-buy { display: grid; gap: 4px; min-width: 0; }
+.pf-buy > div { display: flex; gap: 6px; }
+.pf-form .pf-buy select { width: auto; flex: none; }
+@media (min-width: 761px) {
+  #pfForm { grid-template-columns: 110px minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.5fr) auto; }
+  #pfForm:has(#pfCancel:not([hidden])) .acts { grid-column: 1 / -1; }
+}
+@media (min-width: 921px) and (max-width: 1120px) { #pfForm .acts { grid-column: 1 / -1; } }
 .pf-form .acts { display: flex; gap: 6px; }
 .pf-form .btn { padding: 8px 14px; }
 @media (max-width: 760px) { .pf-form { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .pf-form .acts { grid-column: 1 / -1; } .pf-form .acts .btn { flex: 1; } }
@@ -1144,8 +1152,11 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
     const v = t === "" ? NaN : Number(t);
     return isFinite(v) ? v : null;
   };
+  // Vételár: a buy dollárban van. Ha euróban vagy forintban adták meg, a bv az eredeti összeg, a bc a pénzneme, a buy pedig
+  // a mentéskori dollárérték (árfolyam híján, és egy másik eszközön nyitva hagyott régi oldalnak)
+  const BUY_CURS = ["EUR", "HUF"];
   const cleanPf = (a) => (Array.isArray(a) ? a : []).filter((h) => h && typeof h.symbol === "string" && PF_TYPES[h.type] && h.qty > 0)
-    .map((h) => ({ type: h.type, symbol: h.symbol.toUpperCase().slice(0, 12), qty: Number(h.qty), buy: h.buy > 0 ? Number(h.buy) : null, cg: typeof h.cg === "string" ? h.cg : undefined, name: typeof h.name === "string" ? h.name.slice(0, 80) : undefined,
+    .map((h) => ({ type: h.type, symbol: h.symbol.toUpperCase().slice(0, 12), qty: Number(h.qty), buy: h.buy > 0 ? Number(h.buy) : null, ...(BUY_CURS.includes(h.bc) && h.bv > 0 ? { bc: h.bc, bv: Number(h.bv) } : {}), cg: typeof h.cg === "string" ? h.cg : undefined, name: typeof h.name === "string" ? h.name.slice(0, 80) : undefined,
       ...(h.type !== "crypto" && /^[A-Z0-9.\-]{1,20}$/.test(h.y || "") ? { y: h.y } : {}) }));
   let portfolio = (() => { try { return cleanPf(JSON.parse(localStorage.getItem(PF_KEY) || "[]")); } catch (e) { return []; } })();
   const savePf = () => { syncKick(); try { localStorage.setItem(PF_KEY, JSON.stringify(portfolio)); return true; } catch (e) { return false; } };
@@ -1161,7 +1172,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       const list = cleanPf(JSON.parse(decodeURIComponent(escape(atob(b64)))));
       for (const h of list) {
         const i = portfolio.findIndex((x) => pfId(x) === pfId(h));
-        if (i >= 0) portfolio[i] = { ...portfolio[i], ...h }; else portfolio.push(h);
+        if (i >= 0) portfolio[i] = { ...portfolio[i], bc: undefined, bv: undefined, ...h }; else portfolio.push(h);
       }
       try { localStorage.setItem(PF_KEY, JSON.stringify(portfolio)); } catch (e) {}
       syncKick();
@@ -1187,30 +1198,33 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
   const PFCUR_KEY = "tozsderadar-pfcur-v1";
   const PF_CURS = { USD: ["$", "dollárban"], HUF: ["Ft", "forintban"], EUR: ["€", "euróban"] };
   let pfCur = PF_CURS[lsGet(PFCUR_KEY)] ? lsGet(PFCUR_KEY) : "USD";
-  const pfRate = () => {
-    if (pfCur === "USD") return 1;
-    const q = (t) => (YQ[t] && typeof YQ[t].p === "number") ? YQ[t].p : null;
-    if (pfCur === "HUF") return q("USDHUF=X");
-    const eu = q("EURUSD=X");
-    return eu ? 1 / eu : null;
-  };
+  // Egy egység deviza dollárban a legfrissebb árfolyammal; null, ha még nincs meg
+  const fxNow = (c) => c === "USD" ? 1 : toUsd(1, c, { [fxPair(c)]: { price: (YQ[fxPair(c)] || {}).p } });
+  const pfRate = () => { const r = fxNow(pfCur); return r ? 1 / r : null; };
   const curNow = () => pfRate() ? pfCur : "USD";
   const fmtMoney = (v, signed) => {
     const c = curNow(), x = v * (pfRate() || 1), dec = c === "HUF" ? 0 : 2;
     return (x < 0 ? "−" : signed && x > 0 ? "+" : "") + Math.abs(x).toLocaleString("hu-HU", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + " " + PF_CURS[c][0];
   };
-  const fmtPx = (v) => { const c = curNow(), x = v * (pfRate() || 1); return (c === "HUF" && x >= 100 ? fmtNum(x, 0) : fmtUsd(x)) + " " + PF_CURS[c][0]; };
+  const fmtIn = (x, c) => (c === "HUF" && x >= 100 ? fmtNum(x, 0) : fmtUsd(x)) + " " + PF_CURS[c][0];
+  const fmtPx = (v) => fmtIn(v * (pfRate() || 1), curNow());
   const fmtPctN = (v) => (v < 0 ? "−" : v > 0 ? "+" : "") + Math.abs(v).toFixed(2).replace(".", ",") + "%";
   const signCls = (v) => v > 0 ? "up" : v < 0 ? "down" : "";
 
   const pfQuote = (h) => {
     const q = LIVE[h.symbol];
-    if (q && typeof q.p === "number") return { p: q.p, ch: typeof q.ch === "number" ? q.ch : null, src: q.source };
+    if (q && typeof q.p === "number") {
+      const fx = q.loc ? fxNow(q.cur) : null; // külföldi papírnál a tőzsdei ár a friss árfolyammal, ahogy a vételár is
+      return { p: fx ? q.loc * fx : q.p, ch: typeof q.ch === "number" ? q.ch : null, src: q.source };
+    }
     const d = current();
     const dq = ((d && d.watchlist) || []).find((x) => String(x.symbol).toUpperCase() === h.symbol);
     const p = dq && parseNum(dq.price);
     return p ? { p, ch: parseNum(dq.change), src: "napi kiadás" } : null;
   };
+
+  // A vételár dollárban. Az árral azonos árfolyammal vált, így a hozam a papír saját pénznemében is pontos
+  const buyUsd = (h) => { const fx = h.bc ? fxNow(h.bc) : null; return fx ? h.bv * fx : h.buy; };
 
   const findCoin = async (sym) => {
     const w = (watchlist || []).find((x) => x.cg && String(x.symbol).toUpperCase() === sym);
@@ -1232,14 +1246,15 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
     c.replaceChildren();
     const lead = el("section", "lead");
     lead.append(el("div", "lead-eyebrow", "Saját befektetések"), el("h2", null, "Portfolio"));
-    lead.append(el("p", null, "Add meg, milyen kriptókat, részvényeket és ETF-eket tartasz és mennyit, és ha szeretnéd, az átlagos vételárat is. A papírt az oldal a jelölése vagy az ISIN-kódja alapján megkeresi. Élő árakkal kiszámolja a portfolio értékét, a mai változást és a hozamot, dollárban."));
+    lead.append(el("p", null, "Add meg, milyen kriptókat, részvényeket és ETF-eket tartasz és mennyit, és ha szeretnéd, az átlagos vételárat is, dollárban, euróban vagy forintban. A papírt az oldal a jelölése vagy az ISIN-kódja alapján megkeresi. Élő árakkal kiszámolja a portfolio értékét, a mai változást és a hozamot."));
     c.append(lead);
     const form = el("form", "pf-form");
     form.id = "pfForm"; form.noValidate = true;
     form.innerHTML = '<label><span>Típus</span><select id="pfType"><option value="crypto">Crypto</option><option value="stock">Stock</option><option value="etf">ETF</option></select></label>'
       + '<label><span>Jelölés</span><input id="pfSym" placeholder="pl. SOL, NVDA, VOO" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>'
       + '<label><span>Mennyiség</span><input id="pfQty" inputmode="decimal" placeholder="pl. 2,5" autocomplete="off"></label>'
-      + '<label><span>Átlagos vételár ($)</span><input id="pfBuy" inputmode="decimal" placeholder="nem kötelező" autocomplete="off"></label>'
+      + '<div class="pf-buy"><label for="pfBuy"><span>Átlagos vételár</span></label><div><input id="pfBuy" inputmode="decimal" placeholder="opcionális" autocomplete="off">'
+      + '<select id="pfBuyCur" aria-label="A vételár pénzneme">' + Object.entries(PF_CURS).map(([k, [sym]]) => '<option value="' + k + '">' + sym + '</option>').join("") + '</select></div></div>'
       + '<div class="acts"><button class="btn" type="submit" id="pfSubmit">Hozzáadás</button><button class="btn-ghost" type="button" id="pfPaper" hidden>Másik papír</button><button class="btn-ghost" type="button" id="pfCancel" hidden>Mégse</button></div>';
     c.append(form);
     const pick = el("div", "pick-box"); pick.hidden = true; pick.setAttribute("role", "group"); pick.setAttribute("aria-label", "Papír kiválasztása");
@@ -1266,7 +1281,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
 
     const resetForm = () => {
       pfEditing = null;
-      $("pfSym").value = ""; $("pfQty").value = ""; $("pfBuy").value = "";
+      $("pfSym").value = ""; $("pfQty").value = ""; $("pfBuy").value = ""; $("pfBuyCur").value = "USD";
       $("pfSubmit").textContent = "Hozzáadás"; $("pfCancel").hidden = true; $("pfPaper").hidden = true;
       closePick();
     };
@@ -1294,15 +1309,25 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
         updatePortfolio(); onPfChange();
       } catch (e) { msg.textContent = "A papírkereső most nem elérhető. Próbáld meg később."; }
     };
+    const readSym = () => $("pfSym").value.trim().toUpperCase().replace(/[^A-Z0-9.\-]/g, "");
+    // Ismert papírnál a vételár pénzneme magától a tőzsdei pénznemre áll, amíg nincs beírva összeg
+    const listCur = (sym) => (UCITS[sym] || UCITS[ucitsListing(sym)] || {}).cur || null;
+    $("pfSym").addEventListener("change", () => {
+      const sym = readSym(), c = $("pfType").value === "crypto" ? null : listCur(sym);
+      if (!pfEditing && sym && !$("pfBuy").value.trim()) $("pfBuyCur").value = BUY_CURS.includes(c) ? c : "USD";
+    });
     $("pfPaper").addEventListener("click", () => { const h = portfolio.find((x) => pfId(x) === pfEditing); if (h) rePick(h); });
     $("pfCancel").addEventListener("click", () => { resetForm(); msg.textContent = ""; });
     form.addEventListener("submit", async (ev) => {
       ev.preventDefault();
       const type = $("pfType").value;
-      let symbol = $("pfSym").value.trim().toUpperCase().replace(/[^A-Z0-9.\-]/g, "");
+      let symbol = readSym();
       if (type !== "crypto" && UCITS[symbol]) symbol = UCITS[symbol].sym; // teljes tőzsdei jelöléssel beírt, már ismert papír
       const qty = parseNum($("pfQty").value);
-      const buyRaw = $("pfBuy").value.trim();
+      const bc = $("pfBuyCur").value;
+      let buyRaw = $("pfBuy").value.trim();
+      // forintnál az „5.594” ötezer-ötszázkilencvennégy, nem öt egész
+      if (bc === "HUF" && type !== "crypto" && /^[1-9]/.test(buyRaw)) buyRaw = buyRaw.replace(/[.,](?=\d{3}(\D|$))/g, "");
       const buy = buyRaw ? parseNum(buyRaw) : null;
       if (!symbol) { msg.textContent = "Add meg a jelölést (például SOL, NVDA vagy VOO)."; $("pfSym").focus(); return; }
       if (!(qty > 0)) { msg.textContent = "A mennyiség legyen nullánál nagyobb szám."; $("pfQty").focus(); return; }
@@ -1310,8 +1335,9 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       closePick();
       const run = pfRun;
       const prevPaper = type !== "crypto" && portfolio.find((x) => x.type !== "crypto" && x.symbol === symbol && x.y);
-      let h = { type: type === "stock" && !prevPaper && ucitsListing(symbol) ? "etf" : type, symbol, qty, buy };
-      let warn = "";
+      const paid = !buy || bc === "USD" ? { buy } : { buy: Number((buy * fxNow(bc)).toPrecision(8)) || null, bc, bv: buy };
+      let h = { type: type === "stock" && !prevPaper && ucitsListing(symbol) ? "etf" : type, symbol, qty, ...paid };
+      let warn = "", cur = type === "crypto" ? null : listCur(symbol);
       if (type === "crypto") {
         const prev = portfolio.find((x) => pfId(x) === pfId(h) && x.cg);
         const found = prev ? { id: prev.cg, name: prev.name } : (msg.textContent = "Kriptó keresése…", await findCoin(symbol));
@@ -1331,7 +1357,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
             msg.textContent = "";
             const o = await choosePaper(j, symbol, pick);
             if (o === undefined) { msg.textContent = (pfEditing ? "Nem mentettem el. " : "Nem adtam hozzá. ") + PAPER_TIP; return; }
-            if (o) h = usePaper(h, o); else warn = " Ilyen jelölésű papírt nem találtam, ezért nem lesz ára. " + PAPER_TIP;
+            if (o) { h = usePaper(h, o); cur = o.currency; } else warn = " Ilyen jelölésű papírt nem találtam, ezért nem lesz ára. " + PAPER_TIP;
           } catch (e) {
             if (run !== pfRun) return;
             warn = " A papírt most nem sikerült megkeresni; később az ár helyén lévő gombbal pótolhatod.";
@@ -1344,7 +1370,8 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       portfolio = portfolio.filter((x) => !same(x) && pfId(x) !== pfEditing);
       portfolio.splice(at < 0 ? portfolio.length : Math.min(at, portfolio.length), 0, h);
       const ok = savePf();
-      msg.textContent = (ok ? (at < 0 ? "Hozzáadva: " : "Frissítve: ") + paperText(h) + "." : "Ez a böngésző nem engedi a mentést, ezért a tételek az oldal bezárásakor elvesznek.") + warn;
+      if (buy && bc === "USD" && BUY_CURS.includes(cur)) warn += " Ezt a papírt " + PF_CURS[cur][1] + " jegyzik, a vételárat viszont dollárban adtad meg. Ha nem így vetted, a ✎ gombbal átállíthatod.";
+      msg.textContent = (ok ? (at < 0 ? "Hozzáadva: " : "Frissítve: ") + paperText(h) + (buy ? ", vételár: " + fmtIn(buy, bc) : "") + "." : "Ez a böngésző nem engedi a mentést, ezért a tételek az oldal bezárásakor elvesznek.") + warn;
       resetForm();
       updatePortfolio();
       onPfChange();
@@ -1384,7 +1411,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
         closePick();
         pfEditing = pfId(h);
         $("pfType").value = h.type; $("pfSym").value = h.symbol;
-        $("pfQty").value = String(h.qty).replace(".", ","); $("pfBuy").value = h.buy ? String(h.buy).replace(".", ",") : "";
+        $("pfQty").value = String(h.qty).replace(".", ","); $("pfBuy").value = h.bv || h.buy ? String(h.bv || h.buy).replace(".", ",") : ""; $("pfBuyCur").value = h.bc || "USD";
         $("pfSubmit").textContent = "Mentés"; $("pfCancel").hidden = false; $("pfPaper").hidden = h.type === "crypto" || !workerBase;
         msg.textContent = "Szerkesztés: " + h.symbol;
         form.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -1516,8 +1543,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
         const cells = {};
         tr.append(asset, el("td", null, h.qty.toLocaleString("hu-HU", { maximumFractionDigits: 8 })));
         for (const k of ["price", "chg", "value", "share"]) { cells[k] = el("td"); tr.append(cells[k]); }
-        tr.append(el("td", h.buy ? null : "na", h.buy ? fmtPx(h.buy) : "–"));
-        cells.pl = el("td"); tr.append(cells.pl);
+        for (const k of ["buy", "pl"]) { cells[k] = el("td"); tr.append(cells[k]); }
         const ctl = el("td"); const cw = el("div", "ctl");
         for (const [act, t, ic] of [["edit", "Szerkesztés", "✎"], ["del", "Törlés", "✕"]]) {
           const b = el("button", "pf-ic " + act, ic); b.type = "button"; b.dataset.act = act; b.dataset.id = pfId(h);
@@ -1534,7 +1560,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       body.append(scroll);
       // a mai összefoglaló az eszközök táblázata alatt
       body.append(today);
-      body.append(el("p", "pf-note", "Minden érték " + PF_CURS[curNow()][1] + (curNow() !== "USD" ? " (dollárból az élő árfolyammal átváltva; a vételárat dollárban add meg)" : "") + ". Kriptónál a változás 24 órás, részvénynél és ETF-nél az előző záráshoz képest. Az árak élőben frissülnek; ha egy tételnek nincs ára, az nem számít bele az összegekbe. (Ez nem pénzügyi tanácsadás.)"));
+      body.append(el("p", "pf-note", "Minden érték " + PF_CURS[curNow()][1] + (curNow() !== "USD" ? " (az élő árfolyammal átváltva)" : "") + ". Kriptónál a változás 24 órás, részvénynél és ETF-nél az előző záráshoz képest. Az árak élőben frissülnek; ha egy tételnek nincs ára, az nem számít bele az összegekbe. (Ez nem pénzügyi tanácsadás.)"));
     }
 
     if (!portfolio.length) return;
@@ -1542,9 +1568,9 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       const q = pfQuote(h);
       const value = q ? q.p * h.qty : null;
       const day = value != null && q.ch != null ? value - value / (1 + q.ch / 100) : null;
-      const cost = h.buy ? h.buy * h.qty : null;
+      const buy = buyUsd(h), cost = buy ? buy * h.qty : null;
       const pl = value != null && cost != null ? value - cost : null;
-      return { h, q, value, day, cost, pl };
+      return { h, q, value, day, buy, cost, pl };
     });
     const priced = rows.filter((r) => r.value != null);
     const total = priced.reduce((a, r) => a + r.value, 0);
@@ -1644,6 +1670,10 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       set(c.chg, r.q && r.q.ch != null ? fmtPctN(r.q.ch) : "–", r.q && r.q.ch != null ? signCls(r.q.ch) : "na");
       set(c.value, r.value != null ? fmtMoney(r.value) : "–", r.value != null ? "" : "na");
       set(c.share, r.value != null && total ? (r.value / total * 100).toFixed(1).replace(".", ",") + "%" : "–", r.value != null ? "" : "na");
+      // a vételár a választott pénznemben, alatta az eredeti összeg, ha másban adták meg
+      const bc = r.h.bc || "USD", bv = r.h.bv || r.h.buy;
+      set(c.buy, r.buy ? (bc === curNow() ? fmtIn(bv, bc) : fmtPx(r.buy)) : "–", r.buy ? "" : "na");
+      if (r.buy && bc !== curNow()) c.buy.append(el("span", "sub", fmtIn(bv, bc)));
       set(c.pl, r.pl != null ? fmtMoney(r.pl, true) : "–", r.pl != null ? signCls(r.pl) : "na");
       if (r.pl != null) c.pl.append(el("span", "sub", fmtPctN(r.pl / r.cost * 100)));
     }
@@ -1787,10 +1817,11 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
     if (q.listing) NO_STREAM.add(sym);
     if (q.listing && typeof q.local === "number" && q.local) {
       const L = q.listing.toUpperCase(), isNew = !UCITS[L];
-      UCITS[L] = { sym, ratio: q.price / q.local };
+      const cur = q.currency || (UCITS[L] || {}).cur;
+      UCITS[L] = { sym, ratio: (cur && fxNow(cur)) || q.price / q.local, cur };
       if (isNew) fixEtfTypes(sym, L);
     }
-    const entry = { symbol: sym, price: fmtUsd(q.price) + " $", change: ch != null ? (ch >= 0 ? "+" : "") + ch.toFixed(2).replace(".", ",") + "%" : "", p: q.price, ch, note: "Utolsó ár " + when + ", napi változás", source: q.source || source || "Finnhub" };
+    const entry = { symbol: sym, price: fmtUsd(q.price) + " $", change: ch != null ? (ch >= 0 ? "+" : "") + ch.toFixed(2).replace(".", ",") + "%" : "", p: q.price, ch, ...(q.local && q.currency ? { loc: q.local, cur: q.currency } : {}), note: "Utolsó ár " + when + ", napi változás", source: q.source || source || "Finnhub" };
     LIVE[sym] = entry;
     LIVE_STK[sym] = entry;
     if (typeof q.prevClose === "number") PREV[sym] = q.prevClose;
@@ -3944,7 +3975,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
           if (!usd) continue;
           const out = { price: usd, change: x.prevClose ? (x.price / x.prevClose - 1) * 100 : null, prevClose: x.prevClose ? x.prevClose * usd / x.price : null, t: x.t, source: "Yahoo Finance (" + id + ")" };
           if (!LIVE[sym]) fresh = true;
-          if (id !== plainY(sym)) { UCITS[id] = UCITS[id] || { sym, ratio: usd / x.price }; out.listing = id; out.local = x.price; }
+          if (id !== plainY(sym)) { UCITS[id] = UCITS[id] || { sym, ratio: usd / x.price }; out.listing = id; out.local = x.price; out.currency = x.currency; }
           applyStockQuote(sym, out);
         }
         updatePortfolio();
@@ -4051,7 +4082,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       if (def) applyMarket({ [def.y]: { price: d.price, prevClose: prev, t } }, "Yahoo Finance, élő");
       const uc = UCITS[id];
       if (uc) {
-        applyStockQuote(uc.sym, { price: d.price * uc.ratio, change: pct, prevClose: prev ? prev * uc.ratio : null, t, listing: id, source: "Yahoo Finance (" + id + "), élő" });
+        applyStockQuote(uc.sym, { price: d.price * uc.ratio, change: pct, prevClose: prev ? prev * uc.ratio : null, t, listing: id, local: d.price, currency: uc.cur, source: "Yahoo Finance (" + id + "), élő" });
         stockAt = new Date();
       }
       const us = US_Y[id];
