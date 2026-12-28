@@ -814,7 +814,13 @@ const lineAt = (l, ts) => Array.isArray(l) && l[2] !== l[0] ? l[1] + (l[3] - l[1
 
 // ---------- Kiemelt hírek és események (Telegram) ----------
 const linkOf = (it) => typeof it.url === "string" && /^https?:\/\//.test(it.url) ? it.url : null;
-const impactIcon = (it) => it.impact === "pozitív" ? "🟢" : it.impact === "negatív" ? "🔴" : "⚪";
+// Besorolás: impact az általános, impacts ([{symbol, impact}]) papíronként, ha valamelyik papírnak mást jelent a hír
+const TONE = { "pozitív": "🟢", "negatív": "🔴" };
+const paperImpacts = (it) => new Map((Array.isArray(it.impacts) ? it.impacts : []).filter((x) => x && x.symbol && TONE[x.impact]).map((x) => [String(x.symbol).toUpperCase(), x.impact]));
+const newsSyms = (it) => [...new Set([...(it.symbols || []).map((x) => String(x).toUpperCase()), ...paperImpacts(it).keys()])];
+const impactIcon = (it) => TONE[it.impact] || [...new Set(paperImpacts(it).values())].map((v) => TONE[v]).join("") || "⚪";
+// Az általánostól eltérő papírok egy sorban: "🟢 XDW0 pozitív"
+const impactNote = (it) => [...paperImpacts(it)].filter(([, v]) => v !== it.impact).map(([s, v]) => TONE[v] + " " + esc(s) + " " + v).join(" · ");
 // A nap kiemelt hírei: amit a Claude-frissítés important: true-val jelölt (csak megerősített)
 const topOf = (d) => (d && d.items || []).filter((it) => it && it.title && it.important === true && it.verified !== false);
 // Ha a kiadásban nincs elég jelölt hír (pl. régi kiadás), a megerősített, nem semleges hírekből választunk kategória szerint
@@ -822,7 +828,7 @@ const CAT_RANK = ["Jegybankok", "Globális piacok", "Magyarország", "Nyersanyag
 function dayTop(d, n) {
   const top = topOf(d);
   if (top.length >= 3) return top.slice(0, n);
-  const rest = (d && d.items || []).filter((it) => it && it.title && !top.includes(it) && it.verified !== false && (it.impact || "semleges") !== "semleges")
+  const rest = (d && d.items || []).filter((it) => it && it.title && !top.includes(it) && it.verified !== false && (TONE[it.impact] || paperImpacts(it).size))
     .map((it, i) => ({ it, r: (CAT_RANK.indexOf(it.category) + 1 || 9) * 1000 + i })).sort((a, b) => a.r - b.r).map((x) => x.it);
   return top.concat(rest).slice(0, n);
 }
@@ -1043,9 +1049,11 @@ export class Store {
     for (const w of data.watchlist || []) syms.add(String(w.symbol).toUpperCase());
     const news = [];
     for (const d of (data.digests || []).slice(0, 3)) for (const it of d.items || []) {
-      const hit2 = (it.symbols || []).map((x) => String(x).toUpperCase()).filter((x) => syms.has(x));
+      const own = paperImpacts(it), hit2 = newsSyms(it).filter((x) => syms.has(x));
       if (!it.title || !hit2.length) continue;
-      news.push({ title: String(it.title), impact: it.impact || "semleges", syms: hit2.slice(0, 3), source: it.source || "", url: typeof it.url === "string" && /^https?:\/\//.test(it.url) ? it.url : null, date: d.date || "", verified: it.verified !== false });
+      // a felhasználó papírjainak besorolása; ha az egyiknek jó, a másiknak rossz, a jelölés mellett nyíl mutatja
+      const tones = new Set(hit2.map((s) => own.get(s) || it.impact).filter((v) => TONE[v])), mixed = tones.size > 1;
+      news.push({ title: String(it.title), impact: mixed || !tones.size ? "semleges" : [...tones][0], syms: hit2.slice(0, 3).map((s) => mixed ? s + ({ "pozitív": " ▲", "negatív": " ▼" }[own.get(s) || it.impact] || "") : s), source: it.source || "", url: typeof it.url === "string" && /^https?:\/\//.test(it.url) ? it.url : null, date: d.date || "", verified: it.verified !== false });
     }
     const v = {
       updated: Date.now(),
@@ -1207,17 +1215,20 @@ export class Store {
     const sent = (await this.state.storage.get(key)) || null;
     const items = [];
     for (const d of (data.digests || []).slice(0, 2)) for (const it of d.items || []) {
-      if (!it.title || (it.impact || "semleges") === "semleges") continue;
-      const hit = (it.symbols || []).map((x) => String(x).toUpperCase()).filter((x) => syms.has(x));
-      if (hit.length) items.push({ it, hit, h: hashStr(it.title) });
+      if (!it.title) continue;
+      // a saját papír besorolása számít: drágább olaj általában rossz, de az energia-ETF-nek jó
+      const own = paperImpacts(it), by = { "pozitív": [], "negatív": [] };
+      for (const s of newsSyms(it)) { const v = own.get(s) || it.impact; if (syms.has(s) && by[v]) by[v].push(s); }
+      if (by["pozitív"].length || by["negatív"].length) items.push({ it, by, h: hashStr(it.title) });
     }
     // első alkalommal csak megjegyezzük a meglévőket, hogy ne zúdítsunk régi híreket
     if (!sent) { await this.state.storage.put(key, items.map((x) => x.h)); return; }
     const fresh = items.filter((x) => !sent.includes(x.h)).slice(0, 5);
     if (!fresh.length) return;
-    for (const { it, hit } of fresh) {
+    for (const { it, by } of fresh) {
+      const head = Object.entries(by).filter(([, l]) => l.length).map(([v, l]) => TONE[v] + " <b>" + esc(l.join(", ")) + "</b> · " + v).join("\n");
       const u2 = typeof it.url === "string" && /^https?:\/\//.test(it.url) ? it.url : null;
-      await tgSend(this.env, u.chat, (it.impact === "pozitív" ? "🟢" : "🔴") + " <b>" + esc(hit.join(", ")) + "</b> · " + esc(it.impact) + "\n<b>" + esc(it.title) + "</b>\n" + esc(String(it.summary || "").slice(0, 300)) + "\n" + (u2 ? "<a href=\"" + esc(u2) + "\">" + esc(it.source || "Forrás") + "</a>" : esc(it.source || "")) + " · " + (it.verified === false ? "nem megerősített" : "✓ megerősített"));
+      await tgSend(this.env, u.chat, head + "\n<b>" + esc(it.title) + "</b>\n" + esc(String(it.summary || "").slice(0, 300)) + "\n" + (u2 ? "<a href=\"" + esc(u2) + "\">" + esc(it.source || "Forrás") + "</a>" : esc(it.source || "")) + " · " + (it.verified === false ? "nem megerősített" : "✓ megerősített"));
     }
     await this.state.storage.put(key, [...sent, ...fresh.map((x) => x.h)].slice(-400));
   }
@@ -1238,9 +1249,9 @@ export class Store {
     let text;
     if (fresh.length === 1) {
       const it = fresh[0].it;
-      text = "⭐ <b>Kiemelt hír</b>" + (it.category ? " · " + esc(it.category) : "") + "\n" + impactIcon(it) + " <b>" + esc(it.title) + "</b>\n" + esc(String(it.summary || "").slice(0, 400)) + "\n" + src(it) + " · ✓ megerősített";
+      text = "⭐ <b>Kiemelt hír</b>" + (it.category ? " · " + esc(it.category) : "") + "\n" + impactIcon(it) + " <b>" + esc(it.title) + "</b>\n" + esc(String(it.summary || "").slice(0, 400)) + "\n" + (impactNote(it) ? impactNote(it) + "\n" : "") + src(it) + " · ✓ megerősített";
     } else {
-      text = fitTg(["⭐ <b>Kiemelt hírek</b> (" + fresh.length + ")", ...fresh.flatMap(({ it }) => ["", impactIcon(it) + " <b>" + esc(it.title) + "</b>", esc(String(it.summary || "").slice(0, 220)) + " " + src(it)])], 0);
+      text = fitTg(["⭐ <b>Kiemelt hírek</b> (" + fresh.length + ")", ...fresh.flatMap(({ it }) => ["", impactIcon(it) + " <b>" + esc(it.title) + "</b>" + (impactNote(it) ? " · " + impactNote(it) : ""), esc(String(it.summary || "").slice(0, 220)) + " " + src(it)])], 0);
     }
     await tgSend(this.env, u.chat, text);
     await this.state.storage.put(key, [...sent, ...fresh.map((x) => x.h)].slice(-300));
@@ -1413,7 +1424,7 @@ export class Store {
           day = true;
           lines.push("", "<b>A nap röviden</b>");
           if (d0.headline) lines.push("<i>" + esc(d0.headline) + "</i>");
-          for (const it of top) { const l = linkOf(it); lines.push(impactIcon(it) + " " + (l ? "<a href=\"" + esc(l) + "\">" + esc(it.title) + "</a>" : esc(it.title))); }
+          for (const it of top) { const l = linkOf(it); lines.push(impactIcon(it) + " " + (l ? "<a href=\"" + esc(l) + "\">" + esc(it.title) + "</a>" : esc(it.title)) + (impactNote(it) ? " · " + impactNote(it) : "")); }
         }
       }
       // A mai fontos események és az eredményük

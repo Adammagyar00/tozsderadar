@@ -94,7 +94,7 @@ main .wrap { display: grid; grid-template-columns: minmax(0, 1fr) clamp(360px, 3
 .item { display: grid; grid-template-columns: 6px minmax(0, 1fr); gap: 14px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
 .item:last-child { border-bottom: 0; }
 .bar { border-radius: 3px; background: var(--flat); }
-.bar.pozitiv { background: var(--up); } .bar.negativ { background: var(--down); }
+.bar.pozitiv { background: var(--up); } .bar.negativ { background: var(--down); } .bar.vegyes { background: linear-gradient(var(--up) 50%, var(--down) 50%); }
 .item h4 { margin: 0 0 4px; font-size: 17px; font-weight: 600; line-height: 1.3; text-wrap: balance; }
 .item p { margin: 0; max-width: 90ch; color: var(--fg); }
 .meta { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); align-items: center; }
@@ -826,12 +826,18 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
   const itemTime = (it, fallback) => Date.parse(it.addedAt || fallback || "") || 0;
   const isNewItem = (it, fallback) => PREV_SEEN > 0 && itemTime(it, fallback) > PREV_SEEN;
   const IMPACTS = [["pozitív", "Pozitív"], ["negatív", "Negatív"], ["semleges", "Semleges"]];
+  // Besorolás: impact az általános, impacts ([{symbol, impact}]) papíronként, ha valamelyik papírnak mást jelent a hír.
+  // Ha az egyiknek jó, a másiknak rossz, és nincs közös irány, csak a papírok címkéi látszanak, a „semleges” nem.
+  const paperImpacts = (it) => new Map((Array.isArray(it.impacts) ? it.impacts : []).filter((x) => x && x.symbol && ["pozitív", "negatív"].includes(x.impact)).map((x) => [String(x.symbol).toUpperCase(), x.impact]));
+  const mainImpact = (it) => ["pozitív", "negatív"].includes(it.impact) ? it.impact : paperImpacts(it).size ? null : "semleges";
+  const impactsOf = (it) => [...new Set([mainImpact(it), ...paperImpacts(it).values()].filter(Boolean))];
+  const newsSyms = (it) => [...new Set([...(it.symbols || []).map((x) => String(x).toUpperCase()), ...paperImpacts(it).keys()])];
   const nfActive = () => NF.ver !== "all" || NF.cats.length || NF.imp.length || NF.onlyNew || NF.q.trim();
   const nfMatch = (it, fallback, useCats) => {
     if (NF.ver === "ok" && it.verified === false) return false;
     if (NF.ver === "no" && it.verified !== false) return false;
     if (useCats && NF.cats.length && !NF.cats.includes(it.category || "Egyéb")) return false;
-    if (NF.imp.length && !NF.imp.includes(it.impact || "semleges")) return false;
+    if (NF.imp.length && !impactsOf(it).some((v) => NF.imp.includes(v))) return false;
     if (NF.onlyNew && !isNewItem(it, fallback)) return false;
     const q = NF.q.trim().toLowerCase();
     if (q && ![it.title, it.summary, it.source, ...(it.symbols || [])].join(" ").toLowerCase().includes(q)) return false;
@@ -857,7 +863,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
     const multi = (label, list, key) => {
       const g = grp(label);
       for (const [v, t] of list) {
-        const n = items.filter((it) => (key === "cats" ? (it.category || "Egyéb") : (it.impact || "semleges")) === v).length;
+        const n = items.filter((it) => key === "cats" ? (it.category || "Egyéb") === v : impactsOf(it).includes(v)).length;
         if (!n) continue;
         g.append(chip(t, n, NF[key].includes(v), (b) => {
           NF[key] = NF[key].includes(v) ? NF[key].filter((x) => x !== v) : [...NF[key], v];
@@ -902,7 +908,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
     if (d.generatedAt && fmtTs(d.generatedAt)) stamps.push("Összeállítva: " + fmtTs(d.generatedAt));
     if (d.updatedAt && fmtTs(d.updatedAt) && d.updatedAt !== d.generatedAt) stamps.push("utoljára frissítve: " + fmtTs(d.updatedAt));
     if (stamps.length) lead.append(el("div", "stamp", stamps.join(" · ")));
-    // A figyelőlistás hírek a Watchlist News oldalon vannak, a főoldalon nem
+    // A figyelt cégekről és kriptókról szóló hírek a Watchlist News oldalon vannak, a főoldalon nem
     const items = [...(d.items || [])].filter((it) => !isWlItem(it)).sort((a, b) => String(b.addedAt || "").localeCompare(String(a.addedAt || "")));
     const listBox = el("div");
     const draw = () => {
@@ -936,8 +942,11 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
   let wlFilter = null;
   const view = () => ({ "#watchlist-news": "wl", "#naptar": "cal", "#portfolio": "pf", "#piacok": "mk", "#riasztasok": "mk", "#hoterkep": "hm", "#beallitasok": "set" })[location.hash] || "home";
   const wlSymSet = () => new Set((watchlist || []).map((w) => String(w.symbol).toUpperCase()));
-  const wlSymsOf = (it, syms = wlSymSet()) => (it.symbols || []).map((x) => String(x).toUpperCase()).filter((x) => syms.has(x));
-  const isWlItem = (it) => it.category === "Figyelőlista" || wlSymsOf(it).length > 0;
+  const wlSymsOf = (it, syms = wlSymSet()) => newsSyms(it).filter((x) => syms.has(x));
+  // Az általános hír (index, olaj, kamat, BUX…) a főoldalon is megmarad, ha csak egy figyelt ETF-et vagy több papírt érint
+  const GENERAL_CATS = new Set(["Globális piacok", "Nyersanyagok és geopolitika", "Jegybankok", "Magyarország"]);
+  const isWlItem = (it) => it.category === "Figyelőlista" || (!GENERAL_CATS.has(it.category)
+    && wlSymsOf(it, new Set((watchlist || []).filter((w) => !/^etf/i.test(String(w.type || ""))).map((w) => String(w.symbol).toUpperCase()))).length > 0);
   function watchlistNews() {
     const syms = wlSymSet();
     const out = [];
@@ -954,7 +963,8 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
 
   function newsItem(it, fallback) {
     const row = el("article", "item");
-    row.append(el("div", "bar " + tone(it.impact)));
+    const main = mainImpact(it), papers = paperImpacts(it), all = impactsOf(it);
+    row.append(el("div", "bar " + (main ? tone(main) : all.length > 1 ? "vegyes" : tone(all[0]))));
     const body = el("div");
     body.style.minWidth = "0";
     body.append(el("h4", null, it.title), el("p", null, it.summary));
@@ -965,8 +975,9 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
     const hhmm = t && !isNaN(t) ? t.toLocaleTimeString("hu-HU", { hour: "2-digit", minute: "2-digit" }) : null;
     if (fresh) meta.append(el("span", "new-badge", hhmm ? "Új · " + hhmm : "Új"));
     else if (hhmm) meta.append(el("span", "time-badge", hhmm + "-kor"));
-    meta.append(el("span", "pill " + tone(it.impact), it.impact || "semleges"));
-    for (const s of it.symbols || []) meta.append(el("span", "sym", s));
+    if (main) meta.append(el("span", "pill " + tone(main), main));
+    for (const [s, v] of papers) if (v !== main) meta.append(el("span", "pill " + tone(v), s + ": " + v));
+    for (const s of newsSyms(it)) if (!papers.has(s) || papers.get(s) === main) meta.append(el("span", "sym", s));
     const u = safeUrl(it.url);
     if (u) meta.append(link(u, it.source || "Forrás"));
     else if (it.source) meta.append(el("span", null, it.source));
@@ -1337,6 +1348,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       resetForm();
       updatePortfolio();
       onPfChange();
+      pfToWatchlist();
     });
     exp.addEventListener("click", () => {
       if (!portfolio.length) { msg.textContent = "Még nincs mit menteni."; return; }
@@ -1360,6 +1372,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
         msg.textContent = savePf() ? `Betöltve: ${list.length} tétel.` : "Betöltve, de ez a böngésző nem engedi a mentést.";
         updatePortfolio();
         onPfChange();
+        pfToWatchlist();
       } catch (e) { msg.textContent = "Ezt a fájlt nem sikerült beolvasni."; }
     });
     body.addEventListener("click", (ev) => {
@@ -1737,6 +1750,22 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
     const same = portfolio.find((x) => x !== self && x.type !== "crypto" && x.y === o.symbol);
     return { ...h, symbol: UCITS[o.symbol] ? UCITS[o.symbol].sym : same ? same.symbol : o.sym, type: o.type === "EQUITY" ? "stock" : "etf", name: o.name, y: o.symbol };
   };
+  // A portfolió tételei a figyelőlistára is felkerülnek. Egy jelölést csak egyszer teszünk fel (settings.pfWl), így amit
+  // a felhasználó onnan szándékosan kivesz, az nem kerül vissza
+  function pfToWatchlist() {
+    if (!window.__GN_REMOTE__ || !(myWl || serverWl) || !portfolio.length) return;
+    const list = (myWl || serverWl).map((w) => ({ ...w })), on = new Set(list.map((w) => String(w.symbol).toUpperCase()));
+    const seen = new Set(settings.pfWl || []), add = portfolio.filter((h) => !on.has(h.symbol) && !seen.has(h.symbol));
+    if (portfolio.every((h) => seen.has(h.symbol))) return;
+    settings.pfWl = [...new Set([...seen, ...portfolio.map((h) => h.symbol)])]; saveSettings();
+    if (!add.length) return;
+    let order = Math.max(0, ...list.map((w) => w.order || 0));
+    for (const h of add) {
+      const y = h.type === "crypto" ? null : h.y || ucitsListing(h.symbol) || plainY(h.symbol);
+      list.push({ symbol: h.symbol, name: h.name || h.symbol, type: { crypto: "Kripto", etf: "ETF" }[h.type] || "Részvény", order: ++order, ...(y ? { y } : {}), ...(h.cg ? { cg: h.cg } : {}) });
+    }
+    myWl = list; saveMyWl(); watchlist = effWl(); onWlChange();
+  }
   const PAPER_TIP = "Próbáld a teljes tőzsdei jelöléssel (például SMH.L) vagy az ISIN-kóddal.";
   // Saját devizás ár dollárban; ugyanaz a szabály, mint a Workerben (toUsd). fx: Yahoo-pár → { price }
   const SUBUNIT = { GBp: "GBP", GBX: "GBP", ILA: "ILS", ZAc: "ZAR" };
@@ -3429,6 +3458,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       seedFavs(); alSig = ""; pfSig = ""; onPfChange(); mkSubscribe(); renderMenu();
       if (view() === "mk") { mkRenderList(); updateAlerts(); } else if (view() !== "set") render();
     }
+    if (!syncErr) pfToWatchlist();
     if (view() === "set") updateSettings();
     if (syncAgain) { syncAgain = false; syncSoon(); }
   }
@@ -4160,7 +4190,8 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
         const pricesReady = loadPrices();
         if (first) {
           // Előbb az árlista (benne az európai ETF-ek tőzsdéje), hogy az azonos nevű amerikai papírok ára ne keveredjen bele
-          first = false; await pricesReady; await loadMarketDef(); pollLive(); connectBybit(); connectStocks();
+          first = false; await pricesReady; if (!syncId) pfToWatchlist(); // szinkronnál majd a letöltés után
+          await loadMarketDef(); pollLive(); connectBybit(); connectStocks();
           setInterval(pollLive, 60000); setInterval(pollPortfolio, 60000); setInterval(pollMarket, 60000); setInterval(pollOwn, 60000);
           setInterval(() => { loadSparks(); if (view() === "pf") drawPfChart(); }, 15 * 60000);
           setInterval(syncNow, 60000);

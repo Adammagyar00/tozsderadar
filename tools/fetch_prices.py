@@ -24,8 +24,17 @@ KEY = os.environ.get("FINNHUB_API_KEY", "").strip()
 SKIP = {"OTP", "MOL", "RICHTER"}
 
 
+def ucits_map():
+    try:
+        return {k: v for k, v in json.load(open(os.path.join(ROOT, "tools", "ucits.json"), encoding="utf-8")).items() if not k.startswith("_")}
+    except (OSError, ValueError):
+        return {}
+
+
 def symbols():
     data = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))
+    # Az európai ETF-eket a Finnhubtól nem kérjük: az azonos jelölésű amerikai papír árát adná (SEMI, SMH)
+    seen, result = set(ucits_map()), []
     out = []
     for w in data.get("watchlist", []):
         t = (w.get("type") or "").lower()
@@ -33,7 +42,6 @@ def symbols():
             continue
         out.append(w["symbol"])
     out += [m["name"] for m in market_items() if m.get("fh")]
-    seen, result = set(), []
     for s in out:
         s = s.upper()
         if s not in seen and s not in SKIP:
@@ -85,10 +93,7 @@ def yahoo(ticker):
 
 
 def ucits_quotes():
-    try:
-        mapping = json.load(open(os.path.join(ROOT, "tools", "ucits.json"), encoding="utf-8"))
-    except (OSError, ValueError):
-        return {}
+    mapping = ucits_map()
     # Árfolyam dollárban: a londoni papírok gyakran pennyben (GBp) jegyzettek
     fx = {"USD": 1.0}
     for cur, pair in (("GBP", "GBPUSD=X"), ("EUR", "EURUSD=X"), ("HUF", "USDHUF=X")):
@@ -100,8 +105,6 @@ def ucits_quotes():
             print(f"{pair}: {e}", file=sys.stderr)
     out = {}
     for sym, ticker in mapping.items():
-        if sym.startswith("_"):
-            continue
         try:
             price, prev, cur, t = yahoo(ticker)
         except Exception as e:
@@ -126,7 +129,8 @@ def main():
         old = json.load(open(path, encoding="utf-8"))
     except (OSError, ValueError):
         old = {}
-    quotes = ucits_quotes()
+    # Ha a Yahoo épp nem ad árat egy európai ETF-re, marad az előző: nélküle az oldal az amerikai névrokont mutatná
+    quotes = {**{s: q for s, q in old.get("quotes", {}).items() if s in ucits_map()}, **ucits_quotes()}
     for s in (symbols() if KEY else []):
         if s in quotes:
             continue
