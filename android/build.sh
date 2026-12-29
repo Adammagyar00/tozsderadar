@@ -44,4 +44,5 @@ signer="$(ls -d "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -n1)"
 cert="$("$signer" verify --print-certs "$apk" | grep -oE 'SHA-256 digest: [0-9a-f]{64}' | head -n1 | cut -d' ' -f3)"
 if [ -z "$cert" ]; then echo "::error::Az elkészült APK nincs aláírva."; exit 1; fi
 result "cert=$cert"
+result "version=$("$(dirname "$signer")/aapt2" dump badging "$apk" | sed -n "s/^package:.* versionName='\([^']*\)'.*/\1/p")"
 result "signed=true"

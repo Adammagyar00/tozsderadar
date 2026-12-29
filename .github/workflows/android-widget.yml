@@ -60,13 +60,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           CERT: ${{ steps.build.outputs.cert }}
+          VERSION: ${{ steps.build.outputs.version }}
         run: |
           cp android/app/build/outputs/apk/release/app-release.apk TozsdeRadar-widget.apk
           NOTES="A TőzsdeRadar kezdőképernyő-widgetjei (Portfolio, Watchlist News). Telepítés: töltsd le az APK-t a telefonon, és nyisd meg. Ha a telepítés hibát jelez, mert egy régebbi, más aláírású változat van fent, előbb töröld azt, majd rakd ki újra a widgeteket. Az aláírás ujjlenyomata (SHA-256): $CERT"
-          if gh release view android-widget >/dev/null 2>&1; then
-            gh release edit android-widget --notes "$NOTES"
-          else
-            gh release create android-widget --title "TőzsdeRadar Android widget" --notes "$NOTES" --latest=false
+          if ! gh release view android-widget >/dev/null 2>&1; then
+            gh release create android-widget --title "TőzsdeRadar Android-app" --notes "$NOTES" --latest=false
           fi
           gh release upload android-widget TozsdeRadar-widget.apk --clobber
+          # az oldal a cím végéről olvassa ki a legfrissebb verziót, ezért csak a feltöltés után írjuk át
+          gh release edit android-widget --title "TőzsdeRadar Android-app $VERSION" --notes "$NOTES"
           echo "::notice::APK: https://github.com/${{ github.repository }}/releases/download/android-widget/TozsdeRadar-widget.apk (build ${{ github.run_number }})"

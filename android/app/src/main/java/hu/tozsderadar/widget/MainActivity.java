@@ -152,6 +152,16 @@ public class MainActivity extends Activity {
             if (p != null && !p.equals(Data.syncId(MainActivity.this))) Data.setSyncId(MainActivity.this, p);
         }
 
+        /** Az app verziója (pl. „1.9”), az oldal Beállításaiban látszik. */
+        @JavascriptInterface
+        public String version() {
+            try {
+                return getPackageManager().getPackageInfo(getPackageName(), 0).versionName;
+            } catch (Exception e) {
+                return "";
+            }
+        }
+
         @JavascriptInterface
         public boolean canPin() {
             AppWidgetManager m = getSystemService(AppWidgetManager.class);

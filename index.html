@@ -3697,6 +3697,19 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
     try { const r = await fetch(workerBase + "/tginfo?id=" + syncId, { cache: "no-store" }); tgInfo = r.ok ? await r.json() : { error: true }; } catch (e) { tgInfo = { error: true }; }
     if (view() === "set") updateSettings();
   }
+  // Az Android-app legfrissebb verziója: a GitHub-kiadás címének végén áll (az android-widget.yml írja oda)
+  const APK_URL = "https://github.com/Adammagyar00/tozsderadar/releases/download/android-widget/TozsdeRadar-widget.apk";
+  const verNum = (v) => { const [a, b] = String(v).split(".").map(Number); return a * 1e6 + (b || 0); };
+  let appLatest = "", appLatestAt = 0;
+  async function loadAppLatest() {
+    if (Date.now() - appLatestAt < 10 * 60000) return;
+    appLatestAt = Date.now();
+    try {
+      const r = await fetch("https://api.github.com/repos/Adammagyar00/tozsderadar/releases/tags/android-widget");
+      const m = r.ok ? String((await r.json()).name || "").match(/(\d+\.\d+)$/) : null;
+      if (m && m[1] !== appLatest) { appLatest = m[1]; if (view() === "set") updateSettings(); }
+    } catch (e) { /* a verziószám nélkül is működik */ }
+  }
   let qrLoading = null;
   const loadQR = () => window.QRCode ? Promise.resolve() : (qrLoading = qrLoading || new Promise((res, rej) => { const sc = document.createElement("script"); sc.src = "lib/qrcode-1.0.0.min.js"; sc.onload = res; sc.onerror = () => { qrLoading = null; rej(new Error("qr")); }; document.head.append(sc); }));
   function renderSettingsPage() {
@@ -3714,6 +3727,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
   function updateSettings() {
     const sync = $("setSync"), tg = $("setTg"), app = $("setApp");
     if (!sync) return;
+    loadAppLatest();
     const btn = (label, fn, ghost) => { const b = el("button", ghost ? "btn-ghost" : "btn", label); b.type = "button"; b.addEventListener("click", fn); return b; };
     const enable = () => { syncId = newSyncId(); lsPut(SYNC_ID_KEY, syncId); syncMeta.t = {}; syncMeta.last = {}; syncMeta.mod = {}; saveMeta(); setMsg = ""; syncNow(); loadTgInfo(); updateSettings(); };
     // Szinkron
@@ -3785,6 +3799,14 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
     if (inApp) {
       try { if (syncId) window.TRApp.setSyncId(syncId); } catch (e) { /* régi app */ }
       app.append(el("p", "ok", "✓ A TőzsdeRadar Android-appban vagy."));
+      // az 1.8-as és a régebbi app még nem tudja megmondani a verzióját
+      let ver = ""; try { ver = window.TRApp.version ? String(window.TRApp.version()) : ""; } catch (e) { ver = ""; }
+      const newer = !ver || (appLatest && verNum(appLatest) > verNum(ver));
+      app.append(el("p", null, "Az app verziója: " + (ver || "1.8 vagy régebbi") + (newer ? ". Van újabb" + (appLatest ? ": " + appLatest : "") + "." : appLatest ? ", ez a legfrissebb." : ".")));
+      if (newer) {
+        const up = link(APK_URL, "App frissítése (APK)"), row = el("div", "set-row"); up.className = "btn"; row.append(up);
+        app.append(row, el("p", null, "Letöltés után nyisd meg a fájlt: a telefon a mostani app fölé telepíti, az adataid és a widgetek megmaradnak." + (ver ? "" : " Ha a telepítés hibát jelez, akkor még egy régebbi, más aláírású app van fent: azt előbb töröld (legyen bekapcsolva a szinkron, hogy az adataid megmaradjanak), és utána telepítsd az újat.")));
+      }
       app.append(el("p", null, "Két widget a kezdőképernyőre: a portfoliód értéke és napi változása, valamint a figyelőlistád friss hírei. Félóránként és a ↻ gombra frissülnek; koppintásra ez az app nyílik meg."));
       if (!syncId) {
         app.append(el("p", null, "Kösd össze az appot a meglévő szinkronoddal: a böngészőben (⚙ Beállítások → Szinkron) másold ki a szinkronlinket, és illeszd be ide. Így az appban is ugyanaz a portfolio, kedvencek és riasztások lesznek, és a widgetek is ezt mutatják."));
@@ -3819,7 +3841,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       }
     } else {
       app.append(el("p", null, "A TőzsdeRadar Androidon saját appként is fut, kezdőképernyő-widgetekkel: a portfoliód értéke és napi változása, valamint a figyelőlistád friss hírei. A widgetre koppintva az app nyílik meg."));
-      const apk = link("https://github.com/Adammagyar00/tozsderadar/releases/download/android-widget/TozsdeRadar-widget.apk", "1. App letöltése (APK)");
+      const apk = link(APK_URL, "1. App letöltése (" + (appLatest ? appLatest + ", " : "") + "APK)");
       apk.className = "btn";
       const wr = el("div", "set-row"); wr.append(apk); app.append(wr);
       app.append(el("p", null, "Megnyitás után a telefon rákérdez az ismeretlen forrásból való telepítésre; ezt egyszer engedélyezni kell a böngészőnek. Ha a telepítés hibát jelez, mert egy régebbi változat van fent, előbb töröld azt, és a végén rakd ki újra a widgeteket."));
@@ -3827,7 +3849,7 @@ table.ec { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 6
       else {
         // Chrome Androidon az intent:// linket nyitja meg megbízhatóan (a sima tozsderadar:// linket gyakran nem)
         // Ha az app nincs telepítve, a Play Áruház helyett az APK letöltése indul
-        const give = link("intent://widget?id=" + syncId + "#Intent;scheme=tozsderadar;S.browser_fallback_url=" + encodeURIComponent("https://github.com/Adammagyar00/tozsderadar/releases/download/android-widget/TozsdeRadar-widget.apk") + ";end", "2. Megnyitás az appban (szinkronnal)");
+        const give = link("intent://widget?id=" + syncId + "#Intent;scheme=tozsderadar;S.browser_fallback_url=" + encodeURIComponent(APK_URL) + ";end", "2. Megnyitás az appban (szinkronnal)");
         give.className = "btn"; give.removeAttribute("target"); give.removeAttribute("rel");
         const wr2 = el("div", "set-row"); wr2.append(give); app.append(wr2);
         app.append(el("p", null, "Ez megnyitja az appot, és ha ott jóváhagyod, összeköti ezzel a szinkronnal (portfolio, kedvencek, riasztások). Ha a gomb nem működik: másold ki fent a szinkronlinket, nyisd meg az appot, és ott a ⚙ Beállítások → „Android-app és widgetek” mezőbe illeszd be."));
