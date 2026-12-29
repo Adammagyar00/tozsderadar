@@ -11,6 +11,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.view.WindowInsets;
 import android.webkit.JavascriptInterface;
+import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
@@ -52,6 +53,8 @@ public class MainActivity extends Activity {
         s.setUseWideViewPort(true);
         s.setUserAgentString(s.getUserAgentString() + " TozsdeRadarApp/1");
         web.addJavascriptInterface(new Bridge(), "TRApp");
+        // enélkül az oldal kérdőablakai (confirm, prompt) meg sem jelennek, és mindig nemleges választ adnak
+        web.setWebChromeClient(new WebChromeClient());
         web.setWebViewClient(new WebViewClient() {
             @Override
             public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
@@ -114,13 +117,13 @@ public class MainActivity extends Activity {
         go(hash == null ? "" : hash);
     }
 
-    /** tozsderadar://widget?id=KÓD → csatlakozás a szinkronhoz ebben az appban is. */
+    /**
+     * tozsderadar://widget?id=KÓD → csatlakozás a szinkronhoz ebben az appban is. Ilyen linket bármelyik weboldal nyithat,
+     * ezért itt még nem tároljuk a kódot: az oldal rákérdez, és csak jóváhagyás után adja át a widgeteknek (TRApp.setSyncId).
+     */
     private void open(Uri u) {
         String id = Data.parseId(u.toString());
-        if (id != null) {
-            Data.setSyncId(this, id);
-            go("#sync=" + id);
-        } else go("");
+        go(id == null ? "" : "#sync=" + id);
     }
 
     /** Ha az oldal már be van töltve, csak a #részt váltjuk (nem töltjük újra). */

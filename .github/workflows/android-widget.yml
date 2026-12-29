@@ -2,6 +2,10 @@ name: Android widget építése
 
 # Megépíti a TőzsdeRadar Android-widget appot (APK), és feltölti a "android-widget" kiadáshoz,
 # ahonnan a telefonra letölthető: .../releases/download/android-widget/TozsdeRadar-widget.apk
+#
+# Aláírás: az ANDROID_KEY_PASS repó-titok (Settings → Secrets and variables → Actions) egy legalább 20 karakteres,
+# véletlen jelszó. Az első futás ezzel titkosítva menti a repóba az aláírókulcsot (android/release.keystore.enc).
+# Titok nélkül a futás csak azt ellenőrzi, hogy az app lefordul-e, a letölthető változatot nem cseréli le.
 on:
   workflow_dispatch:
   push:
@@ -11,16 +15,20 @@ on:
 permissions:
   contents: write
 
+# Egymás után futnak, nem szakítják félbe egymást: az új kulcs mentése és a kiadás összetartozik
 concurrency:
   group: android-widget
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      # mindig a main legfrissebb állapota, hogy az előző futásban mentett kulcs már benne legyen
       - uses: actions/checkout@v6
+        with:
+          ref: main
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
@@ -28,16 +36,37 @@ jobs:
       - uses: gradle/actions/setup-gradle@v5
         with:
           gradle-version: "8.10.2"
-      - name: APK építése
-        working-directory: android
-        run: gradle --no-daemon assembleRelease
+      - name: APK építése és aláírása
+        id: build
+        env:
+          ANDROID_KEY_PASS: ${{ secrets.ANDROID_KEY_PASS }}
+        run: bash android/build.sh
+      - name: Új aláírókulcs mentése (titkosítva)
+        if: steps.build.outputs.signed == 'true'
+        run: |
+          git add android/release.keystore.enc
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Az Android-app aláírókulcsa (titkosítva)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin main && exit 0
+            sleep 5
+          done
+          exit 1
+      # csak a kulcs mentése után: enélkül a következő változat nem települne a mostani fölé
       - name: Kiadás frissítése
+        if: steps.build.outputs.signed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
+          CERT: ${{ steps.build.outputs.cert }}
         run: |
           cp android/app/build/outputs/apk/release/app-release.apk TozsdeRadar-widget.apk
-          if ! gh release view android-widget >/dev/null 2>&1; then
-            gh release create android-widget --title "TőzsdeRadar Android widget" --notes "A TőzsdeRadar kezdőképernyő-widgetjei (Portfolio, Watchlist News). Telepítés: töltsd le az APK-t a telefonon, és nyisd meg." --latest=false
+          NOTES="A TőzsdeRadar kezdőképernyő-widgetjei (Portfolio, Watchlist News). Telepítés: töltsd le az APK-t a telefonon, és nyisd meg. Ha a telepítés hibát jelez, mert egy régebbi, más aláírású változat van fent, előbb töröld azt, majd rakd ki újra a widgeteket. Az aláírás ujjlenyomata (SHA-256): $CERT"
+          if gh release view android-widget >/dev/null 2>&1; then
+            gh release edit android-widget --notes "$NOTES"
+          else
+            gh release create android-widget --title "TőzsdeRadar Android widget" --notes "$NOTES" --latest=false
           fi
           gh release upload android-widget TozsdeRadar-widget.apk --clobber
           echo "::notice::APK: https://github.com/${{ github.repository }}/releases/download/android-widget/TozsdeRadar-widget.apk (build ${{ github.run_number }})"
