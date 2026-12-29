@@ -48,27 +48,48 @@ async function quotes(url, env, origin) {
 const Y_RE = /^[A-Z0-9^=.\-]{1,20}$/;
 const MAX_MARKET = 40;
 const marketCache = new Map();
+const YAHOO_UA = { headers: { "User-Agent": "Mozilla/5.0 (TozsdeRadar)" } };
+const metaQuote = (m) => m && typeof m.regularMarketPrice === "number"
+  ? { price: m.regularMarketPrice, prevClose: m.chartPreviousClose ?? null, t: m.regularMarketTime ?? null, currency: m.currency ?? null, hi52: m.fiftyTwoWeekHigh ?? null, lo52: m.fiftyTwoWeekLow ?? null }
+  : null;
 
 async function yahoo(ticker) {
   const hit = marketCache.get(ticker);
   if (hit && Date.now() - hit.at < (hit.q ? QUOTE_TTL : 10 * QUOTE_TTL)) return hit.q;
-  const res = await fetch("https://query1.finance.yahoo.com/v8/finance/chart/" + encodeURIComponent(ticker) + "?range=1d&interval=1d", {
-    headers: { "User-Agent": "Mozilla/5.0 (TozsdeRadar)" },
-  });
+  const res = await fetch("https://query1.finance.yahoo.com/v8/finance/chart/" + encodeURIComponent(ticker) + "?range=1d&interval=1d", YAHOO_UA);
+  if (res.status === 404) marketCache.set(ticker, { q: null, at: Date.now() }); // nincs ilyen jelölés: 10 percig nem kérdezzük újra
   if (!res.ok) return hit ? hit.q : null;
   const j = await res.json();
-  const m = j && j.chart && j.chart.result && j.chart.result[0] && j.chart.result[0].meta;
-  const q = m && typeof m.regularMarketPrice === "number"
-    ? { price: m.regularMarketPrice, prevClose: m.chartPreviousClose ?? null, t: m.regularMarketTime ?? null, currency: m.currency ?? null, hi52: m.fiftyTwoWeekHigh ?? null, lo52: m.fiftyTwoWeekLow ?? null }
-    : null;
+  const q = metaQuote(j && j.chart && j.chart.result && j.chart.result[0] && j.chart.result[0].meta);
   marketCache.set(ticker, { q, at: Date.now() });
   return q;
 }
 
+// Sok jelölés egyszerre: a Yahoo egy kérésben legfeljebb 20-at enged. Egy futásban csak 50 külső kérés mehet (ingyenes
+// Cloudflare-csomag), ezért nem papíronként kérünk. Jelölés → a Yahoo válasza (meta, timestamp, indicators); ami kimarad, az hiányzik
+async function yahooBatch(tickers, range = "1d") {
+  const out = {}, list = [...new Set(tickers)], parts = [];
+  for (let i = 0; i < list.length; i += 20) parts.push(list.slice(i, i + 20));
+  await Promise.all(parts.map(async (part) => {
+    try {
+      const res = await fetch("https://query1.finance.yahoo.com/v7/finance/spark?symbols=" + part.map(encodeURIComponent).join(",") + "&range=" + range + "&interval=1d", YAHOO_UA);
+      if (!res.ok) return;
+      for (const x of ((await res.json()).spark || {}).result || []) if (x && x.symbol && x.response && x.response[0]) out[x.symbol.toUpperCase()] = x.response[0];
+    } catch { /* ezeket egyenként próbáljuk */ }
+  }));
+  return out;
+}
+// Amit a csoportos kérés nem adott meg, azt egyenként kérjük, de legfeljebb ennyit
+const MAX_SINGLES = 20;
+
 async function market(url, origin) {
   const tickers = [...new Set((url.searchParams.get("y") || "").toUpperCase().split(","))].filter((s) => Y_RE.test(s)).slice(0, MAX_MARKET);
-  const out = {};
+  const stale = (t) => { const hit = marketCache.get(t); return !hit || Date.now() - hit.at >= (hit.q ? QUOTE_TTL : 10 * QUOTE_TTL); };
+  const out = {}, old = tickers.filter(stale);
+  if (old.length > 1) for (const [t, x] of Object.entries(await yahooBatch(old))) { const q = metaQuote(x.meta); if (q) marketCache.set(t, { q, at: Date.now() }); }
+  let singles = 0;
   await Promise.all(tickers.map(async (t) => {
+    if (stale(t) && ++singles > MAX_SINGLES) { const hit = marketCache.get(t); if (hit && hit.q) out[t] = hit.q; return; }
     try { const q = await yahoo(t); if (q) out[t] = q; } catch { /* a többi jelölés attól még menjen */ }
   }));
   return new Response(JSON.stringify({ source: "Yahoo Finance", quotes: out }), {
@@ -378,7 +399,7 @@ const json = (obj, origin, status = 200) => new Response(JSON.stringify(obj), {
   status, headers: { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": origin || "*", vary: "Origin" },
 });
 
-const allowed = (origin) => ALLOWED_ORIGINS.includes(origin) || origin.startsWith("http://localhost");
+const allowed = (origin) => ALLOWED_ORIGINS.includes(origin) || /^http:\/\/localhost(:\d+)?$/.test(origin);
 
 export default {
   async fetch(request, env) {
@@ -458,11 +479,10 @@ export default {
     const hub = env.HUB.get(env.HUB.idFromName(url.pathname === "/yws" ? "yahoo" : "hub"));
     return hub.fetch(request);
   },
-  // Percenként: a szerveroldali riasztások (Telegram) és az esti összefoglaló
+  // Percenként három külön kérés, mert mindegyiknek saját kerete van a külső lekérésekre: a riasztások (Telegram),
+  // az összefoglalók és hírértesítések, valamint a hírfolyamok letöltése
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(store(env).fetch("https://store/cron", { method: "POST" }));
-    // külön kérésben, hogy a hírfolyamok letöltése ne a riasztások és az összefoglalók keretéből menjen
-    ctx.waitUntil(store(env).fetch("https://store/newscron", { method: "POST" }));
+    for (const path of ["cron", "dailycron", "newscron"]) ctx.waitUntil(store(env).fetch("https://store/" + path, { method: "POST" }));
   },
 };
 
@@ -473,6 +493,7 @@ const SOURCES = {
     max: MAX_SYMBOLS,
     connect: (env) => fetch("https://ws.finnhub.io?token=" + encodeURIComponent(env.FINNHUB_API_KEY), { headers: { Upgrade: "websocket" } }),
     subscribe: (hub, symbol) => hub.sendUpstream({ type: "subscribe", symbol }),
+    unsubscribe: (hub, symbol) => hub.sendUpstream({ type: "unsubscribe", symbol }),
     resubscribe: (hub) => { for (const symbol of hub.symbols) hub.sendUpstream({ type: "subscribe", symbol }); },
     // Csak a kötéseket továbbítjuk, a Finnhub ping üzeneteit nem
     forward: (data) => data.includes('"trade"'),
@@ -484,6 +505,7 @@ const SOURCES = {
       headers: { Upgrade: "websocket", Origin: "https://finance.yahoo.com", "User-Agent": "Mozilla/5.0 (TozsdeRadar)" },
     }),
     subscribe: (hub) => hub.sendUpstream({ subscribe: [...hub.symbols] }),
+    unsubscribe: (hub, symbol) => hub.sendUpstream({ unsubscribe: [symbol] }),
     resubscribe: (hub) => { if (hub.symbols.size) hub.sendUpstream({ subscribe: [...hub.symbols] }); },
     // Az árüzenetek base64-be csomagolt protobufok; a böngésző bontja ki őket
     forward: (data) => data.includes("pricing") || !data.startsWith("{"),
@@ -494,8 +516,8 @@ export class Hub {
   constructor(state, env) {
     this.env = env;
     this.mode = null;
-    this.clients = new Set();
-    this.symbols = new Set();
+    this.clients = new Map(); // néző → az általa kért jelölések
+    this.symbols = new Set(); // amire most fel vagyunk iratkozva
     this.upstream = null;
     this.connecting = null;
   }
@@ -504,29 +526,48 @@ export class Hub {
     if (!this.mode) this.mode = new URL(request.url).pathname === "/yws" ? "yahoo" : "finnhub";
     const [client, server] = Object.values(new WebSocketPair());
     server.accept();
-    this.clients.add(server);
+    this.clients.set(server, new Set());
 
     server.addEventListener("message", (event) => {
       let msg;
       try { msg = JSON.parse(event.data); } catch { return; }
-      if (msg && msg.type === "subscribe" && typeof msg.symbol === "string") this.subscribe(msg.symbol.toUpperCase());
+      if (!msg || typeof msg.symbol !== "string") return;
+      const mine = this.clients.get(server), symbol = msg.symbol.toUpperCase();
+      if (!mine || !SOURCES[this.mode].re.test(symbol)) return;
+      if (msg.type === "subscribe" && mine.size < 400) { mine.add(symbol); this.fill([symbol]); }
+      if (msg.type === "unsubscribe" && mine.delete(symbol)) this.release([symbol]);
     });
-    const drop = () => {
-      this.clients.delete(server);
-      if (this.clients.size === 0) this.closeUpstream();
-    };
-    server.addEventListener("close", drop);
-    server.addEventListener("error", drop);
+    server.addEventListener("close", () => this.drop(server));
+    server.addEventListener("error", () => this.drop(server));
 
     this.ensureUpstream();
     return new Response(null, { status: 101, webSocket: client });
   }
 
-  subscribe(symbol) {
+  drop(client) {
+    const mine = this.clients.get(client);
+    if (!mine) return;
+    this.clients.delete(client);
+    if (this.clients.size === 0) this.closeUpstream();
+    else this.release(mine);
+  }
+
+  // Feliratkozás a kért jelölésekre, amíg belefér a keretbe
+  fill(wanted) {
     const src = SOURCES[this.mode];
-    if (!src.re.test(symbol) || this.symbols.has(symbol) || this.symbols.size >= src.max) return;
-    this.symbols.add(symbol);
-    src.subscribe(this, symbol);
+    for (const symbol of wanted) {
+      if (this.symbols.size >= src.max) return;
+      if (this.symbols.has(symbol)) continue;
+      this.symbols.add(symbol);
+      src.subscribe(this, symbol);
+    }
+  }
+
+  // Amit már egyik néző sem kér, azt elengedjük, a helyére pedig jöhet, ami eddig nem fért be
+  release(symbols) {
+    const src = SOURCES[this.mode], wanted = new Set([...this.clients.values()].flatMap((x) => [...x]));
+    for (const symbol of symbols) if (!wanted.has(symbol) && this.symbols.delete(symbol)) src.unsubscribe(this, symbol);
+    this.fill(wanted);
   }
 
   sendUpstream(msg) {
@@ -547,11 +588,13 @@ export class Hub {
         src.resubscribe(this);
         ws.addEventListener("message", (event) => {
           if (typeof event.data !== "string" || !src.forward(event.data)) return;
-          for (const c of this.clients) {
-            try { c.send(event.data); } catch { this.clients.delete(c); }
+          for (const c of [...this.clients.keys()]) {
+            try { c.send(event.data); } catch { this.drop(c); }
           }
         });
+        // Csak a jelenlegi kapcsolat zárása számít: egy régebbié később is megérkezhet, amikor már az új él
         const reconnect = () => {
+          if (this.upstream !== ws) return;
           this.upstream = null;
           if (this.clients.size) setTimeout(() => this.ensureUpstream(), 5000);
         };
@@ -595,34 +638,42 @@ async function tgSecret(token) {
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 48);
 }
 
-async function tgSend(env, chat, text) {
-  if (!env.TELEGRAM_BOT_TOKEN) return false;
-  const res = await fetch("https://api.telegram.org/bot" + env.TELEGRAM_BOT_TOKEN + "/sendMessage", {
-    method: "POST", headers: { "content-type": "application/json" },
-    body: JSON.stringify({ chat_id: chat, text, parse_mode: "HTML", disable_web_page_preview: true }),
-  });
-  return res.ok;
+// "ok"; "retry": átmeneti hiba (hálózat, túl sok üzenet, a Telegram leállása); "bad": újra sem menne át (pl. letiltott bot)
+async function tgPost(env, chat, text) {
+  if (!env.TELEGRAM_BOT_TOKEN) return "bad";
+  try {
+    const res = await fetch("https://api.telegram.org/bot" + env.TELEGRAM_BOT_TOKEN + "/sendMessage", {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ chat_id: chat, text, parse_mode: "HTML", disable_web_page_preview: true }),
+    });
+    return res.ok ? "ok" : res.status === 429 || res.status >= 500 ? "retry" : "bad";
+  } catch { return "retry"; }
 }
+const tgSend = async (env, chat, text) => await tgPost(env, chat, text) === "ok";
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const huNum = (v, dec) => v.toLocaleString("hu-HU", { minimumFractionDigits: dec, maximumFractionDigits: dec });
 const fpx = (v) => huNum(v, Math.abs(v) >= 1 ? 2 : 4);
 const pct = (v) => (v > 0 ? "+" : v < 0 ? "−" : "") + huNum(Math.abs(v), 2) + "%";
+const BUD_FMT = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Budapest", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
 const budapest = (d = new Date()) => {
-  const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Budapest", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(d).map((x) => [x.type, x.value]));
+  const p = Object.fromEntries(BUD_FMT.formatToParts(d).map((x) => [x.type, x.value]));
   return { date: p.year + "-" + p.month + "-" + p.day, hour: Number(p.hour), minute: Number(p.minute) };
 };
 
+// Ma volt-e az utolsó kötés (t: másodperc; ha nem ismert, igennek vesszük). Hétvégén, ünnepnapon és nyitás előtt a
+// legutóbbi nap mozgása nem mai változás
+const tradedToday = (t) => !t || budapest(new Date(t * 1000)).date === budapest().date;
+
 // Friss Yahoo-árak (a cron nem használ gyorsítótárat)
 async function freshQuotes(tickers) {
-  const out = {};
-  await Promise.all([...new Set(tickers)].slice(0, 40).map(async (t) => {
+  const out = {}, list = [...new Set(tickers.filter(Boolean))].slice(0, 100);
+  const put = (t, m) => { const q = metaQuote(m); if (q) out[t] = { price: q.price, prev: q.prevClose, t: q.t, cur: q.currency || "USD", hi52: q.hi52, lo52: q.lo52 }; };
+  if (list.length > 1) for (const [t, x] of Object.entries(await yahooBatch(list))) put(t, x.meta);
+  await Promise.all(list.filter((t) => !out[t]).slice(0, MAX_SINGLES).map(async (t) => {
     try {
-      const res = await fetch("https://query1.finance.yahoo.com/v8/finance/chart/" + encodeURIComponent(t) + "?range=1d&interval=1d", { headers: { "User-Agent": "Mozilla/5.0 (TozsdeRadar)" } });
-      if (!res.ok) return;
-      const j = await res.json();
-      const m = j && j.chart && j.chart.result && j.chart.result[0] && j.chart.result[0].meta;
-      if (m && typeof m.regularMarketPrice === "number") out[t] = { price: m.regularMarketPrice, prev: m.chartPreviousClose ?? null, t: m.regularMarketTime ?? null, cur: m.currency || "USD", hi52: m.fiftyTwoWeekHigh ?? null, lo52: m.fiftyTwoWeekLow ?? null };
+      const res = await fetch("https://query1.finance.yahoo.com/v8/finance/chart/" + encodeURIComponent(t) + "?range=1d&interval=1d", YAHOO_UA);
+      if (res.ok) put(t, (await res.json()).chart.result[0].meta);
     } catch { /* kimarad */ }
   }));
   return out;
@@ -630,19 +681,21 @@ async function freshQuotes(tickers) {
 
 // Heti változás: az egy héttel korábbi záróár (1 hónapos napi adatsorból)
 async function weekQuotes(tickers) {
-  const out = {};
+  const out = {}, list = [...new Set(tickers.filter(Boolean))].slice(0, 100), yOf = (t) => (DAILY_HISTORY[t] || {}).y || t;
   const from = Date.now() / 1000 - 7 * 86400;
-  await Promise.all([...new Set(tickers)].slice(0, 40).map(async (t) => {
+  const put = (t, r) => {
+    const alt = DAILY_HISTORY[t], ts = r.timestamp || [], cl = (r.indicators.quote[0] || {}).close || [];
+    let base = null;
+    for (let i = 0; i < ts.length; i++) if (ts[i] <= from && typeof cl[i] === "number") base = cl[i];
+    const price = alt ? cl.filter((c) => typeof c === "number").pop() : r.meta.regularMarketPrice;
+    if (base && typeof price === "number") out[t] = { price, base, cur: alt ? alt.cur : r.meta.currency || "USD" };
+  };
+  const got = list.length > 1 ? await yahooBatch(list.map(yOf), "1mo") : {};
+  for (const t of list) try { if (got[yOf(t)]) put(t, got[yOf(t)]); } catch { /* egyenként próbáljuk */ }
+  await Promise.all(list.filter((t) => !out[t]).slice(0, MAX_SINGLES).map(async (t) => {
     try {
-      const alt = DAILY_HISTORY[t];
-      const res = await fetch("https://query1.finance.yahoo.com/v8/finance/chart/" + encodeURIComponent(alt ? alt.y : t) + "?range=1mo&interval=1d", { headers: { "User-Agent": "Mozilla/5.0 (TozsdeRadar)" } });
-      if (!res.ok) return;
-      const r = (await res.json()).chart.result[0];
-      const ts = r.timestamp || [], cl = (r.indicators.quote[0] || {}).close || [];
-      let base = null;
-      for (let i = 0; i < ts.length; i++) if (ts[i] <= from && typeof cl[i] === "number") base = cl[i];
-      const price = alt ? cl.filter((c) => typeof c === "number").pop() : r.meta.regularMarketPrice;
-      if (base && typeof price === "number") out[t] = { price, base, cur: alt ? alt.cur : r.meta.currency || "USD" };
+      const res = await fetch("https://query1.finance.yahoo.com/v8/finance/chart/" + encodeURIComponent(yOf(t)) + "?range=1mo&interval=1d", YAHOO_UA);
+      if (res.ok) put(t, (await res.json()).chart.result[0]);
     } catch { /* kimarad */ }
   }));
   return out;
@@ -665,6 +718,8 @@ async function cgId(h) {
 const usTicker = (h) => String(h.symbol).toUpperCase().replace(/\./g, "-");
 async function valuePf(pf, env, week, px, pre = {}) {
   const out = new Map();
+  // Ha a papírral ma még nem volt kötés (hétvége, ünnep, nyitás előtt), a mai változása nulla
+  const put = (h, now, base, t) => { const idle = !week && h.type !== "crypto" && !tradedToday(t); out.set(h, { now, base: idle ? now : base, idle }); };
   const crypto = pf.filter((h) => h.type === "crypto");
   const ids = new Map();
   await Promise.all(crypto.map(async (h) => { const id = await cgId(h); if (id) ids.set(h, id); }));
@@ -711,30 +766,33 @@ async function valuePf(pf, env, week, px, pre = {}) {
     if (!x) continue;
     const now = usd(x.price * h.qty, x.cur);
     const b = week ? x.base : x.prev;
-    if (now != null) out.set(h, { now, base: b ? usd(b * h.qty, x.cur) : null });
+    if (now != null) put(h, now, b ? usd(b * h.qty, x.cur) : null, x.t);
   }
   // tartalék, ha a Yahoo nem adott árat: a prices.json utolsó ára (dollárban)
   for (const h of pf) {
     if (h.type === "crypto" || out.has(h)) continue;
     const x = P[String(h.symbol).toUpperCase()];
-    if (x && typeof x.price === "number" && (!h.own || (x.listing || usTicker(h)) === h.y)) out.set(h, { now: x.price * h.qty, base: !week && typeof x.prevClose === "number" && x.prevClose ? x.prevClose * h.qty : null });
+    if (x && typeof x.price === "number" && (!h.own || (x.listing || usTicker(h)) === h.y)) put(h, x.price * h.qty, !week && typeof x.prevClose === "number" && x.prevClose ? x.prevClose * h.qty : null, x.t);
   }
   // végső tartalék részvénynél: Finnhub (dollár), mint az oldalon
   await Promise.all(pf.filter((h) => !out.has(h) && h.type !== "crypto" && (!h.own || h.y === usTicker(h)) && SYMBOL_RE.test(String(h.symbol).toUpperCase())).map(async (h) => {
-    try { const f = await quote(String(h.symbol).toUpperCase(), env); if (f) out.set(h, { now: f.price * h.qty, base: week ? null : f.prevClose ? f.prevClose * h.qty : null }); } catch { /* kimarad */ }
+    try { const f = await quote(String(h.symbol).toUpperCase(), env); if (f) put(h, f.price * h.qty, week ? null : f.prevClose ? f.prevClose * h.qty : null, f.t); } catch { /* kimarad */ }
   }));
-  // Ellenőrzés az oldal/app saját áraival (srv.px, legfeljebb 3 napos): ha a szerver ára több mint 15%-kal
-  // eltér, vagy nincs ára, az oldalét használjuk — így a widget és a Telegram ugyanazt mutatja, mint az app
-  const pp = px && px.p && Date.now() - (px.t || 0) < 3 * 86400000 ? px.p : {};
+  // Az oldal/app saját ára (srv.px) csak tartalék: ha a szervernek nincs ára (legfeljebb 3 napos), vagy ha a papírt csak
+  // a jelölése alapján találtuk meg, az ára 15%-nál jobban eltér, és az oldalé 3 óránál nem régebbi (valószínűleg másik,
+  // azonos jelölésű papírt találtunk). Az oldalon kiválasztott papírnál a friss szerverár számít, nagy mozgásnál is
+  const age = px && px.p ? Date.now() - (px.t || 0) : Infinity, pp = age < 3 * 86400000 ? px.p : {};
+  const sure = (h) => h.type === "crypto" ? !!h.cg : !!(h.own || (P[String(h.symbol).toUpperCase()] || {}).listing);
   for (const h of pf) {
     const a = pp[h.type + ":" + h.symbol];
     if (!a || !(a[0] > 0)) continue;
     const o = out.get(h), page = a[0] * h.qty;
-    if (o && Math.abs(o.now / page - 1) <= 0.15) continue;
+    if (o && (sure(h) || age > 3 * 3600000 || Math.abs(o.now / page - 1) <= 0.15)) continue;
     const ch = a[1];
-    out.set(h, { now: page, base: !week && ch != null ? page / (1 + ch / 100) : null, src: "app" });
+    put(h, page, !week && ch != null ? page / (1 + ch / 100) : null, a[2]);
+    out.get(h).src = "app";
   }
-  const rows = pf.filter((h) => out.has(h)).map((h) => { const o = out.get(h); return { sym: h.symbol, now: o.now, base: o.base, ch: o.base ? (o.now / o.base - 1) * 100 : null, src: o.src || "szerver" }; });
+  const rows = pf.filter((h) => out.has(h)).map((h) => { const o = out.get(h); return { sym: h.symbol, now: o.now, base: o.base, ch: o.base ? (o.now / o.base - 1) * 100 : null, idle: !!o.idle, src: o.src || "szerver" }; });
   return { rows, missing: pf.filter((h) => !out.has(h)).map((h) => h.symbol) };
 }
 
@@ -799,11 +857,17 @@ function evalAlert(a, x, st, now) {
     return " ↓ a csúcstól (" + fpx(st.peak) + ") " + pct((p / st.peak - 1) * 100);
   }
   if (a.type === "hl52") {
-    const day = budapest(new Date(now)).date;
-    st.hi = Math.max(st.hi ?? a.hi ?? x.hi52 ?? p, x.hi52 ?? 0);
-    st.lo = Math.min(st.lo ?? a.lo ?? x.lo52 ?? p, x.lo52 ?? Infinity);
-    if (p > st.hi) { st.hi = p; if (st.hiDay !== day) { st.hiDay = day; return " ⬆ új 52 hetes csúcs"; } }
-    if (p < st.lo) { st.lo = p; if (st.loDay !== day) { st.loDay = day; return " ⬇ új 52 hetes mélypont"; } }
+    // A Yahoo 52 hetes értékében a mai csúcs és mélypont már benne van, ezért a legutóbb látott szinthez mérünk,
+    // és csak utána vesszük át az újat
+    // (ha az előző záróár a sávon kívül esik, a Yahoo sávja hibás, pl. csak a mai napot fedi: ilyenkor csak az ár számít)
+    const ok = x.hi52 != null && x.lo52 != null && (x.prev == null || (x.prev <= x.hi52 && x.prev >= x.lo52));
+    const day = budapest(new Date(now)).date, hi = ok ? Math.max(p, x.hi52) : p, lo = ok ? Math.min(p, x.lo52) : p;
+    const hi0 = st.hi ?? a.hi ?? hi, lo0 = st.lo ?? a.lo ?? lo;
+    // szűkebb sávra csak apránként állunk át (ahogy a régi szélsőérték kiesik az 52 hétből), nagy ugrásnál az adat gyanús
+    st.hi = ok && hi > hi0 * 0.95 ? hi : Math.max(hi, hi0);
+    st.lo = ok && lo < lo0 * 1.05 ? lo : Math.min(lo, lo0);
+    if (hi > hi0 && st.hiDay !== day) { st.hiDay = day; return " ⬆ új 52 hetes csúcs (" + fpx(hi) + ")"; }
+    if (lo < lo0 && st.loDay !== day) { st.loDay = day; return " ⬇ új 52 hetes mélypont (" + fpx(lo) + ")"; }
     return null;
   }
   const level = a.type === "line" ? lineAt(a.line, now / 1000) : a.value;
@@ -865,6 +929,7 @@ export class Store {
     const reply = (obj, status = 200) => new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json; charset=utf-8" } });
     try {
       if (url.pathname === "/cron") { await this.cron(); return reply({ ok: true }); }
+      if (url.pathname === "/dailycron") { await this.dailyCron(); return reply({ ok: true }); }
       if (url.pathname === "/newscron") { await this.newsCron(); return reply({ ok: true }); }
       if (url.pathname === "/followed") return reply(await this.followed());
       if (url.pathname === "/feedmeta") return reply((await this.state.storage.get("feed:meta")) || {});
@@ -1135,6 +1200,30 @@ export class Store {
 
   async linked() { return (await this.state.storage.get("linked")) || []; }
 
+  // Üzenet a Telegramra. Átmeneti hibánál sorba kerül, és a percenkénti futás újra elküldi, így nem vész el
+  async send(chat, text) {
+    const r = await tgPost(this.env, chat, text);
+    if (r !== "retry") return r === "ok";
+    const box = (await this.state.storage.get("outbox")) || [];
+    await this.state.storage.put("outbox", [...box, { chat, text, at: Date.now() }].slice(0, 60));
+    return true;
+  }
+  async flushOutbox() {
+    const box = (await this.state.storage.get("outbox")) || [];
+    if (!box.length || this.flushing) return;
+    this.flushing = true;
+    let n = 0;
+    try {
+      for (const m of box.slice(0, 15)) {
+        const age = Date.now() - m.at;
+        if (age < 12 * 3600000 && await tgPost(this.env, m.chat, (age > 5 * 60000 ? "⏱ <i>Késve, eredetileg " + hhmm(m.at) + "</i>\n" : "") + m.text) === "retry") break;
+        n++;
+      }
+      // közben új üzenet is kerülhetett a sor végére
+      if (n) await this.state.storage.put("outbox", ((await this.state.storage.get("outbox")) || []).slice(n));
+    } finally { this.flushing = false; }
+  }
+
   async telegram(upd) {
     const m = upd && (upd.message || upd.edited_message);
     if (!m || !m.chat || typeof m.text !== "string") return;
@@ -1169,17 +1258,22 @@ export class Store {
     await tgSend(this.env, chat, "Parancsok: /riasztasok · /osszegzes · /heti · /elozetes · /stop");
   }
 
-  async cron() {
-    const ids = await this.linked();
-    if (!ids.length) return;
+  async users() {
     const users = [];
-    for (const id of ids) {
+    for (const id of await this.linked()) {
       const chat = await this.state.storage.get("chat:" + id);
       if (!chat) continue;
       const k = await this.keys(id);
       users.push({ id, chat, alerts: ((k.alerts && k.alerts.v) || []).filter((a) => a && a.y && !a.off), srv: (k.srv && k.srv.v) || {} });
     }
-    // Riasztások: percenként egyszer kérjük le az érintett árakat
+    return users;
+  }
+
+  // Riasztások: percenként egyszer kérjük le az érintett árakat
+  async cron() {
+    await this.flushOutbox();
+    const users = await this.users();
+    if (!users.length) return;
     const q = await freshQuotes(users.flatMap((u) => u.alerts.map((a) => a.y)));
     const now = Date.now();
     for (const u of users) {
@@ -1189,22 +1283,38 @@ export class Store {
       for (const a of u.alerts) {
         const x = q[a.y];
         if (!x) continue;
-        const s = st[a.id] || {};
-        const before = JSON.stringify(s);
+        // ha a riasztást átállították vagy visszakapcsolták (új kiinduló ár), a régi állapota nem érvényes
+        const cfg = [a.type, a.value, a.base ?? ""].join("|"), old = st[a.id] || {}, s = old.cfg && old.cfg !== cfg ? { cfg } : { ...old, cfg };
+        const before = JSON.stringify(old);
         const dir = evalAlert(a, x, s, now);
         st[a.id] = s;
         if (JSON.stringify(s) !== before) changed = true;
         if (dir == null) continue;
         const ch = x.prev ? (x.price / x.prev - 1) * 100 : null;
-        await tgSend(this.env, u.chat, "🔔 <b>" + esc(a.label || a.y) + "</b>: " + esc(alertText(a)) + esc(dir) + "\nMost: <b>" + fpx(x.price) + " " + esc(x.cur || "") + "</b>" + (ch != null ? " (" + pct(ch) + " ma)" : "") + (a.type === "trail" ? "\nA követő stop teljesült; ez a riasztás többet nem szól." : ""));
+        await this.send(u.chat, "🔔 <b>" + esc(a.label || a.y) + "</b>: " + esc(alertText(a)) + esc(dir) + "\nMost: <b>" + fpx(x.price) + " " + esc(x.cur || "") + "</b>" + (ch != null ? " (" + pct(ch) + " ma)" : "") + (a.type === "trail" ? "\nA követő stop teljesült; ez a riasztás többet nem szól." : ""));
       }
       // a törölt riasztások állapotát kidobjuk
       for (const k of Object.keys(st)) if (!u.alerts.some((a) => a.id === k)) { delete st[k]; changed = true; }
       if (changed) await this.state.storage.put("st:" + u.id, st);
     }
+  }
+
+  // Összefoglalók, hírértesítések és az elakadás figyelése
+  async dailyCron() {
+    const users = await this.users();
+    if (!users.length) return;
     const b = budapest();
     // Esti összefoglaló 22:00-kor (az utolsó, 21:50-es feltöltés után), heti összefoglaló vasárnap 20:00-kor, reggeli eseménylista 7:30-kor (budapesti idő)
-    const once = async (u, key, fn) => { if ((await this.state.storage.get(key + ":" + u.id)) === b.date) return; await this.state.storage.put(key + ":" + u.id, b.date); await fn(); };
+    // Naponta egyszer. Csak akkor jegyezzük fel, ha lefutott: hiba után a következő percben újra próbáljuk (az időablakon belül)
+    this.running = this.running || new Set();
+    const once = async (u, key, fn) => {
+      const k = key + ":" + u.id;
+      if (this.running.has(k)) return;
+      this.running.add(k);
+      try { if ((await this.state.storage.get(k)) !== b.date) { await fn(); await this.state.storage.put(k, b.date); } }
+      catch (e) { console.log(k + ": " + (e && e.message || e)); }
+      finally { this.running.delete(k); }
+    };
     const dow = new Date(Date.UTC(...b.date.split("-").map((v, i) => i === 1 ? v - 1 : +v))).getUTCDay();
     for (const u of users) {
       if (b.hour === 22 && b.minute < 10 && u.srv.summary !== false) await once(u, "sum", () => this.summary(u.id, u.chat, false));
@@ -1251,7 +1361,7 @@ export class Store {
     for (const { it, by } of fresh) {
       const head = Object.entries(by).filter(([, l]) => l.length).map(([v, l]) => TONE[v] + " <b>" + esc(l.join(", ")) + "</b> · " + v).join("\n");
       const u2 = typeof it.url === "string" && /^https?:\/\//.test(it.url) ? it.url : null;
-      await tgSend(this.env, u.chat, head + "\n<b>" + esc(it.title) + "</b>\n" + esc(String(it.summary || "").slice(0, 300)) + "\n" + (u2 ? "<a href=\"" + esc(u2) + "\">" + esc(it.source || "Forrás") + "</a>" : esc(it.source || "")) + " · " + (it.verified === false ? "nem megerősített" : "✓ megerősített"));
+      await this.send(u.chat, head + "\n<b>" + esc(it.title) + "</b>\n" + esc(String(it.summary || "").slice(0, 300)) + "\n" + (u2 ? "<a href=\"" + esc(u2) + "\">" + esc(it.source || "Forrás") + "</a>" : esc(it.source || "")) + " · " + (it.verified === false ? "nem megerősített" : "✓ megerősített"));
     }
     await this.state.storage.put(key, [...sent, ...fresh.map((x) => x.h)].slice(-400));
   }
@@ -1276,7 +1386,7 @@ export class Store {
     } else {
       text = fitTg(["⭐ <b>Kiemelt hírek</b> (" + fresh.length + ")", ...fresh.flatMap(({ it }) => ["", impactIcon(it) + " <b>" + esc(it.title) + "</b>" + (impactNote(it) ? " · " + impactNote(it) : ""), esc(String(it.summary || "").slice(0, 220)) + " " + src(it)])], 0);
     }
-    await tgSend(this.env, u.chat, text);
+    await this.send(u.chat, text);
     await this.state.storage.put(key, [...sent, ...fresh.map((x) => x.h)].slice(-300));
     // a tételeket érintő hírértesítés ne küldje el még egyszer ugyanezt
     const nk = "news:" + u.id, ns = await this.state.storage.get(nk);
@@ -1298,7 +1408,7 @@ export class Store {
     const text = fresh.length === 1
       ? "📊 <b>Megjelent</b>" + (fresh[0].type ? " · " + esc(fresh[0].type) : "") + "\n" + one(fresh[0])
       : fitTg(["📊 <b>Megjelent fontos adatok</b>", ...fresh.map((e) => "• " + (e.country ? esc(e.country) + " — " : "") + evResult(e))], 0);
-    await tgSend(this.env, u.chat, text + "\n<a href=\"" + SITE + "#naptar\">Naptár</a>");
+    await this.send(u.chat, text + "\n<a href=\"" + SITE + "#naptar\">Naptár</a>");
     await this.state.storage.put(key, [...sent, ...fresh.map(evId)].slice(-300));
   }
 
@@ -1308,7 +1418,7 @@ export class Store {
     const ev = (data.calendar || []).filter((e) => e.date === today && ((e.importance || 1) >= 3 || (e.symbols || []).some((x) => syms.has(String(x).toUpperCase()))))
       .sort((a, b) => String(a.time || "99").localeCompare(String(b.time || "99")));
     if (!ev.length) return;
-    await tgSend(this.env, u.chat, "📅 <b>Mai fontos események</b>\n" + ev.slice(0, 10).map((e) => "• " + (e.time || "egész nap") + " " + esc(e.country || "") + " — " + esc(e.event || "") + ((e.symbols || []).length ? " (" + esc(e.symbols.join(", ")) + ")" : "") + (e.forecast ? " · várható: " + esc(e.forecast) : "")).join("\n"));
+    await this.send(u.chat, "📅 <b>Mai fontos események</b>\n" + ev.slice(0, 10).map((e) => "• " + (e.time || "egész nap") + " " + esc(e.country || "") + " — " + esc(e.event || "") + ((e.symbols || []).length ? " (" + esc(e.symbols.join(", ")) + ")" : "") + (e.forecast ? " · várható: " + esc(e.forecast) : "")).join("\n"));
   }
 
   async staleCheck(users, data) {
@@ -1318,10 +1428,10 @@ export class Store {
     if (st.stale && sent !== st.slot) {
       await this.state.storage.put("staleSent", st.slot);
       const msg = "⚠️ <b>Elakadt a TőzsdeRadar frissítése.</b>\n" + (st.kind === "upload" ? "Elmaradt az adatfeltöltés (esedékes volt: " + hhmm(st.slot + 25 * 60000) + "). Legutóbbi feltöltés: " + hhmm(st.since) + "." : "Két egymás utáni frissítés sem hozott új hírt (utolsó: " + hhmm(st.since) + ").") + "\nSzólj Claude-nak a beszélgetésben, hogy nézze meg.";
-      for (const u of to) await tgSend(this.env, u.chat, msg);
+      for (const u of to) await this.send(u.chat, msg);
     } else if (!st.stale && sent) {
       await this.state.storage.delete("staleSent");
-      for (const u of to) await tgSend(this.env, u.chat, "✅ A TőzsdeRadar frissítése újra rendben fut.");
+      for (const u of to) await this.send(u.chat, "✅ A TőzsdeRadar frissítése újra rendben fut.");
     }
   }
 
@@ -1371,7 +1481,7 @@ export class Store {
     let text = lines.join("\n");
     // a Telegram legfeljebb 4096 karaktert enged: a végéről sorokat hagyunk el
     while (text.length > 4000 && lines.length > 4) { lines.splice(lines.length - 3, 1); text = lines.join("\n"); }
-    return tgSend(this.env, chat, text);
+    return this.send(chat, text);
   }
 
   // Heti összefoglaló: a portfolio heti változása, a hét legnagyobb mozgásai, a jövő hét eseményei
@@ -1404,7 +1514,7 @@ export class Store {
       lines.push("", "<b>Jövő hét</b>", ev.length ? ev.map((e) => "• " + e.date.slice(5).replace("-", ".") + ". " + (e.time || "") + " " + esc(e.country || "") + " — " + esc(e.event || "")).join("\n") : "Még nincs kiemelt esemény a naptárban.");
     } catch { /* naptár nélkül */ }
     lines.push("", "<a href=\"" + SITE + "\">TőzsdeRadar megnyitása</a>");
-    return tgSend(this.env, chat, lines.join("\n"));
+    return this.send(chat, fitTg(lines, 2));
   }
 
   // Esti összefoglaló: portfolio értéke és napi változása, a legnagyobb mozgások, a holnapi fontos események
@@ -1423,11 +1533,12 @@ export class Store {
       const base = wb.reduce((a, r) => a + r.base, 0), d = wb.reduce((a, r) => a + r.now, 0) - base;
       const huf = q["USDHUF=X"] ? " (" + huNum(Math.round(total * q["USDHUF=X"].price), 0) + " Ft)" : "";
       lines.push("", "<b>Portfolio</b>: " + huNum(total, 2) + " $" + huf, "Mai változás: " + (d >= 0 ? "+" : "−") + huNum(Math.abs(d), 2) + " $ (" + pct(base ? d / base * 100 : 0) + ")");
-      const mv = rows.filter((r) => r.ch != null).sort((a, b) => Math.abs(b.ch) - Math.abs(a.ch)).slice(0, 4);
+      const mv = rows.filter((r) => r.ch != null && !r.idle).sort((a, b) => Math.abs(b.ch) - Math.abs(a.ch)).slice(0, 4);
+      if (rows.some((r) => r.idle) && !pf.some((h) => h.type !== "crypto" && rows.some((r) => r.sym === h.symbol && !r.idle))) lines.push("A részvényekkel és ETF-ekkel ma nem kereskedtek.");
       if (mv.length) lines.push(mv.map((r) => (r.ch >= 0 ? "🟢 " : "🔴 ") + esc(r.sym) + " " + pct(r.ch)).join("\n"));
     }
     if (pv.missing.length) lines.push("⚠️ Ár nélkül, nincs az összegben: " + esc(pv.missing.join(", ")));
-    const fv = favs.map((t) => { const x = q[t]; return x && x.prev ? { t, ch: (x.price / x.prev - 1) * 100 } : null; }).filter(Boolean).sort((a, b) => b.ch - a.ch);
+    const fv = favs.map((t) => { const x = q[t]; return x && x.prev && tradedToday(x.t) ? { t, ch: (x.price / x.prev - 1) * 100 } : null; }).filter(Boolean).sort((a, b) => b.ch - a.ch);
     if (fv.length >= 2) {
       const top = fv.slice(0, 3), bot = fv.slice(-3).reverse().filter((x) => !top.includes(x));
       lines.push("", "<b>Kedvenceid</b>", "Legjobb: " + top.map((x) => esc(x.t) + " " + pct(x.ch)).join(", "), bot.length ? "Leggyengébb: " + bot.map((x) => esc(x.t) + " " + pct(x.ch)).join(", ") : "");
@@ -1467,7 +1578,7 @@ export class Store {
     } catch { /* naptár nélkül */ }
     if (!rows.length && fv.length < 2 && !day && !manual) return false;
     lines.push("", "<a href=\"" + SITE + "\">TőzsdeRadar megnyitása</a>");
-    return tgSend(this.env, chat, fitTg(lines, 2));
+    return this.send(chat, fitTg(lines, 2));
   }
 }
 
