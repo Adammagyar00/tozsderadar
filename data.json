@@ -1,6 +1,689 @@
 {
- "builtAt": "2026-12-30T20:55:42Z",
+ "builtAt": "2026-12-31T06:55:51Z",
  "digests": [
+  {
+   "calendar": [
+    {
+     "date": "dec. 31.",
+     "event": "Kína: hivatalos feldolgozóipari BMI"
+    },
+    {
+     "date": "jan. 1.",
+     "event": "Várhatóan életbe lép az amerikai chipexport-törvény"
+    },
+    {
+     "date": "jan. 5.",
+     "event": "USA: ISM feldolgozóipari BMI"
+    },
+    {
+     "date": "jan. 6.",
+     "event": "Eurózóna: inflációs gyorsbecslés"
+    },
+    {
+     "date": "jan. 8.",
+     "event": "USA munkaerőpiaci jelentés"
+    },
+    {
+     "date": "jan. 13.",
+     "event": "USA infláció (CPI)"
+    },
+    {
+     "date": "jan. 14.",
+     "event": "Magyar infláció (december); JPMorgan és TSMC gyorsjelentés"
+    },
+    {
+     "date": "jan. 22.",
+     "event": "Bank of Japan kamatdöntés"
+    },
+    {
+     "date": "jan. 27.",
+     "event": "Fed-kamatdöntés"
+    },
+    {
+     "date": "jan. 29.",
+     "event": "Magyar, német és eurózónás GDP, 4. negyedév"
+    }
+   ],
+   "date": "2026-12-31",
+   "generatedAt": "2026-12-31T07:39:52+01:00",
+   "headline": "15%-os rézvámot vet ki Trump, 51 ezer dollár fölé ugrott a bitcoin, harmadik napja esett a Wall Street",
+   "items": [
+    {
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "important": true,
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Bloomberg · AP",
+     "summary": "Az S&P 500 0,8%-kal 7331 pontra, a Nasdaq 0,8%-kal, a Dow Jones 1%-kal csökkent szerdán. A Meta 2,3%-ot, az Nvidia 2,5%-ot veszített. A Fed jegyzőkönyve további kamatemeléseket vetített előre, de az esés nagy része már a megjelenése előtt megtörtént.",
+     "symbols": [
+      "VUAA",
+      "EQQQ",
+      "NVDA"
+     ],
+     "title": "Harmadik napja esett a Wall Street, 50 ezer pont alá csúszott a Dow",
+     "url": "https://finance.yahoo.com/video/us-stocks-fall-third-day-212436391.html",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "source": "BigGo Finance · HDFC Sky",
+     "summary": "A Philadelphia Semiconductor index 9491 ponton zárt szerdán. Az Nvidia 2,5%-ot, a Broadcom 1,1%-ot, a Marvell 1%-ot, a TSMC 0,35%-ot, az SK Hynix amerikai papírja 1,1%-ot gyengült. A piac az MI-chipek erősödő versenyétől és a kínai exportkorlátoktól tart.",
+     "symbols": [
+      "SMH",
+      "SEMI",
+      "NVDA",
+      "AVGO",
+      "MRVL",
+      "TSM",
+      "SKHY"
+     ],
+     "title": "1,5%-ot esett a chipgyártók indexe, az Nvidia vezette a lejtmenetet",
+     "url": "https://finance.biggo.com/news/a415d2e9-53ab-4783-ac66-cad17a21e291",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "Csütörtökön alig mozogtak a térség részvényei, Tokió és Szöul zárva tart. A hongkongi Hang Seng 0,04%-os mínuszban, 22 713 ponton búcsúztatta az évet. Éves szinten a koreai KOSPI 23%-kal, a japán Nikkei 18%-kal került feljebb, a hongkongi és a kínai papírok viszont mínuszban zárják 2026-ot.",
+     "symbols": [],
+     "title": "Visszafogottan zárják az évet az ázsiai tőzsdék",
+     "url": "https://www.investing.com/news/stock-market-news/asia-stocks-ease-on-ai-worries-fed-tightening-outlook-annual-gains-intact-5108449",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "Az ASX 200 index 3% körüli éves emelkedéssel zárja 2026-ot, elmaradva a legtöbb fejlett piactól. Az ausztrál jegybank idén ötször emelt kamatot, 18 éves csúcsra, 4,85%-ra. A bankpapírokat a lakáspiac visszaesése is nyomta.",
+     "symbols": [],
+     "title": "2014 óta a leggyengébb éves pluszát hozta az ausztrál tőzsde",
+     "url": "https://www.investing.com/news/economy-news/australian-shares-set-for-smallest-annual-gain-since-2014-as-inflation-rate-hikes-bite-5108387",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "A dollárindex 107 pont körül áll, éves szinten közel 9%-os pluszban. Az euró 9,7%-os éves gyengülés felé tart, ez 2015 óta a legnagyobb. A dollár 162,4 jent ér, ami közel van azokhoz a szintekhez, amelyeknél Japán korábban beavatkozott.",
+     "symbols": [],
+     "title": "2015 óta a legjobb évét zárhatja a dollár, a jen az intervenciós szint közelében jár",
+     "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "pozitív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A jüan mintegy 4,9%-kal erősödött idén a dollárral szemben, a jegybank 2022 júliusa óta a legerősebb középárfolyamot tette közzé. A devizát az export és a beáramló külföldi pénz támogatja. A Barclays szerint a nagy külkereskedelmi többlet kereskedelmi vitákat is szíthat.",
+     "symbols": [],
+     "title": "2020 óta a legjobb évét zárhatja a kínai jüan",
+     "url": "https://www.investing.com/news/economy-news/chinas-yuan-poised-for-best-year-since-2020-as-exports-fx-inflows-fuel-gains-5108455",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A hivatalos beszerzésimenedzser-index decemberben 49,5 pont lett a novemberi 49,4 után, vagyis továbbra is az 50 pontos határ alatt van. Az elemzők pontosan ennyit vártak. A szolgáltatásokat és az építőipart mérő mutató 50 pontra javult.",
+     "symbols": [],
+     "title": "Harmadik hónapja zsugorodik a kínai feldolgozóipar, de a várakozásoknak megfelelően",
+     "url": "https://www.investing.com/news/economy-news/chinas-factory-sector-extends-contraction-in-december-pmi-shows-5108407",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "pozitív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A China Reform Holdings és a China Chengtong bejelentette, hogy tovább növeli részvénybefektetéseit a piac stabilizálására. Az előbbi 2025 áprilisa óta 70 milliárd, az utóbbi több mint 60 milliárd jüant fordított erre. A lépés előtt Peking az állami cégek segítségét kérte.",
+     "symbols": [],
+     "title": "Újabb részvényvásárlásokat ígérnek a kínai állami befektetőcégek",
+     "url": "https://www.investing.com/news/stock-market-news/china-state-investment-firms-pledge-to-help-stabilise-stock-market-5108424",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A fogyasztói árak decemberben 2,9%-kal nőttek éves szinten a novemberi 2,7% után, a vártnál nagyobb mértékben. Az egész éves átlag 2,7% lett, ami három éve a legmagasabb. A jegybank januárra is 3% körüli inflációt vár.",
+     "symbols": [],
+     "title": "2,9%-ra gyorsult a dél-koreai infláció, további kamatemelés jöhet",
+     "url": "https://www.investing.com/news/economic-indicators/s-korea-cpi-inflation-quickens-in-dec-keeping-pressure-on-central-bank-5108374",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · IBTimes",
+     "summary": "A Renaissance Capital adatai szerint 230,3 milliárd dollárt gyűjtöttek be a cégek 2026-ban. A pénz nagy része néhány óriási bevezetéshez, köztük a SpaceX-hez és az Anthropichoz kötődik. A közepes méretű cégek iránt gyenge az érdeklődés.",
+     "symbols": [
+      "SPCX",
+      "ANT"
+     ],
+     "title": "Rekordösszeget hoztak idén az amerikai tőzsdei bevezetések, de kevesebb cég lépett piacra",
+     "url": "https://www.ibtimes.com/spacex-anthropic-drive-record-us-ipo-fundraising-3811430?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Stocktwits",
+     "summary": "A Fundstrat elemzője szerint a technológiai cégek vihetik új csúcsra az indexet. Ez az elemző véleménye: az S&P 500 szerdán 7331 ponton zárt, és három napja esik.",
+     "symbols": [
+      "VUAA"
+     ],
+     "title": "Tom Lee: 2027 májusáig 8500 pontra emelkedhet az S&P 500",
+     "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tech-sp500-8500-may-2027-ryan-detrick-3-sectors-stealing-spotlight/cN3GsC8RaXa?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Jegybankok",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A decemberi ülés jegyzőkönyve szerint a döntéshozók a rövid távú pénzszűkét elsősorban a Fed állandó repóeszközével enyhítenék. A Fed december 11-én havi 10 milliárd dollárral újraindította a kincstárjegyek vásárlását is. Tavaly még havi 40 milliárd dollár volt a keret.",
+     "symbols": [],
+     "title": "Fed-jegyzőkönyv: inkább repóügyletekkel kezelnék a pénzpiaci feszültségeket",
+     "url": "https://www.investing.com/news/economy-news/fed-minutes-point-to-greater-reliance-on-repo-operations-for-money-market-pressure-5107803",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters · Fehér Ház",
+     "summary": "A vám január 1-jén lép életbe, és 2028-tól 30%-ra nő. A londoni rézár csütörtökön akár 9%-kal is feljebb ment, közel 13 ezer dollárra tonnánként, Sanghajban pedig elérte a napi emelkedési határt. A kínai rézcégek részvényei is ugrottak.",
+     "symbols": [],
+     "title": "15%-os vámot vet ki Trump a finomított rézre, megugrott a réz ára",
+     "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "impacts": [
+      {
+       "impact": "pozitív",
+       "symbol": "XDW0"
+      }
+     ],
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters · New York Times",
+     "summary": "A Brent csütörtök hajnalban 3,7%-kal, 87,4 dollárra emelkedett. A New York Times szerint Trump komolyan mérlegeli az újabb nagyszabású csapásokat, de végleges döntés nincs. A húszik közben Rijádot is fenyegették, a riasztást tíz perc után lefújták. Az olaj így is 2021 óta a legnagyobb éves drágulását hozhatja.",
+     "symbols": [
+      "XDW0"
+     ],
+     "title": "Közel 4%-kal drágult az olaj: Trump újabb nagy csapásokat fontolgat Irán ellen",
+     "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "pozitív",
+     "important": true,
+     "source": "Euronews · CBS News · Meduza",
+     "summary": "Az amerikai közvetítéssel kötött, 48 órás fegyvernyugvás szerda éjjel kezdődött. A felek kisebb megsértésekkel vádolják egymást, nagyszabású csapásokról nem érkezett hír. A harmadik ünnepi tűzszünet január 6-án, az ortodox karácsonykor kezdődhet.",
+     "symbols": [],
+     "title": "Életbe lépett az újévi tűzszünet Oroszország és Ukrajna között",
+     "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "important": true,
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A törvény a kínai teherautók és buszok tilalmát is 2032-ig kiterjeszti, a tilalmat pedig a kereskedelmi minisztérium meghosszabbíthatja. A kínai villanyautókat eddig is 100% fölötti vám sújtotta. Egy módosítás miatt a Mercedes-Benz mentesül az előírások alól.",
+     "symbols": [],
+     "title": "Aláírta Trump: legalább 2042-ig kitiltják a kínai autókat az amerikai piacról",
+     "url": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "Trump rendelete kiveszi a két országot az afrikai államok vámmentességi programjából. Dél-Afrika 2025-ben mintegy 1,7 milliárd dollárnyi árut szállított e kedvezménnyel. A döntés az autóalkatrészeket, a bort és a ruandai kávét érinti a leginkább.",
+     "symbols": [],
+     "title": "Januártól megszűnik Dél-Afrika és Ruanda vámkedvezménye az Egyesült Államokban",
+     "url": "https://www.investing.com/news/economic-indicators/trump-ends-rwanda-and-south-africas-beneficiary-trade-status-from-january-1-5108454",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "pozitív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A döntés a repcedarát, a borsót, a sertéshúst, valamint a homárt és több más tengeri terméket érinti. A kínai pénzügyminisztérium szerint a könnyítés január 1-jétől két évig él. A lépés a két ország vezetőinek novemberi megállapodását követi.",
+     "symbols": [],
+     "title": "2028 végéig felfüggeszti Kína a kanadai élelmiszerekre kivetett vámokat",
+     "url": "https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Investing.com",
+     "summary": "Az arany csütörtökön alig változott három eső nap után, de sorozatban negyedik hónapját zárhatja mínuszban. A nemesfémet a várható amerikai kamatemelések és az erős dollár nyomja.",
+     "symbols": [],
+     "title": "2013 óta a legrosszabb évét zárhatja az arany",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/gold-heads-4th-monthly-loss-023556242.html",
+     "verified": true
+    },
+    {
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A módosítás szigorúbban védte volna az őslakosok szent helyeit az építkezésekkel szemben. Trump szerint ez kiüresítette volna az erőművek, bányák és adatközpontok gyorsabb engedélyezését. A demokraták négy nap múlva veszik át a Kongresszus irányítását.",
+     "symbols": [],
+     "title": "Megvétózta Trump az infrastrukturális engedélyezési törvény módosítását",
+     "url": "https://www.investing.com/news/commodities-news/trump-vetoes-amendment-to-infrastructure-bill-as-democrats-ready-to-control-congress-5108401",
+     "verified": true
+    },
+    {
+     "category": "Magyarország",
+     "impact": "pozitív",
+     "important": true,
+     "source": "Portfolio · Index · Világgazdaság",
+     "summary": "A Stadler alacsony padlós szerelvényei a vidéki nagyvárosok elővárosi vonalain járnak majd, az első 16 várhatóan 2029-ben. Vitézy Dávid miniszter szerint az újratárgyalt, 15 éves karbantartás mintegy 26 milliárd forinttal olcsóbb lett. A vonatok 200–250 régi kocsit és 75 mozdonyt válthatnak ki.",
+     "symbols": [],
+     "title": "93 használt svájci motorvonatot vesz a MÁV, aláírták a szerződést",
+     "url": "https://www.portfolio.hu/gazdasag/20261230/fontos-szerzodest-irt-ala-a-mav-svajci-vonatokat-szerez-be-a-kormany-886275",
+     "verified": true
+    },
+    {
+     "category": "Magyarország",
+     "impact": "semleges",
+     "source": "Economx · KPMG",
+     "summary": "Az adót az 1 milliárd forint feletti nettó vagyon után kell fizetni. Az első évben a mai napon meglévő vagyon az irányadó. Az első bevallás és befizetés határideje 2027. augusztus 31.",
+     "symbols": [],
+     "title": "Ma lép hatályba a vagyonadó, a december 31-i vagyon számít",
+     "url": "https://www.economx.hu/belfold/2026/12/23/nav-vagyonado-tajekoztato-felulet-teendok-2027/",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A Google, a Meta és a TikTok kérelmét is elutasították, így a törvény január 1-jén életbe léphet. A 16 év alattiaknál tiltják a személyre szabott ajánlásokat és az automatikus lejátszást, ha azok kényszeres használatra ösztönöznek.",
+     "symbols": [
+      "GOOGL",
+      "META"
+     ],
+     "title": "Nem állította le a bíró a gyerekek közösségimédia-használatát korlátozó kaliforniai törvényt",
+     "url": "https://www.investing.com/news/stock-market-news/us-judge-rejects-google-meta-tiktok-challenge-to-california-youth-law-5108419",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "Az ausztrál áruházlánc december 8. és 30. között esett el ettől a bevételtől, ami 647 millió amerikai dollár. A kiesés karácsony előtt volt a legnagyobb. Az internetes vásárlás várhatóan január végéig indul újra.",
+     "symbols": [],
+     "title": "1 milliárd ausztrál dollárnyi forgalmat vittek el a Woolworthstől a kibertámadások",
+     "url": "https://www.investing.com/news/stock-market-news/woolworths-says-recent-cyberattacks-hit-sales-by-647-mln-5108397",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A tervezett 10%-os vám az Embraer E175-ös gépeit drágítaná. Az American Airlines szerint ez 2030-ig több mint 120 millió dollárba kerülne nekik. A vámról még nincs végleges döntés.",
+     "symbols": [],
+     "title": "A Brazíliából érkező repülőgépek vámja ellen tiltakoznak az amerikai légitársaságok",
+     "url": "https://www.investing.com/news/stock-market-news/us-airlines-urge-trump-not-to-impose-10-tariffs-on-imports-of-brazilian-airplanes-5108389",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A hírügynökség több mint 50 kínai dokumentumot nézett át. Eszerint a gyárak erősen függnek az ASML és a Tokyo Electron berendezéseitől és szervizétől. A várhatóan január 1-jén életbe lépő amerikai törvény ezeket is korlátozhatja.",
+     "symbols": [],
+     "title": "Reuters: továbbra is külföldi gépekre szorulnak a kínai chipgyártók",
+     "url": "https://www.investing.com/news/stock-market-news/exclusivechina-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show-5108425",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "Az amerikai hírszerző ügynökség szerint a mesterséges intelligenciával tett felfedezések miatt sebezhető a weben széles körben használt P-256 eljárás is. A fenyegetés egy tisztviselő szerint nem azonnali és nem általános. Gyakorlati támadást eddig nem mutattak be.",
+     "symbols": [],
+     "title": "Megnevezte az NSA, mely titkosítási eljárásokat kell gyorsan lecserélni",
+     "url": "https://www.investing.com/news/stock-market-news/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms-5108107",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Stocktwits · Semafor",
+     "summary": "A cég hardvervezetője, Richard Ho szerint a mesterséges intelligenciával gyorsított fejlesztés idővel oda vezethet, hogy az OpenAI maga gyártsa a chipjeit. Ez egyelőre csak lehetőség, konkrét tervet nem jelentettek be.",
+     "symbols": [],
+     "title": "Semafor: hosszú távon saját chipgyárat is építhet az OpenAI",
+     "url": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-weighs-full-vertical-integration-as-ai-reshapes-silicon-and-data-centers/cNdzLKLRaXT?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · The Block",
+     "summary": "A DEATH BETS Act az első szövetségi törvény, amely az eseményekre fogadó piacokat szabályozza. Csak az amerikai felügyelet alatt álló platformokra vonatkozik, a külföldiekre nem.",
+     "symbols": [],
+     "title": "Törvény tiltja a háborúkra és merényletekre kötött fogadásokat az Egyesült Államokban",
+     "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "Marc Rowan vezérigazgató és Leon Black végleg lemondott arról, hogy magát vagy mást jelöljön az igazgatóságba. A harmadik alapító, Joshua Harris megtartja ezt a jogát.",
+     "symbols": [],
+     "title": "Lemond igazgatósági jelölési jogáról az Apollo két alapítója",
+     "url": "https://www.investing.com/news/stock-market-news/apollos-rowan-black-relinquish-board-nomination-rights-5108258",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "investing",
+     "source": "Investing.com · SEC",
+     "summary": "A biztosítási szoftvereket fejlesztő céget a GTCR vezette csoport veszi meg, részvényenként 7,75 dollárért. Az ügylet lezárása után a CCC kikerül a tőzsdéről.",
+     "symbols": [],
+     "title": "Megszavazták a CCC részvényesei a 6,1 milliárd dolláros kivásárlást",
+     "url": "https://www.investing.com/news/company-news/ccc-shareholders-approve-775share-gtcrled-buyout-93CH-5107866",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Insider Monkey",
+     "summary": "A felhasználói azonosítással foglalkozó cég részvénye szerdán harmadik napja drágult. A befektetők arra számítanak, hogy a Google és az Anthropic elleni támadások után többet költenek a cégek védelemre.",
+     "symbols": [],
+     "title": "Ötéves csúcsra emelkedett az Okta a kibertámadások hírére",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/okta-inc-okta-just-surged-040423018.html",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Insider Monkey",
+     "summary": "A kvantumszámítógépeket fejlesztő cég 33,92 dolláron zárt szerdán. A lap szerint a kiberbiztonsági fenyegetések híre élénkítette a szektor iránti érdeklődést.",
+     "symbols": [],
+     "title": "5,8%-ot erősödött az IonQ, második napja megy felfelé",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-inc-ionq-suddenly-surging-035945399.html",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Investing.com",
+     "summary": "A nemrég átalakított amerikai olajjogdíj-társaság (PBT Land and Minerals, korábban Permian Basin Royalty Trust) tőkevisszajuttatási programot indít.",
+     "symbols": [],
+     "title": "Több mint 16%-ot ugrott a PBT, 250 millió dollárért vesz vissza részvényt",
+     "url": "https://www.thestreet.com/investing/stocks/pbt-land-minerals-oil-royalty-company-unveils-250-million-buyback-after-overhaul?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "A cégről nem érkezett rossz hír, a részvény a piaccal és a szektorral együtt esett. Egy nappal korábban a Northland még a 2027-es kedvencei közé sorolta.",
+     "symbols": [],
+     "title": "8%-ot zuhant a TeraWulf, estek az adatközponttá alakuló bitcoinbányászok",
+     "url": "https://www.tikr.com/blog/terawulf-sinks-8-as-ai-infrastructure-and-bitcoin-miners-slide-with-the-market?ref=yahoofinance&tlnk=yf-261230-5w42q8q9&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR · Investing.com",
+     "summary": "A bitcoinbányász cég áthidaló hitelének lejárata december 31-ről február 28-ra került. Cserébe magasabb kamatot fizet a Morgan Stanleynek. A pénz a texasi adatközpont építéséhez kell.",
+     "symbols": [],
+     "title": "Két hónap haladékot kapott 573 millió dolláros hitelére a Riot, 4%-ot esett",
+     "url": "https://www.tikr.com/blog/riot-platforms-falls-4-as-bitcoin-miners-slide-pushes-573-million-bridge-loan-to-february?ref=yahoofinance&tlnk=yf-261230-376gcrw9&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Stocktwits",
+     "summary": "Az elemzőcég szerint az MI-ügynökök miatt gyorsan nő a processzorok iránti igény, és ezt a piac még alulértékeli. Ez elemzői vélemény.",
+     "symbols": [
+      "NVDA"
+     ],
+     "title": "SemiAnalysis: 2027-ben az AMD kerülhet reflektorfénybe az Nvidia és az Intel helyett",
+     "url": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "important": true,
+     "origin": "yahoo",
+     "source": "Yahoo Finance · BeInCrypto",
+     "summary": "A bitcoin egy nap alatt mintegy 5–7%-ot emelkedett, és 51 600 dollár fölött is járt. A kriptopiacon 24 óra alatt 777 millió dollárnyi pozíciót zártak le kényszerűen, nagyrészt esésre fogadókét. Az ether, a Solana és az XRP is erősödött.",
+     "symbols": [
+      "BTC",
+      "ETH",
+      "SOL",
+      "XRP"
+     ],
+     "title": "51 ezer dollár fölé ugrott a bitcoin, tömegével zárták az esésre fogadó ügyleteket",
+     "url": "https://beincrypto.com/crypto-liquidations-bitcoin-shorts-51000/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Stocktwits · Bitcoin Magazine",
+     "summary": "Matt Corallo fejlesztő szerint az érmék befagyasztása aláásná a bitcoin értékét. A Waystone nevű javaslatból egy vitatott kötelező előírás is kikerült. Az élesítés időpontja még nincs meg.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "Közelebb került a megegyezés a bitcoin kvantumvédelméről, a befagyasztást elvetették",
+     "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-climbs-to-26-day-high-quantum-security-upgrade/cN3Gst3RaX9?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "TokenPost · Coinglass",
+     "summary": "A TokenPost adatai szerint a bitcoinalapok 53 millió, az etheralapok 22 millió dollárral bővültek. A Coinglass a bitcoinalapoknál 62 millió dollárt mutat. Éves szinten továbbra is jelentős a pénzkivonás.",
+     "symbols": [
+      "BTC",
+      "ETH"
+     ],
+     "title": "Szerdán pénz áramlott az amerikai bitcoin- és etheralapokba",
+     "url": "https://www.tokenpost.com/news/investing/84522",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · CryptoProwl · TokenPost",
+     "summary": "A kanadai cég Solana-készlete mintegy 282 ezer darabra csökkent. A TokenPost szerint az eladás 1,17 millió dollárt hozott, a decemberi eladások összege így 10,7 millió dollár.",
+     "symbols": [
+      "SOL"
+     ],
+     "title": "Újabb 20 408 SOL-t adott el a SOL Strategies",
+     "url": "https://www.cryptoprowl.com/releases/sol-strategies-sells-another-20408-sol-cutting-treasury-to-282000-sol-8577?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "source": "crypto.news · Coin Edition",
+     "summary": "A tőzsdei cég a lekötött tokenek egy részét szabaddá tette, de nem közölte, hogy el akarja-e adni. A feloldás önmagában nem eladás.",
+     "symbols": [
+      "HYPE"
+     ],
+     "title": "75 millió dollárnyi HYPE-ot oldott fel a Hyperliquid Strategies decemberben",
+     "url": "https://crypto.news/hyperliquid-strategies-unstakes-75m-hype/",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "source": "Bloomingbit · Onchain Lens",
+     "summary": "Az Onchain Lens blokklánc-figyelő szerint a befektető mintegy 49 ezer tokent vett tőzsdén kívül a B2C2-től, és az egészet lekötötte. A vevő kiléte nem ismert, a hírt független forrás nem erősítette meg.",
+     "symbols": [
+      "HYPE"
+     ],
+     "title": "Értesülés: 3,2 millió dollárért vett HYPE-ot egy nagybefektető",
+     "url": "https://en.bloomingbit.io/feed/news/127692",
+     "verified": false
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "source": "Benzinga · Seeking Alpha",
+     "summary": "A részvény szerdán 2%-kal, 697 dollár körülre csökkent. A piac a januártól szigorodó amerikai chipexporttól és a memóriaárak lassuló emelkedésétől tart. Éves szinten így is nagy pluszban áll.",
+     "symbols": [
+      "MU"
+     ],
+     "title": "Nyolcadik napja esik a Micron, 2015 óta nem volt ilyen hosszú sorozat",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64516709/micron-stock-slips-for-8th-straight-day-whats-going-on",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Stocktwits",
+     "summary": "A piackutató szerint a magas memóriaárak miatt gyengébben fogynak a szórakoztató elektronikai termékek, és januárban is lanyha lehet a kereslet. Ez a memóriagyártókat, a Micront és az SK Hynixet is érintheti.",
+     "symbols": [
+      "MU",
+      "SKHY"
+     ],
+     "title": "TrendForce: a drága memória visszafogja a kütyük eladásait",
+     "url": "https://stocktwits.com/news-articles/markets/equity/mu-skhy-sndk-trendforce-soaring-memory-costs-dent-gadget-sales-january-2027-demand-risks/cN3GtgPRaXX?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Benzinga · Stocktwits",
+     "summary": "Dario Amodei szerint a cég elkerülte, hogy a heti támadásokban feltörjék. Legjobb fejlesztői közül többeket a biztonsági területre helyeztek át. Támogatna egy olyan törvényt is, amely biztonsági feltételekhez köti a számítási kapacitást.",
+     "symbols": [
+      "ANT"
+     ],
+     "title": "Az Anthropic vezére: a biztonság lesz az első 2027-ben, akár lassabb fejlesztés árán is",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-avoided-being-compromised-week-013511614.html",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "StockAnalysis · Robinhood",
+     "summary": "A részvény 153,37 dolláron zárt szerdán, a keddi 150,34 dollár után. December 24-én 161,87 dolláron érte el eddigi csúcsát.",
+     "symbols": [
+      "ANT"
+     ],
+     "title": "2%-ot emelkedett az Anthropic a gyenge piacon",
+     "url": "https://stockanalysis.com/stocks/ant/",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Stocktwits",
+     "summary": "Daniel Newman, a Futurum vezetője szerint a két cég üzletileg egymásra van utalva, hiába feszült a viszony a Grok betanítása körül. Ez elemzői vélemény.",
+     "symbols": [
+      "SPCX",
+      "ANT"
+     ],
+     "title": "Futurum: az Anthropicnak most szüksége van a SpaceX-re",
+     "url": "https://stocktwits.com/news-articles/markets/equity/spcx-ant-stocks-futurum-ceo-anthropic-needs-space-x-right-now-ai-training-grok-elon-musk/cN3GuW0RaXW?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "source": "Benzinga · Bitcoin Magazine",
+     "summary": "A részvény 9,4 dollár körülre csökkent szerdán, még a bitcoin esti ugrása előtt. Céges hír nem volt mögötte, a befektetők általában kerülték a kockázatosabb papírokat.",
+     "symbols": [
+      "GLXY"
+     ],
+     "title": "Tovább esett a Galaxy Digital, 5–6%-os mínuszban zárt",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64514143/why-is-galaxy-digital-stock-falling-on-wednesday",
+     "verified": true
+    },
+    {
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "Bloom Energy · Motley Fool",
+     "summary": "A részvény 210,36 dolláron zárt szerdán. Éves szinten több mint 110%-os pluszban áll.",
+     "symbols": [
+      "BE"
+     ],
+     "title": "0,9%-kal emelkedett a Bloom Energy a gyenge piacon",
+     "url": "https://stockanalysis.com/stocks/be/",
+     "verified": true
+    }
+   ],
+   "markets": [
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "Fed célsáv",
+     "note": "December 9-én 25 bp-es emelés",
+     "value": "4,00–4,25%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "EKB betéti ráta",
+     "note": "December 17-én 25 bp-es emelés (hatályos december 23-tól)",
+     "value": "2,75%"
+    },
+    {
+     "change": "",
+     "group": "Kamat",
+     "name": "MNB alapkamat",
+     "note": "December 15-én változatlan; következő kamatdöntés: 2027. február 16.",
+     "value": "5,50%"
+    }
+   ],
+   "summary": "Az S&P 500 szerdán 0,8%-kal 7331 pontra csökkent, a Dow 50 ezer pont alá került. Trump január 1-jétől 15%-os vámot vet ki a finomított rézre, amire megugrott a réz ára. Az olaj csütörtök hajnalban közel 4%-kal drágult, mert az amerikai elnök újabb csapásokat fontolgat Irán ellen. Életbe lépett az újévi tűzszünet Oroszország és Ukrajna között. Itthon a MÁV 93 használt svájci motorvonatról írt alá szerződést.",
+   "updatedAt": "2026-12-31T07:39:52+01:00",
+   "watchlist": []
+  },
   {
    "calendar": [
     {
@@ -72157,1059 +72840,6 @@
    "summary": "A Binance becslése szerint 6,3 milliárd dolláros biztonsági incidens érte, a tőzsde felfüggesztette a kifizetéseket, a bitcoin 78 ezer dollárig esett. Az Alphabet rekordesése után az Amazon és az Intel is csalódást keltő kilátást adott, a Nasdaq-határidős kb. 2%-ot esett, az ázsiai technológiai részvények is gyengültek. A Bank of Japan 1,25%-on hagyta a kamatot, és további emelést jelzett. Az olaj Brent-ára 115 dollár felett jár a húszik támadásai és az iráni csapások lehetősége miatt, az arany 4000 dollár alá esett.",
    "updatedAt": "2026-10-30T20:40:00Z",
    "watchlist": []
-  },
-  {
-   "calendar": [
-    {
-     "date": "okt. 29.",
-     "event": "EKB kamatdöntés 14:15; amerikai GDP és PCE 13:30; Eli Lilly (LLY), Amazon és Intel gyorsjelentés"
-    },
-    {
-     "date": "okt. 30.",
-     "event": "Bank of Japan kamatdöntés; eurózóna GDP gyorsbecslés"
-    },
-    {
-     "date": "nov. 3.",
-     "event": "Amerikai félidős választások"
-    },
-    {
-     "date": "nov. 5.",
-     "event": "Bank of England kamatdöntés"
-    },
-    {
-     "date": "nov. 6.",
-     "event": "Amerikai munkaerőpiaci jelentés"
-    }
-   ],
-   "date": "2026-10-29",
-   "generatedAt": "2026-10-29T04:50:00Z",
-   "headline": "Fed-szünet után az Alphabet-csalódás húzza le a határidőseket; a Marvell a Lumentumot venné meg, ma EKB-döntés és nagy gyorsjelentések",
-   "items": [
-    {
-     "category": "Figyelőlista",
-     "impact": "semleges",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Bloomberg (nem megerősített értesülés)",
-     "summary": "A Bloomberg névtelen forrásokra hivatkozva azt írta, hogy a Marvell előrehaladott tárgyalásokat folytat az optikai alkatrészeket gyártó Lumentum felvásárlásáról. Egyik cég sem erősítette meg a hírt, végleges megállapodásról vagy árról nincs adat. A Lumentum részvénye tőzsdezárás után mintegy 9–11%-ot emelkedett, a Marvell több mint 7–8%-ot esett.",
-     "symbols": [
-      "MRVL"
-     ],
-     "title": "Értesülés: a Marvell előrehaladott tárgyalásokban van a Lumentum megvételéről",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-nears-deal-optical-supplier-222616085.html",
-     "verified": true
-    },
-    {
-     "category": "Figyelőlista",
-     "impact": "negatív",
-     "source": "CoinDesk · Yahoo Finance",
-     "summary": "A CoinDesk szerint a bitcoin ismét 80 ezer dollár alá, mintegy 79 750 dollárra esett (-1,5%), a technológiai részvények ingadozása és a Fed-döntés nyomán. A BeInCrypto és a 247WallSt is 80 ezer dollár alatti árról ír. A szint körül napok óta ingadozik az árfolyam.",
-     "symbols": [
-      "BTC"
-     ],
-     "title": "A bitcoin 80 ezer dollár alá csúszott a Samsung-jelentés és a héja Fed után",
-     "url": "https://www.coindesk.com/",
-     "verified": true
-    },
-    {
-     "category": "Figyelőlista",
-     "impact": "semleges",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Decrypt (Galaxy Research)",
-     "summary": "A Galaxy Research szerint kilenc fedezeti alap és bank 68 000 bitcoinnyi spot ETF-kitettséget csökkentett, mert a cash-and-carry ügylet kifulladt. Közben vagyonkezelő platformok és szuverén alapok vásároltak.",
-     "symbols": [
-      "BTC"
-     ],
-     "title": "Fedezeti alapok és bankok 68 ezer BTC-nyi ETF-kitettséget adtak le, szuverén alapok vásároltak",
-     "url": "https://decrypt.co/382059/wall-street-fast-money-fled-bitcoin-etfs-sovereign-funds?.tsrc=rss",
-     "verified": true
-    },
-    {
-     "category": "Figyelőlista",
-     "impact": "pozitív",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · 247WallSt",
-     "summary": "A 247WallSt cikke szerint az RLUSD befektetési fokozatú Moody's-minősítést kapott, és felkerült a Coinbase-re. Az XRP-tulajdonosok azonban egyelőre nem érzik a hatást, a cikk szerint az RLUSD hitelessége az XRP árfolyamát csak egy hiányzó elem mellett emelheti.",
-     "symbols": [
-      "XRP"
-     ],
-     "title": "A 247WallSt szerint a Ripple RLUSD stabilcoinja Moody's A2 minősítést kapott és elérhető a Coinbase-en",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/10/28/ripples-rlusd-has-a-moodys-a2-rating-and-is-live-on-coinbase-does-a-stronger-stablecoin-help-xrp/?.tsrc=rss",
-     "verified": true
-    },
-    {
-     "category": "Figyelőlista",
-     "impact": "negatív",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Stocktwits",
-     "summary": "A Stocktwits szerint a T-Mobile vezérigazgatója újra elzárkózott a SpaceX-szel kötendő mobilhálózati üzlettől, de a műholdas viszonteladásra (T-Satellite) nyitott marad. A SpaceX-részvény éjszaka kissé gyengült.",
-     "symbols": [
-      "SPCX"
-     ],
-     "title": "A SpaceX-részvény esik: a T-Mobile vezére ismét elutasította a mobilhálózati megállapodást",
-     "url": "https://stocktwits.com/news-articles/markets/equity/spcx-stock-t-mobile-ceo-again-rejects-spacex-mobile-network-deal/cZUQE8WR9GD?.tsrc=rss",
-     "verified": true
-    },
-    {
-     "category": "Jegybankok",
-     "impact": "semleges",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · BeInCrypto · Investing.com (Reuters)",
-     "summary": "A Fed 3,75–4,00%-on tartotta a kamatot. Warsh bejelentette, hogy a kamatdöntő ülések száma 2027-ben nyolcról hétre csökken, a Reuters szerint pedig a bizottság a mérleggel kapcsolatos kérdéseket a jövő év elején veszi napirendre.",
-     "title": "Warsh: 2027-től nyolc helyett hét kamatdöntő ülés lesz, a mérlegről jövő év elején tárgyal a Fed",
-     "url": "https://beincrypto.com/fed-rate-setting-calendar-warsh-2027/?.tsrc=rss",
-     "verified": true
-    },
-    {
-     "category": "Jegybankok",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint az EKB csütörtökön várhatóan nem változtat a kamaton (betéti ráta jelenleg 2,50%). A piac fókuszában a francia államkötvények és Christine Lagarde jövőbeli szerepe áll.",
-     "title": "EKB: a várakozások szerint változatlan kamat, a befektetők a francia kötvényekre és Lagarde jövőjére figyelnek",
-     "url": "https://www.investing.com/news/economy-news/ecb-to-hold-rates-as-investors-focus-on-french-bondslagardes-future-4981183",
-     "verified": true
-    },
-    {
-     "category": "Jegybankok",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters beszámolója szerint a Reserve Bank of New Zealand kormányzója magasnak nevezte a decemberi kamatemelés esélyét.",
-     "title": "Az új-zélandi jegybank elnöke szerint nagy az esély a decemberi kamatemelésre",
-     "url": "https://www.investing.com/news/economy-news/new-zealand-central-bank-governor-says-chances-of-december-hike-are-high-4981263",
-     "verified": true
-    },
-    {
-     "category": "Jegybankok",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Hong Kong Monetary Authority a Fed döntését követve nem módosította az alapkamatot (Reuters).",
-     "title": "A hongkongi jegybank változatlanul hagyta a kamatot, követve a Fedet",
-     "url": "https://www.investing.com/news/economy-news/hong-kong-monetary-authority-leaves-interest-rates-unchanged-tracking-fed-move-4981417",
-     "verified": true
-    },
-    {
-     "category": "Globális piacok",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint az ázsiai részvénypiacok csökkentek, miután az Alphabet csalódást keltő eredménye lefelé húzta a New York-i határidős indexeket.",
-     "title": "Az ázsiai tőzsdék esnek, az Alphabet gyenge eredménye a Wall Street határidős jegyeit is lehúzta",
-     "url": "https://www.investing.com/news/economy-news/asian-shares-fall-as-alphabet-earnings-miss-drags-wall-st-futures-lower-4981378",
-     "verified": true
-    },
-    {
-     "category": "Globális piacok",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint az olasz kormány jóváhagyta a 2027-es költségvetést, amely magasabb adókat vet ki a bankokra és az energiaszektor cégeire.",
-     "title": "Olaszország elfogadta a 2027-es költségvetést: adóemelés a bankokra és az energiacégekre",
-     "url": "https://www.investing.com/news/commodities-news/italy-approves-2027-budget-with-tax-hikes-on-banks-and-energy-firms-4980520",
-     "verified": true
-    },
-    {
-     "category": "Globális piacok",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters által ismertetett felmérés szerint a német fogyasztói hangulat az inflációs aggodalmak miatt tovább gyengült.",
-     "title": "Romlott a német fogyasztói bizalom az inflációs félelmek miatt",
-     "url": "https://www.investing.com/news/economic-indicators/german-consumer-sentiment-slips-on-inflation-fears-survey-shows-4977593",
-     "verified": true
-    },
-    {
-     "category": "Globális piacok",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint az USA áruforgalmi hiánya váratlanul nőtt, mert az AI-hoz kapcsolódó kereslet rekordmagasságba lökte az importot.",
-     "title": "Rekordra nőtt az amerikai áruimport, szélesedett a kereskedelmi hiány",
-     "url": "https://www.investing.com/news/economic-indicators/us-goods-trade-deficit-unexpectedly-widens-in-september-4979180",
-     "verified": true
-    },
-    {
-     "category": "Globális piacok",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com",
-     "summary": "Az Investing.com szerint a lengyel zloty a legalacsonyabb árfolyamára esett 2023 novembere óta. A régiós valuták gyengülése a forintra is hatással lehet.",
-     "title": "A lengyel zloty 2023 novembere óta a leggyengébb szinten",
-     "url": "https://www.investing.com/news/forex-news/polish-zloty-falls-to-weakest-level-since-november-2023-93CH-4978728",
-     "verified": true
-    },
-    {
-     "category": "Nyersanyagok és geopolitika",
-     "impact": "negatív",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Investing.com",
-     "summary": "Az Investing.com szerint az arany ára szerdán csökkent, mert a Fed bár változatlanul hagyta a kamatot, nem adott egyértelmű jelzést a következő lépésről. A piac a friss inflációs adatot várja.",
-     "title": "Az arany esik a Fed-döntés után, a PCE-adatra várnak a befektetők",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/gold-slips-fed-holds-rates-015115459.html",
-     "verified": true
-    },
-    {
-     "category": "Nyersanyagok és geopolitika",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters egy iráni tisztviselőre hivatkozva azt írta, hogy Teherán csak elfogadhatatlan ötleteket lát a háború lezárására tett legújabb közvetítésben. Az olaj eközben az iráni diplomácia és a megújuló támadási kockázatok között ingadozik.",
-     "title": "Irán szerint az újabb közvetítői javaslatokban csak elfogadhatatlan elemek vannak",
-     "url": "https://www.investing.com/news/commodities-news/iran-sees-only-unacceptable-ideas-in-latest-mediation-to-end-war-official-says-4979005",
-     "verified": true
-    },
-    {
-     "category": "Nyersanyagok és geopolitika",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint a Világbank a közel-keleti háború és más sokkok miatt a nyersanyagárak 23%-os idei emelkedésére számít.",
-     "title": "A Világbank szerint 2026-ban 23%-kal emelkednek a nyersanyagárak a közel-keleti háború miatt",
-     "url": "https://www.investing.com/news/economic-indicators/world-bank-sees-commodity-prices-up-23-in-2026-due-to-middle-east-war-other-shocks-4979537",
-     "verified": true
-    },
-    {
-     "category": "Nyersanyagok és geopolitika",
-     "impact": "pozitív",
-     "origin": "yahoo",
-     "source": "Yahoo Finance",
-     "summary": "A Petrobras 3,512 millió hordónyi olajegyenértékű napi termelést jelentett, ami 11,7%-kal több az egy évvel korábbinál. A növekedést a brazil sósziklaalatti (pre-salt) mezők bővülése hajtotta.",
-     "title": "Rekordot döntött a Petrobras olaj- és gáztermelése a harmadik negyedévben",
-     "url": "https://finance.yahoo.com/energy/articles/petrobras-oil-gas-output-jumps-010500840.html",
-     "verified": true
-    },
-    {
-     "category": "Nyersanyagok és geopolitika",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint a Phillips 66 a finomítási marzsok erősödésének köszönhetően rekord negyedéves nyereséget közölt.",
-     "title": "Rekordnegyedéves profitot ért el a Phillips 66 a finomítói üzletágban",
-     "url": "https://www.investing.com/news/stock-market-news/phillips-66-posts-record-quarterly-profit-on-refining-strength-4980528",
-     "verified": true
-    },
-    {
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Samsung Electronics előzetes adatai szerint a harmadik negyedéves működési eredmény rekordnak számító 107,4 billió won, ami az első 100 billió won feletti negyedév egy dél-koreai cégnél. A növekedést a memóriachipek, köztük a HBM iránti kereslet hajtja. A piac a becslések egy részét ennél magasabbra várta.",
-     "symbols": [],
-     "title": "Rekordnyereséget jelentett a Samsung a harmadik negyedévben az AI-chipboom miatt",
-     "url": "https://www.investing.com/news/stock-market-news/samsung-posts-record-profit-in-q3-on-ai-chip-boom-4981289",
-     "verified": true
-    },
-    {
-     "category": "Vállalatok és technológia",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters (értesülés)",
-     "summary": "A Reuters névtelen forrásokra hivatkozva azt közölte, hogy az amerikai igazságügyi minisztérium versenyjogi szempontból érdeklődik az Nvidia 12,9 milliárd dolláros Hugging Face-felvásárlása iránt. Hivatalos megerősítést nem találtunk, a minisztérium és az Nvidia álláspontja nem ismert.",
-     "symbols": [
-      "NVDA"
-     ],
-     "title": "Értesülések szerint a DOJ vizsgálja az Nvidia 12,9 milliárd dolláros Hugging Face-vásárlását",
-     "url": "https://www.investing.com/news/stock-market-news/nvidia-faces-doj-antitrust-scrutiny-over-129b-hugging-face-deal-reuters-says-4980539",
-     "verified": true
-    },
-    {
-     "category": "Vállalatok és technológia",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters (értesülés)",
-     "summary": "A Reuters exkluzív értesülése szerint az amerikai kereskedelmi hatóság (FTC) a személyre szabott árazásról kér adatokat több nagy cégtől, köztük a Walmarttól, az Ubertől és a Deltától. Az FTC augusztusban tett javaslatot a személyre szabott árazás átláthatóságára.",
-     "symbols": [
-      "WMT",
-      "UBER",
-      "DAL"
-     ],
-     "title": "Értesülések szerint az FTC adatokat kér a Walmarttól, az Ubertől és a Deltától a személyre szabott árazásról",
-     "url": "https://www.investing.com/news/stock-market-news/exclusiveus-ftc-demands-walmart-uber-delta-and-others-hand-over-data-on-personalized-pricing-4980434",
-     "verified": true
-    },
-    {
-     "category": "Vállalatok és technológia",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint az amerikai hatóságok a xinjiangi kényszermunkához fűződő kapcsolatokra hivatkozva megtiltották három kínai genomikai cég termékeinek behozatalát, köztük a BGI Genomics és az MGI Tech árut.",
-     "title": "Az USA betiltotta a BGI Genomics és az MGI Tech importját a xinjiangi kényszermunka miatt",
-     "url": "https://www.investing.com/news/stock-market-news/us-bans-imports-from-three-chinese-genomics-companies-citing-forced-labor-4979357",
-     "verified": true
-    },
-    {
-     "category": "Vállalatok és technológia",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · The Information (értesülés)",
-     "summary": "A Reuters a The Information értesülésére hivatkozva azt írja, hogy a két kínai AI-cég az OpenAI Astra modelljét használta saját modelljei tanításához. Az OpenAI és az érintett cégek reakciója a cikkből nem derül ki.",
-     "title": "The Information: a DeepSeek és a Moonshot az OpenAI GPT-6 Astra modelljét használta a legújabb modelljei tanítására",
-     "url": "https://www.investing.com/news/stock-market-news/deepseek-moonshot-used-openaisgpt6-astra-to-train-latest-models-the-information-reports-4981380",
-     "verified": true
-    },
-    {
-     "category": "Vállalatok és technológia",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint Utah állam bűnvádat emelt a Kalshi előrejelzési piac ellen, mert szerinte az illegális szerencsejátékot népszerűsít.",
-     "title": "Utah büntetőeljárást indított a Kalshi ellen illegális szerencsejáték népszerűsítése miatt",
-     "url": "https://www.investing.com/news/stock-market-news/utah-criminally-charges-kalshi-with-promoting-illegal-gambling-4981217",
-     "verified": true
-    },
-    {
-     "category": "Vállalatok és technológia",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters · Yahoo Finance",
-     "summary": "A Reuters szerint a FedEx negyedéves nyeresége meghaladta a várakozást, a működési marzsok azonban csökkentek, ezért a részvény gyengült. A Yahoo-hírfolyam szerint a negyedéves EPS 3,74 dollár volt a várt 3,34 ellenében, a kilátások pedig lehúzták az árfolyamot.",
-     "title": "A FedEx vártnál nagyobb negyedéves profitot jelentett, de a marzsok romlottak és a részvény esik",
-     "url": "https://www.investing.com/news/stock-market-news/fedex-forecasts-annual-profit-above-estimates-posts-higher-quarterly-earnings-on-better-pricing-volumes-4980618",
-     "verified": true
-    },
-    {
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint a Honeywell repülőgépipari üzletága a vártnál jobb negyedéves eredményt közölt, és feljebb vitte a második féléves szabad pénzáramlási előrejelzését.",
-     "title": "A Honeywell Aerospace emelte a második féléves cash flow-kilátását és a várakozás fölött teljesített",
-     "url": "https://www.investing.com/news/stock-market-news/honeywell-aerospace-lifts-2026-secondhalf-free-cash-forecast-declares-dividend-4980623",
-     "verified": true
-    },
-    {
-     "category": "Vállalatok és technológia",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint a Ford alapnyeresége (core profit) a harmadik negyedévben enyhén emelkedett, annak ellenére, hogy a nyersanyagok drágultak.",
-     "title": "A Ford harmadik negyedéves alaperedménye kissé nőtt, a nyersanyagköltségek emelkedése ellenére",
-     "url": "https://www.investing.com/news/stock-market-news/fords-thirdquarter-core-profit-ticks-higher-despite-rising-commodity-costs-4980617",
-     "verified": true
-    },
-    {
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint az Airbus fenntartotta éves célkitűzéseit, és az év végi szállításnövekedéstől várja a teljesítést. Az Investing.com szerint az első kilenc hónapban a rendelések 115%-kal nőttek.",
-     "title": "Az Airbus tartja éves célját, az év végi szállítási hullámra számít",
-     "url": "https://www.investing.com/news/stock-market-news/airbus-holds-annual-targets-bets-on-yearend-delivery-surge-4980299",
-     "verified": true
-    },
-    {
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint a Chipotle negyedéves bevétele meghaladta az elemzői várakozást, a vendégforgalom továbbra is erős.",
-     "title": "A Chipotle a várakozásnál nagyobb negyedéves forgalmat ért el",
-     "url": "https://www.investing.com/news/stock-market-news/chipotle-beats-quarterly-sales-expectations-on-resilient-demand-4980716",
-     "verified": true
-    },
-    {
-     "category": "Vállalatok és technológia",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint az Apple első érintőképernyős laptopjait mutatta be egy termékbemutató-sorozat részeként; a gépek ára magas.",
-     "title": "Az Apple először mutatott be érintőképernyős laptopokat",
-     "url": "https://www.investing.com/news/stock-market-news/apple-expected-to-show-first-touchscreen-laptops-amid-product-blitz-4978532",
-     "verified": true
-    },
-    {
-     "category": "Figyelőlista",
-     "impact": "pozitív",
-     "origin": "yahoo",
-     "source": "Yahoo Finance",
-     "summary": "A Yahoo-hírfolyamban megjelent elemzés szerint a Ripple hétfőn szövetségi chartert szerzett, kedden a BNY-vel és a Robinhooddal, szerdán a Coinbase-szel jelentett be együttműködést, mindez a New York-i Swell konferenciához időzítve. A cikk 900 millió dolláros éves bevételi ütemet is említ.",
-     "symbols": [
-      "XRP"
-     ],
-     "title": "A Ripple szövetségi charterhez jutott, újabb partnerségeket jelentett be (BNY, Robinhood, Coinbase)",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/charter-hand-ripple-built-week-001304281.html",
-     "verified": true
-    },
-    {
-     "category": "Magyarország",
-     "impact": "semleges",
-     "source": "Portfolio · Pénzcentrum",
-     "summary": "A pénzügyminiszter által felvázolt kormányzati terv szerint az infláció az idei 1,7%-ról jövőre 3%-ra emelkedhet, a költségvetési hiányt 2030-ra 3% alá szorítanák az euró bevezetésének támogatására. A Pénzcentrum is beszámolt a tervről, amely kiadáscsökkentést is tartalmaz. A wiiw előrejelzése szerint idén a hiány 7,6% lehet a GDP-hez képest, a kormány 7,5%-os célja fölött.",
-     "title": "Kármán András: 2030-ig 3% alá szorítanák a hiányt, jövőre 3%-ra gyorsulhat az infláció",
-     "url": "https://www.portfolio.hu/gazdasag/20261028/karman-andras-felvazolta-mik-a-kormany-tervei-2030-ig-872450",
-     "verified": true
-    },
-    {
-     "category": "Magyarország",
-     "impact": "semleges",
-     "source": "Portfolio (nem megerősített)",
-     "summary": "A Portfolio értesülése szerint a jövő január 1-jére tervezett, inflációhoz kötött jövedékiadó-emelés július 1-jére csúszna. A költségvetési kiesést 15–20 milliárd forintra becsülik. Más forrás egyelőre nem erősítette meg.",
-     "title": "Értesülés: csendben eltolná a kormány az üzemanyagok adóemelését, 15–20 milliárd forintos költségvetési hatással",
-     "url": "https://portfolio.hu/uzlet/20261028/csendben-belenyul-az-uzemanyagok-adozasaba-a-kormany-872494",
-     "verified": false
-    },
-    {
-     "addedAt": "2026-10-29T06:50:00Z",
-     "category": "Nyersanyagok és geopolitika",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com",
-     "summary": "A PetroChina nettó nyeresége 51,84 milliárd jüanra nőtt (előző év: 42,65 milliárd), a bevétel mintegy 10%-kal, 793,6 milliárd jüanra emelkedett. A hongkongi részvény 3,2%-ot erősödött. A cég az első a kínai nagy hármasból, amely jelentett.",
-     "symbols": [],
-     "title": "A PetroChina harmadik negyedéves nyeresége 22%-kal nőtt az olajárak miatt",
-     "url": "https://www.investing.com/news/stock-market-news/petrochina-shares-rise-as-q3-profit-surges-on-strong-oil-prices-4981479",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T06:50:00Z",
-     "category": "Nyersanyagok és geopolitika",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com · Aker BP közlemény",
-     "summary": "Az Aker BP nyeresége 986 millió dollár (1,56 $/részvény) volt a várt 614 millió ellenében, de a többletet egy Valhall és Wisting eszközökhöz kötődő értékvesztés-visszaírás adta (adózás előtt 870 millió, adózás után 262 millió dollár). A működési eredmény a várakozás szintjén maradt, a 380–400 ezer hordós termelési célt megtartották.",
-     "symbols": [],
-     "title": "Az Aker BP harmadik negyedéves nyeresége meghaladta a várakozást a leírás-visszafordítás miatt",
-     "url": "https://www.investing.com/news/earnings/aker-bp-q3-profit-tops-forecast-on-870-million-writedown-reversal-4981492",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T06:50:00Z",
-     "category": "Globális piacok",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Korea JoongAng Daily",
-     "summary": "A Samsung rekord negyedéves üzemi nyereséget (107,4 billió won) közölt, de a hátralévő akár 75 billió won részvényesi juttatás részleteit csak a januári igazgatósági ülés után mondja el. A részvény napközben akár 6,6%-ot esett, a Kospi mintegy 2,8–3,1%-ot gyengült, az SK Hynix előző napi bejelentése mellett.",
-     "symbols": [],
-     "title": "A Samsung részvénye 5–6,6%-ot esett, a Kospi 3% körül zuhant: a rekordprofit mellett késik a részvényesi visszajuttatási terv",
-     "url": "https://www.investing.com/news/stock-market-news/asia-stocks-fall-as-alphabet-samsung-results-disappoint-more-tech-earnings-loom-4981441",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T06:50:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "negatív",
-     "source": "Yahoo Finance · SiliconANGLE, CNBC",
-     "summary": "A korrigált EPS 2,67 dollár volt a várt 3,02 ellenében, a bevétel 127,58 milliárd dollár a várt 128,22 helyett; a keresési hirdetési bevétel is elmaradt. A Google Cloud bevétele a duplájára, 30,71 milliárd dollárra nőtt, a lekötött állomány 561 milliárd dollár. A szabad cash flow mintegy 9 milliárd dollár negatív volt, a CFO szerint 2027-ben jelentősen nő a beruházás.",
-     "symbols": [
-      "GOOGL"
-     ],
-     "title": "Az Alphabet mindkét sorban elmaradt a várttól, a részvény mintegy 9%-ot esett tőzsdezárás után",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-misses-revenue-expectations-shares-013333509.html",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T06:50:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "source": "CNBC · SiliconANGLE",
-     "summary": "A korrigált EPS 4,89 dollár (várt: 4,73), a bevétel 92,28 milliárd dollár (várt: 90,69), az Azure bevétele 33,17 milliárd dollár. A beruházás 45,2 milliárd dollár volt, a vártnál kevesebb; a szabad cash flow 27%-kal, 18,6 milliárd dollárra csökkent.",
-     "symbols": [
-      "MSFT"
-     ],
-     "title": "A Microsoft felülmúlta a várakozásokat: az Azure 48%-kal nőtt, a részvény 3–4%-ot erősödött tőzsdezárás után",
-     "url": "https://www.cnbc.com/2026/10/28/microsoft-msft-q1-earnings-report-2027.html",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T08:40:00Z",
-     "category": "Nyersanyagok és geopolitika",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Shell harmadik negyedéves kiigazított eredménye 10,81 milliárd dollár lett, a 2022 óta legjobb negyedéves érték, és meghaladta az elemzői várakozást. A rekordmagas finomítói árrések mellett a cég a visszavásárlást 3-ról 5 milliárd dollárra emelte.",
-     "symbols": [
-      "SHEL"
-     ],
-     "title": "A Shell vártnál nagyobb, 10,8 milliárd dolláros negyedéves profitot ért el, és 5 milliárd dolláros részvény-visszavásárlást indít",
-     "url": "https://www.investing.com/news/stock-market-news/shell-beats-expectations-with-108-billion-profit-hikes-buybacks",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T08:40:00Z",
-     "category": "Nyersanyagok és geopolitika",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com",
-     "summary": "A francia olajcég harmadik negyedéves kiigazított nettó eredménye az előző negyedévhez képest 51%-kal emelkedett, és meghaladta a mintegy 8,3 milliárd dolláros elemzői átlagot. Negyedévente 2,5 milliárd dolláros visszavásárlást tervez.",
-     "symbols": [
-      "TTE"
-     ],
-     "title": "A TotalEnergies kiigazított negyedéves nyeresége 51%-kal, 9,1 milliárd dollárra nőtt a finomítói árrések és a gázárak miatt",
-     "url": "https://www.investing.com/news/earnings/totalenergies-q3-adjusted-net-income-jumps-51-on-refining-margins-gas-prices",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T08:40:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Lloyds adózás előtti eredménye mintegy 2,33 milliárd font volt, a tavalyi alacsony bázist a motorfinanszírozási céltartalék nyomta. A költségvetés a banki adópótlékot 3%-ról 6%-ra emeli 15 hónapra; a bank tartja éves céljait.",
-     "symbols": [],
-     "title": "A Lloyds harmadik negyedéves adózás előtti nyeresége a duplájára, 2,3 milliárd fontra nőtt, miközben a brit bankokra magasabb adó vár",
-     "url": "https://www.investing.com/news/stock-market-news/lloyds-reports-thirdquarter-profit-rise-as-britains-banks-face-higher-taxes",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T08:40:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com",
-     "summary": "A Haleon mostantól mintegy 2,5%-os organikus bevételnövekedést vár a korábbi 3–5% helyett; a harmadik negyedéves organikus növekedés 2,6% volt. A 500 millió font további részvény-visszavásárlásra szolgál. A kilátást egyelőre főleg az Investing.com cikke közli.",
-     "symbols": [],
-     "title": "A Haleon mérsékelte 2026-os növekedési kilátását a gyengébb megfázás- és influenzaszezon miatt, 500 millió font visszavásárlást jelentett be",
-     "url": "https://www.investing.com/news/earnings/haleon-trims-2026-growth-outlook-as-weaker-cold-and-flu-demand-prompts-500-mln-4981655",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T08:40:00Z",
-     "category": "Figyelőlista",
-     "impact": "semleges",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Stocktwits (Tim Farrar szakértői jegyzete)",
-     "summary": "Tim Farrar műholdas szakértő szerint az Amazon hamarosan felvásárolhatja a Viasatot, és az AST megkísérelt ellenajánlatot összeállítani, ez utóbbit másodkézből hallotta. Bejelentett üzlet nincs; a SpaceX az EchoStar maradék üzletének megvételét akár a jövő héten bejelentheti.",
-     "symbols": [
-      "AMZN",
-      "ASTS",
-      "VSAT",
-      "SPCX"
-     ],
-     "title": "Értesülések szerint az Amazon megvehetné a Viasatot, az AST SpaceMobile pedig ellenajánlaton dolgozik",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-could-buy-viasat-ast-071520080.html",
-     "verified": false
-    },
-    {
-     "addedAt": "2026-10-29T08:40:00Z",
-     "category": "Magyarország",
-     "impact": "negatív",
-     "source": "Economx · Pénzcentrum",
-     "summary": "Reggel 7 órai jegyzések szerint az euró 367,02, a dollár 329,53, a svájci frank 397,50 forintba került. A forint a dollárral szemben 1,7%-kal, a frankkal szemben 2,6%-kal gyengébb a hónap eleji szintnél.",
-     "symbols": [],
-     "title": "A forint csütörtök reggel gyengébben állt az októberi kezdésnél: az euró 367 forint körül, a dollár 329,5 forint körül mozgott",
-     "url": "https://www.economx.hu/tozsde/2026/10/29/forint-arfolyam-dollar-euro-svajci-frank-devizakereskedelem/",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T10:45:00Z",
-     "category": "Globális piacok",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters szerint a Nasdaq-határidők csúsztak, mert a nagy techcégek vegyes gyorsjelentései kétségeket ébresztenek az AI-vel kapcsolatos befektetések iránt. Az Alphabet elmaradt a várttól, a Microsoft viszont felülmúlta azt.",
-     "symbols": [
-      "QQQ"
-     ],
-     "title": "Zuhannak a Nasdaq-határidősök, a vegyes Big Tech-eredmények próbára teszik az AI-kereskedést",
-     "url": "https://www.investing.com/news/economy-news/nasdaq-futures-slide-as-mixed-big-tech-results-test-ai-trade-4981842",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T10:45:00Z",
-     "category": "Globális piacok",
-     "impact": "semleges",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Investing.com",
-     "summary": "Az amerikai főindexek határidősei vegyesek, miközben a befektetők a megacap techcégek friss eredményeit értékelik. A piacot emellett a Fed-elnök Warsh AI-ról és kamatokról szóló megnyilatkozása is mozgatja.",
-     "symbols": [
-      "QQQ",
-      "VOO"
-     ],
-     "title": "Alphabet- és Microsoft-gyorsjelentések, Warsh az AI-ról és a kamatokról – mi mozgatja ma a piacot",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-microsoft-earnings-focus-warsh-092810907.html",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T10:45:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com",
-     "summary": "Az Aixtron árfolyama mintegy 8%-kal emelkedett, miután a cég a harmadik negyedéves beszámolóban a teljesítményelektronikai rendelések fellendülését jelezte. A cég korábbi előzetes adatai szerint a rendelésállomány a várakozások fölött alakult.",
-     "symbols": [],
-     "title": "Az Aixtron részvénye 8%-ot ugrott, mert helyreállnak a teljesítményelektronikai megrendelések",
-     "url": "https://www.investing.com/news/stock-market-news/aixtron-sees-power-electronics-orders-start-to-recover-in-q3-93CH-4981616",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T10:45:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com",
-     "summary": "A Campari harmadik negyedéves eladásai jobbak lettek a vártnál, a részvény azonban mintegy 5%-ot gyengült az amerikai piaci kilátások miatt.",
-     "symbols": [],
-     "title": "A Campari értékesítése meghaladta a várakozást, de a részvény 5%-ot esett az amerikai kilátások miatt",
-     "url": "https://www.investing.com/news/stock-market-news/campari-sales-beat-estimates-but-stock-slips-on-us-outlook-4980495",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T10:45:00Z",
-     "category": "Nyersanyagok és geopolitika",
-     "impact": "semleges",
-     "source": "FinanceFeeds (nem megerősített) · WSJ, NYT, IBTimes",
-     "summary": "A WSJ és a NYT szerint J. D. Vance levelet küldött Mohszen Rezaeinek, az iráni biztonsági tanács vezetőjének a tárgyalások újraindítására; a levelet Trump jóváhagyta, bár ő maga azt mondta, nem utasította Vancet a kapcsolatfelvételre. A Brent csütörtökön 1–2%-ot esett 114 dollár körüli szintre, a WSJ szerint viszont Washington a Gulf-államokat egy november 3. utáni lehetséges rövid katonai kampányra készülésre kérte.",
-     "symbols": [],
-     "title": "Vance levélben próbálja újraindítani az iráni tárgyalásokat, a Brent 114 dollár körül jár",
-     "url": "https://financefeeds.com/brent-crude-oil-price-114-20-thursday-vance-iran-letter-gdp-pce-day-bull-120-bear-108/",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T12:52:00Z",
-     "category": "Figyelőlista",
-     "impact": "pozitív",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Investing.com · CNBC",
-     "summary": "A Lilly harmadik negyedéves bevétele 24,4 milliárd dollár volt (+39% éves alapon), a korrigált EPS 7,48 dollár; az LSEG konszenzusa a CNBC szerint 6,26 dollár EPS és 22,61 milliárd dollár bevétel volt. A cég 91–92 milliárd dollárra emelte az éves bevételi célt, a korrigált EPS-célt viszont 35–36 dollárra mérsékelte a felvásárlásokhoz kötött 4,57 dolláros részvényenkénti IPR&D-költség miatt. A részvény az előpiacon 4% felett állt.",
-     "symbols": [
-      "LLY"
-     ],
-     "title": "Az Eli Lilly a várakozásnál jobb eredményt jelentett, és emelte az éves bevételi kilátását",
-     "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-jumps-earnings-beat-112629990.html",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T12:52:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com · DoorDash közlemény",
-     "summary": "A DoorDash és a Maplebear (Instacart) végleges megállapodást kötött: a vételár részvényenként 65 dollár, ami 26% prémium az október 22-i záráshoz képest, a részvénytőke értéke mintegy 17 milliárd dollár. A vételár legalább 75%-a készpénz, az Instacart igazgatósága egyhangúlag jóváhagyta. Az ügylet várhatóan versenyhatósági vizsgálatot kap.",
-     "symbols": [
-      "DASH",
-      "CART"
-     ],
-     "title": "A DoorDash 17 milliárd dollárért megvásárolja az Instacartot",
-     "url": "https://ir.doordash.com/news/news-details/2026/DoorDash-to-Acquire-Instacart-to-Help-Local-Stores-Win/default.aspx",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T12:52:00Z",
-     "category": "Jegybankok",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com · Yahoo Finance · CNBC",
-     "summary": "Christine Lagarde az EKB közlése szerint 2027. február 7-én lemond, nyolc hónappal a mandátuma lejárta előtt. António Costa, az Európai Tanács elnöke szerint az utód kiválasztása azonnal megkezdődik; a sajtóértesülések szerint Klaas Knot és Pablo Hernández de Cos az esélyesek. A bejelentés az EKB mai kamatdöntése előtt érkezett.",
-     "symbols": [],
-     "title": "Lagarde 2027. február 7-én távozik az EKB éléről, az utódlás folyamata azonnal elindul",
-     "url": "https://www.cnbc.com/2026/10/29/lagarde-ecb-stand-down.html",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T12:52:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Investing.com · Reuters",
-     "summary": "A Caterpillar korrigált EPS-e 7,20 dollár volt (előző év: 4,95), a Wall Street átlagosan 7,06 dollárra számított; a bevétel 17%-kal, 20,7 milliárd dollárra nőtt, az üzemi marzs 20,4%. A Yahoo szerint az erős számok sem nyugtatták meg a piacot.",
-     "symbols": [
-      "CAT"
-     ],
-     "title": "A Caterpillar harmadik negyedéves eredménye felülmúlta a várakozást",
-     "url": "https://finance.yahoo.com/m/cba440d5-44c0-3d31-8d30-1c1664866f59/caterpillar%E2%80%99s-strong-earnings.html",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T12:52:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Investing.com",
-     "summary": "A spanyol energiacég harmadik negyedéves korrigált nettó nyeresége meghaladta az elemzői várakozást, és a társaság növelte a részvényesi kifizetéseket. A részvény 2,9%-ot emelkedett.",
-     "symbols": [],
-     "title": "A Repsol a várakozásnál jobb eredményt jelentett, növelte a visszavásárlást és az osztalékot",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/repsol-beats-estimates-buyback-dividend-110013747.html",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T14:50:00Z",
-     "category": "Globális piacok",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A harmadik negyedévben az amerikai gazdaság évesítve 3,4%-kal nőtt a második negyedévi 2,2% után (BEA első becslés). A szeptemberi PCE-árindex havi 0,5%-kal, éves alapon 3,6%-kal emelkedett, a maginfláció 0,3% havi és 3,1% éves. A heti első munkanélküli-segély kérelmek száma 194 ezerre csökkent, a várt 199 ezer alatt; a piac a decemberi Fed-kamatemelést is lehetségesnek tartja.",
-     "symbols": [],
-     "title": "Gyorsult az amerikai növekedés (GDP +3,4%), felpörgött az infláció: a PCE 3,6%-ra nőtt",
-     "url": "https://www.investing.com/news/economy-news/us-inflation-heats-up-in-september-consumer-spending-rises-4983689",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T14:50:00Z",
-     "category": "Jegybankok",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "Az EKB a várakozásoknak megfelelően 2,50%-on tartotta a betéti rátát (irányadó ráta 2,65%, jegybanki hitel 2,90%), és az energiaköltségek miatti növekvő inflációs kockázatra figyelmeztetett. A döntés után az euró az FXStreet szerint 17 havi mélypontra esett a dollárral szemben, az európai tőzsdék közel kéthavi csúcson álltak. A piac a decemberi kamatemelésre is számít.",
-     "symbols": [],
-     "title": "Az EKB változatlanul hagyta a kamatot (betéti ráta 2,50%), az euró 17 havi mélypontra gyengült",
-     "url": "https://www.investing.com/news/economy-news/ecb-keeps-rates-unchanged-but-points-to-mounting-inflation-risk-4983925",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T14:50:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Merck harmadik negyedéves korrigált EPS-e 2,49 dollár volt a várt 2,08 ellenében, bevétele 18,09 milliárd dollár a várt 17,31 milliárdhoz képest (LSEG). A Keytruda eladásai 6%-kal nőttek 8,6 milliárd dollárra, a Gardasil 14%-kal. A cég a teljes éves korrigált EPS-célt 2,77–2,82 dollárra emelte; a növekedés mintegy 550 millió dollárja előrehozott vásárlásokból jött.",
-     "symbols": [],
-     "title": "A Merck felülmúlta a várakozásokat és emelte éves profitkilátását",
-     "url": "https://www.investing.com/news/stock-market-news/merck-tops-thirdquarter-estimates-as-keytruda-gardasil-outperform-4982557",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T16:45:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com · ADT közlemény",
-     "summary": "Az ADT közlése szerint a Thrive Holdings készpénzért, részvényenként 10 dollárért megvásárolja a céget, ami 45,6%-os felár a 6,87 dolláros október 27-i záróárhoz képest. A tőkeérték mintegy 7,6, a vállalati érték 15,3 milliárd dollár. A zárást 2027 első negyedévére várják, a részvényesi jóváhagyás függvényében; a részvény csütörtökön mintegy 34%-ot emelkedett.",
-     "symbols": [
-      "ADT"
-     ],
-     "title": "A Thrive Holdings 7,6 milliárd dollárért felvásárolja az ADT-t, a részvény 34%-ot ugrott",
-     "url": "https://www.investing.com/news/stock-market-news/adt-stock-spikes-34-on-76-billion-takeover-deal-by-josh-kushners-thrive-4984472",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T16:45:00Z",
-     "category": "Jegybankok",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com · Reuters (meg nem nevezett források)",
-     "summary": "A Reuters három, meg nem nevezett EKB-s döntéshozóra hivatkozva azt írja, hogy a december 17-i ülésen a betéti ráta 2,75%-ra emelése szinte biztos, hacsak az energiaárak nem zuhannak be. Az emelést követően a kötvényhozamok miatt szünet jöhet. Az EKB szóvivője nem kívánt nyilatkozni.",
-     "symbols": [],
-     "title": "Értesülések szerint decemberben jöhet az EKB kamatemelése, utána szünet",
-     "url": "https://www.investing.com/news/economy-news/ecb-governors-see-december-hike-likely-followed-by-pause-sources-say-4984636",
-     "verified": false
-    },
-    {
-     "addedAt": "2026-10-29T16:45:00Z",
-     "category": "Jegybankok",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com",
-     "summary": "Az Investing.com beszámolója szerint a monetáris tanács az overnight betéti rátát 19%-ról 20%-ra, a hitelezési rátát 20%-ról 21%-ra emelte. Ez az első emelés 2024 márciusa óta, és meglepetés volt, mert az elemzők tartást vártak.",
-     "symbols": [],
-     "title": "Az egyiptomi jegybank 100 bázisponttal emelte az irányadó kamatot",
-     "url": "https://www.investing.com/news/economy-news/egypts-central-bank-raises-key-interest-rates-by-100-basis-points-93CH-4984496",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T16:45:00Z",
-     "category": "Figyelőlista",
-     "impact": "semleges",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · CoinDesk",
-     "summary": "Az ICE és az OKX közös vállalkozásának október 28-i értesítője szerint a Walmart, az Eli Lilly, a Cigna, a Carnival és az Arcos Dorados sem akarja, hogy részvényei kerüljenek a tervezett platformra. A tiltakozó cégek száma a CoinDesk szerint 38 az eredeti 62-ből. Indoklást nem közöltek, a kereskedés kezdete sem ismert.",
-     "symbols": [
-      "LLY",
-      "WMT"
-     ],
-     "title": "Walmart, Eli Lilly és Cigna is tiltakozott az OKX–ICE tokenizált részvényplatform ellen",
-     "url": "https://www.coindesk.com/business/2026/10/29/walmart-eli-lilly-join-growing-pushback-against-okx-ice-tokenized-stock-plans",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T16:45:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com",
-     "summary": "A Culper Research short pozíciót jelentett be a Cerebras Systemsben, és szerinte a wafer-méretű chipek tényleges élettartama 1,5–2,5 év, a cég pedig az áprilisi S-1-ben 3–5 évre nyújtotta a feltételezett használati időt. A jelentés részben névtelen volt alkalmazottakra és ügyfelekre épül, a Culper maga is véleménynek nevezi. A részvény mintegy 4–6%-ot esett; a cég nem reagált.",
-     "symbols": [
-      "CBRS"
-     ],
-     "title": "A Culper Research shortolja a Cerebrast: szerinte a lapka élettartama csak 1,5–2,5 év",
-     "url": "https://www.investing.com/news/stock-market-news/cerebras-systems-stock-after-the-culper-research-short-report-93CH-4984616",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T16:45:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com",
-     "summary": "A Boliden működési eredménye 5416 millió svéd korona volt (egy éve 3237), a FactSet-konszenzus mintegy 4498 millió volt. A bevétel 30,4 milliárd korona. A magasabb réz- és cinkárak hajtották a növekedést, de a szabad cash flow 1121 millióra esett 2284-ről.",
-     "symbols": [],
-     "title": "A Boliden harmadik negyedéves működési eredménye 5,4 milliárd koronára nőtt, a várakozás fölé",
-     "url": "https://www.investing.com/news/company-news/boliden-q3-2026-slides-record-profit-driven-by-strong-metal-prices-93CH-4984648",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T18:40:00Z",
-     "category": "Figyelőlista",
-     "impact": "pozitív",
-     "source": "CoinTelegraph · Benzinga",
-     "summary": "Az NYSE tulajdonosa, az Intercontinental Exchange amerikai szabályozott örökös határidős (perp) piacot tervez a Trade[XYZ] Hyperliquid-alapú piacaira; az indításhoz szabályozói jóváhagyás kell. Stanley Druckenmiller befektetőként üdvözölte a lépést, Elon Musk egy szavas, „Interesting” megjegyzéssel továbbosztotta. A HYPE a források szerint nagyjából 13–20%-ot emelkedett a gyengélkedő kriptopiacon.",
-     "symbols": [
-      "HYPE"
-     ],
-     "title": "A Hyperliquid (HYPE) árfolyama jelentősen szárnyal: az ICE amerikai szabályozott örökös határidős piacot indítana a Trade[XYZ] Hyperliquid-piacaira",
-     "url": "https://cointelegraph.com/markets/hype-price-all-time-high-ice-us-hyperliquid-perps",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T18:40:00Z",
-     "category": "Figyelőlista",
-     "impact": "semleges",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Decrypt",
-     "summary": "A Decrypt szerint a Deribit bitcoin-opcióinak nagyjából harmada jár le pénteken, egy nappal azután, hogy a Fed változatlanul hagyta a kamatot, két tisztviselő pedig emelésre szavazott. A lejárat körül megnőhet az árfolyam-ingadozás.",
-     "symbols": [
-      "BTC"
-     ],
-     "title": "Pénteken járnak le a Deribit bitcoin-opciós pozíciói: mintegy 11 milliárd dollár, a Fed-szünet után",
-     "url": "https://decrypt.co/382171/11-billion-bitcoin-options-expire-tomorrow-what-means?.tsrc=rss",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T18:40:00Z",
-     "category": "Figyelőlista",
-     "impact": "negatív",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Decrypt",
-     "summary": "A Glassnode adatai szerint a bitcoin árfolyama közel jár az amerikai azonnali ETF-ek birtokosainak átlagos vételi árához. A 85 ezer dollár felett vásárolt, mintegy 4 millió BTC ellenállást jelenthet a visszapattanásnak.",
-     "symbols": [
-      "BTC"
-     ],
-     "title": "Glassnode: 4 millió bitcoin gazdát cserélt 85 ezer dollár felett, ez korlátozhatja a felépülést",
-     "url": "https://decrypt.co/382161/4m-bitcoin-bought-above-85k-could-cap-recovery-glassnode?.tsrc=rss",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T18:40:00Z",
-     "category": "Figyelőlista",
-     "impact": "pozitív",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Investing.com",
-     "summary": "A Bank of America továbbra is vételt javasol a Micronra 1550 dolláros célárral, ami az idézett cikk szerint jóval a jelenlegi, 877,55 dolláros árfolyam felett van. A bank elemzése szerint a Micron a memóriaszektor legjobb választása.",
-     "symbols": [
-      "MU"
-     ],
-     "title": "A Bank of America a memóriachip-szektor első számú ajánlásának nevezte a Micront, célár 1550 dollár",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-top-stock-172808901.html",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T18:40:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Crocs közleménye szerint a 2026-os kilátásokat bevétel és eredmény oldalon is felemelte (a harmadik emelés az évben), a vállalati bevételnövekedést mostantól kb. 3%-ra várja. A HEYDUDE bevétele 6%-kal, a Crocs-márkáé 4%-kal nőtt; a cég a negyedévben mintegy 250 millió dollárnyi saját részvényt vásárolt vissza.",
-     "symbols": [
-      "CROX"
-     ],
-     "title": "A Crocs emelte éves előrejelzését, a HEYDUDE-márka visszatért a növekedéshez, a részvény ugrik",
-     "url": "https://www.investing.com/news/stock-market-news/crocs-shares-surge-on-raised-forecast-as-heydude-turnaround-gains-traction-4984820",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T18:40:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A cég közleménye szerint a nettó bevétel kb. 9,8 milliárd dollár volt, 14%-kal több az előző évinél, a korrigált egy részvényre jutó eredmény 5,31 dollár. Az elemzői várakozás nagyjából 9,65 milliárd dollár bevétel és 5,15–5,16 dollár EPS volt, így a jelentés meghaladta azt; a fogyasztói kiadások kitartása támogatta az eredményt.",
-     "symbols": [
-      "MA"
-     ],
-     "title": "A Mastercard negyedéves jelentése erős: bevétel kb. 9,8 milliárd dollár (+14%), korrigált EPS 5,31 dollár",
-     "url": "https://www.investing.com/news/economy-news/mastercard-caps-strong-quarter-for-card-giants-as-consumer-spending-holds-up-4984830",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T18:40:00Z",
-     "category": "Jegybankok",
-     "impact": "semleges",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Investing.com",
-     "summary": "Az Investing.com szerint a jegybank csütörtökön 50 bázisponttal emelte a kamatot 16,5%-ra, hogy lehorgonyozza a romló inflációs várakozásokat. Az indok a háborús logisztikai zavarok és a magasabb energiaárak okozta árnyomás. A megelőző, szeptember 18-tól érvényes ráta 16,0% volt.",
-     "symbols": [],
-     "title": "Az Ukrán Nemzeti Bank 50 bázisponttal 16,5%-ra emelte az irányadó kamatot a háborús inflációs kockázatok miatt",
-     "url": "https://finance.yahoo.com/economy/policy/articles/national-bank-ukraine-lifts-key-164330816.html",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T18:40:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Reuters beszámolója szerint a General Motors 220 millió dollárt fizet annak a vádnak a lezárására, hogy megsértette a fogyasztók adatvédelmi jogait. A korábbi, a vezetési adatok eladásával kapcsolatos FTC-határozat és egy kaliforniai megegyezés (12,75 millió dollár) is ismert; a 220 millió dolláros egyezséget külön forrás nem erősítette meg.",
-     "symbols": [
-      "GM"
-     ],
-     "title": "A GM 220 millió dollárt fizet a fogyasztói adatvédelmi vádak rendezésére",
-     "url": "https://www.investing.com/news/stock-market-news/gm-to-pay-220-million-to-settle-allegations-it-violated-consumers-privacy-4984760",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T18:40:00Z",
-     "category": "Vállalatok és technológia",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Perrigo 8-K-bejelentése szerint az ár 40 millió dollár készpénz a zárásnál és legfeljebb 135 millió dollár teljesítményfüggő kifizetés 2030-ig. Az üzletág az utolsó négy negyedévben 380 millió dollár árbevételt hozott, a cég 2026 negyedik negyedévétől megszűnő tevékenységként mutatja ki.",
-     "symbols": [
-      "PRGO"
-     ],
-     "title": "A Perrigo eladja csecsemőtápszer-üzletágát a MeridianMade-nek, legfeljebb 175 millió dollárért",
-     "url": "https://www.investing.com/news/stock-market-news/perrigo-to-sell-infant-formula-business-to-meridianmade-for-up-to-175-million-4984765",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T20:39:49Z",
-     "category": "Figyelőlista",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters · Yahoo Finance",
-     "summary": "Az amerikai részvényindexek csökkentek, a kommunikációs szolgáltatások szektor zuhant az Alphabet gyenge jelentése után. A befektetőket ismét az AI-célú tőkekiadások mértéke aggasztja.",
-     "symbols": [
-      "GOOGL",
-      "QQQ",
-      "VOO"
-     ],
-     "title": "A Wall Street esik: az Alphabet bevételi csalódása újra felélesztette az AI-beruházásoktól való félelmeket",
-     "url": "https://www.investing.com/news/economy-news/wall-street-slides-as-alphabet-revenue-miss-revives-ai-capex-jitters-4984885",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T20:39:49Z",
-     "category": "Figyelőlista",
-     "impact": "negatív",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · Motley Fool",
-     "summary": "Értesülések szerint a Marvell közel áll egy nagy optikai üzlethez, a részvényesek azonban attól tartanak, mennyire hígítja ez a meglévő tulajdonosok részesedését.",
-     "symbols": [
-      "MRVL"
-     ],
-     "title": "A Marvell részvénye mintegy 12%-ot esik: a Lumentum-felvásárlás árától tartanak a befektetők",
-     "url": "https://www.fool.com/investing/2026/10/29/why-marvell-stock-is-down-today/",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T20:39:49Z",
-     "category": "Figyelőlista",
-     "impact": "negatív",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · 247WallSt",
-     "summary": "A Samsung profitcsalódása nyomán a memóriaszektor eladási hullámba került, az SK Hynix 3%-ot esett, a Western Digital is gyengült. A Sandisk a saját gyorsjelentése előtt áll.",
-     "symbols": [
-      "MU"
-     ],
-     "title": "A Sandisk és a Micron 5%-ot esik: a Samsung-csalódás lehűtötte a memóriachip-rallit",
-     "url": "https://247wallst.com/investing/2026/10/29/sandisk-and-micron-slide-5-as-samsung-miss-cools-memory-rally-ahead-of-sandisk-earnings-sk-hynix-falls-3-western-digital-dips/",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T20:39:49Z",
-     "category": "Figyelőlista",
-     "impact": "semleges",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · 247WallSt",
-     "summary": "A Ripple 900 millió dolláros éves bevételt vetít előre, az XRP szerepéről azonban alig beszél; a friss partnerségek más irányra utalnak.",
-     "symbols": [
-      "XRP"
-     ],
-     "title": "A Ripple szerint évi 900 millió dolláros bevétel felé tart, de nem mondja meg, ebből mennyi függ az XRP-től",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/10/29/ripple-is-heading-for-900-million-in-annual-revenue-how-much-of-it-depends-on-xrp/",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T20:39:49Z",
-     "category": "Kripto",
-     "impact": "semleges",
-     "origin": "yahoo",
-     "source": "Yahoo Finance",
-     "summary": "A Strategy bejelentése szerint a jövő héten kezdi a napi osztalékfizetést.",
-     "symbols": [
-      "MSTR",
-      "BTC"
-     ],
-     "title": "A Strategy a jövő héttől napi osztalékot fizet",
-     "url": "https://finance.yahoo.com/m/84650033-0bad-3b95-8083-9b692eaba5b5/strategy%27s-bitcoin-bazooka-is.html",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T20:39:49Z",
-     "category": "Nyersanyagok és geopolitika",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com",
-     "summary": "A hírek szerint az elnök fontolgatja a konfliktus kiélezését, a vezérkari főnök pedig a Fehér Házban egyeztetett.",
-     "symbols": [],
-     "title": "Trump az iráni eszkaláció lehetőségét mérlegeli, miközben a legfőbb amerikai tábornok ritka látogatást tett a Fehér Házban",
-     "url": "https://www.investing.com/news/economy-news/trump-weighs-iran-escalation-as-top-us-general-makes-rare-white-house-visit-4984927",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T20:39:49Z",
-     "category": "Nyersanyagok és geopolitika",
-     "impact": "semleges",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "Az olajárak a napot lejjebb zárták, mert a tárgyalási remények részben ellensúlyozták a közel-keleti ellátási kockázatokat.",
-     "symbols": [],
-     "title": "Az olajár csökkenéssel zárt: a diplomáciai remények ellensúlyozták a közel-keleti kínálati aggodalmakat",
-     "url": "https://www.investing.com/news/commodities-news/us-oil-prices-fall-as-investors-gauge-risks-to-mideast-supply-4981268",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T20:39:49Z",
-     "category": "Vállalatok és technológia",
-     "impact": "pozitív",
-     "origin": "yahoo",
-     "source": "Yahoo Finance · TIKR",
-     "summary": "A Terrestar Solutions megállapodott, hogy tervezett kanadai műholdrendszerét összekapcsolja az Equatysszel, a Viasat és a Space42 közös vállalkozásával.",
-     "symbols": [
-      "VSAT"
-     ],
-     "title": "A Viasat 7%-ot ugrott: a Terrestar az Equatys műholdas vállalkozás első szuverén partnere",
-     "url": "https://www.tikr.com/blog/viasat-soars-7-as-terrestar-becomes-first-sovereign-shell-for-its-equatys-satellite-venture?ref=yahoofinance&.tsrc=rss",
-     "verified": true
-    },
-    {
-     "addedAt": "2026-10-29T20:39:49Z",
-     "category": "Kripto",
-     "impact": "negatív",
-     "origin": "investing",
-     "source": "Investing.com · Reuters",
-     "summary": "A Polymarket közlése szerint a platform jelentős kiesést szenvedett, ezért a kereskedési műveleteket felfüggesztették.",
-     "symbols": [],
-     "title": "A Polymarket nagyobb leállást jelentett, felfüggesztette a kereskedést",
-     "url": "https://www.investing.com/news/stock-market-news/polymarket-reports-major-outage-suspends-trading-actions-4984887",
-     "verified": true
-    }
-   ],
-   "markets": [
-    {
-     "change": "",
-     "group": "Kamat",
-     "name": "Fed célsáv",
-     "note": "Október 28-án változatlan (10–2; két tag emelést kért)",
-     "value": "3,75–4,00%"
-    },
-    {
-     "change": "",
-     "group": "Kamat",
-     "name": "EKB betéti ráta",
-     "note": "Szeptember 10-én +25 bp; ma 14:15-kor döntés",
-     "value": "2,50%"
-    },
-    {
-     "change": "",
-     "group": "Kamat",
-     "name": "MNB alapkamat",
-     "note": "Október 20-án változatlan",
-     "value": "5,50%"
-    }
-   ],
-   "summary": "A Fed szerdán 10–2 arányban változatlanul, 3,75–4,00%-on hagyta a kamatot; Warsh szerint 2027-től nyolc helyett hét kamatdöntő ülés lesz. Az Alphabet gyengébb eredménye az ázsiai tőzsdéket és a Wall Street határidős jegyeit is lefelé húzta, az arany csökken, a bitcoin 80 ezer dollár alá csúszott. A Samsung rekordnyereséget közölt, a Bloomberg szerint a Marvell a Lumentum megvételéről tárgyal. Ma az EKB kamatdöntése, az amerikai GDP- és PCE-adat, valamint a Lilly, az Amazon és az Intel gyorsjelentése várható; Magyarországon a pénzügyminiszter középtávú tervet vázolt fel.",
-   "updatedAt": "2026-10-29T20:39:49Z",
-   "watchlist": []
   }
  ],
  "watchlist": [
@@ -76394,13 +76024,13 @@
    "id": "2026-12-30-us-fomc-minutes"
   },
   {
-   "actual": "",
+   "actual": "49,5",
    "country": "Kína",
    "date": "2026-12-31",
    "event": "Kína hivatalos (NBS) feldolgozóipari BMI (december)",
-   "forecast": "",
+   "forecast": "49,5",
    "importance": 2,
-   "note": "Az NBS a BMI-t a hónap utolsó napján teszi közzé (NBS 2026-os közzétételi naptár).",
+   "note": "A nem feldolgozóipari mutató 50,0 pont lett (november: 49,7).",
    "previous": "49,4 (november)",
    "source": "NBS · Financecalendar",
    "symbols": [],
@@ -76460,7 +76090,7 @@
    "id": "2026-12-31-hu-vagyonado"
   },
   {
-   "actual": "",
+   "actual": "Életbe lépett; kisebb megsértésekkel vádolják egymást a felek",
    "country": "Ukrajna",
    "date": "2026-12-31",
    "event": "Újévi tűzszünet Oroszország és Ukrajna között (dec. 31.–jan. 2.)",
@@ -76581,6 +76211,41 @@
    "actual": "",
    "country": "USA",
    "date": "2027-01-01",
+   "event": "Megszűnik Dél-Afrika és Ruanda amerikai vámkedvezménye (AGOA)",
+   "forecast": "",
+   "importance": 1,
+   "note": "",
+   "previous": "",
+   "source": "USTR · Reuters",
+   "symbols": [],
+   "time": "",
+   "type": "Politika",
+   "url": "https://www.investing.com/news/economic-indicators/trump-ends-rwanda-and-south-africas-beneficiary-trade-status-from-january-1-5108454",
+   "id": "2027-01-01-us-agoa-end"
+  },
+  {
+   "actual": "",
+   "country": "USA",
+   "date": "2027-01-01",
+   "event": "Életbe lép Kalifornia törvénye a 16 év alattiak közösségimédia-használatáról",
+   "forecast": "",
+   "importance": 1,
+   "note": "A bíró december 30-án elutasította a Google, a Meta és a TikTok kérelmét.",
+   "previous": "",
+   "source": "Reuters",
+   "symbols": [
+    "GOOGL",
+    "META"
+   ],
+   "time": "",
+   "type": "Politika",
+   "url": "https://www.investing.com/news/stock-market-news/us-judge-rejects-google-meta-tiktok-challenge-to-california-youth-law-5108419",
+   "id": "2027-01-01-us-california-ab1709"
+  },
+  {
+   "actual": "",
+   "country": "USA",
+   "date": "2027-01-01",
    "event": "Várhatóan törvényerőre emelkedik a Kínának szánt MI-chipek exportját szigorító törvény (Trump aláírása nélkül)",
    "forecast": "",
    "importance": 3,
@@ -76595,6 +76260,22 @@
    "type": "Politika",
    "url": "https://www.yahoo.com/news/politics/articles/trump-allow-export-control-bill-004244528.html",
    "id": "2027-01-01-us-chip-bill-deadline"
+  },
+  {
+   "actual": "",
+   "country": "USA",
+   "date": "2027-01-01",
+   "event": "Életbe lép a 15%-os amerikai vám a finomított réz importjára",
+   "forecast": "",
+   "importance": 2,
+   "note": "A vám 2028. január 1-jén 30%-ra nő.",
+   "previous": "",
+   "source": "Fehér Ház · Reuters",
+   "symbols": [],
+   "time": "",
+   "type": "Politika",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+   "id": "2027-01-01-us-copper-tariff"
   },
   {
    "actual": "",
@@ -77877,6 +77558,22 @@
   },
   {
    "actual": "",
+   "country": "USA",
+   "date": "2027-02-01",
+   "event": "ISM feldolgozóipari BMI (január)",
+   "forecast": "",
+   "importance": 2,
+   "note": "",
+   "previous": "",
+   "source": "ISM",
+   "symbols": [],
+   "time": "16:00",
+   "type": "Makroadat",
+   "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+   "id": "2027-02-01-us-ism-mfg"
+  },
+  {
+   "actual": "",
    "country": "Eurózóna",
    "date": "2027-02-02",
    "event": "Infláció, január (gyorsbecslés, éves)",
@@ -77906,6 +77603,22 @@
    "type": "Makroadat",
    "url": "https://www.bls.gov/schedule/2027/02_sched.htm",
    "id": "2027-02-02-us-jolts"
+  },
+  {
+   "actual": "",
+   "country": "USA",
+   "date": "2027-02-03",
+   "event": "ISM szolgáltatóipari BMI (január)",
+   "forecast": "",
+   "importance": 2,
+   "note": "",
+   "previous": "",
+   "source": "ISM",
+   "symbols": [],
+   "time": "16:00",
+   "type": "Makroadat",
+   "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+   "id": "2027-02-03-us-ism-services"
   },
   {
    "actual": "",
