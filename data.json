@@ -1,5 +1,5 @@
 {
- "builtAt": "2027-01-01T09:55:41Z",
+ "builtAt": "2027-01-01T17:55:41Z",
  "digests": [
   {
    "calendar": [
@@ -206,7 +206,7 @@
      "category": "Vállalatok és technológia",
      "impact": "semleges",
      "important": true,
-     "source": "AP · CNBC · Particle",
+     "source": "AP · CNBC · Particle · Investing.com · Reuters",
      "summary": "Trump nem írta alá a jogszabályt, de engedte, hogy aláírás nélkül törvény legyen belőle. A fejlett MI-chipek eladása engedélyhez kötött, és szigorodnak a büntetések is. A részletszabályokat a kereskedelmi minisztériumnak még ki kell dolgoznia, elemzők szerint az Nvidia eredményére kicsi lehet a hatás.",
      "symbols": [
       "NVDA",
@@ -454,7 +454,7 @@
      "category": "Figyelőlista",
      "impact": "negatív",
      "origin": "yahoo",
-     "source": "Yahoo Finance · Motley Fool · crypto.news",
+     "source": "Yahoo Finance · Motley Fool · crypto.news · Investing.com",
      "summary": "A bitcoin nem tudta megtartani a csütörtöki emelkedést, péntekre 50 ezer dollár alá csúszott vissza. Az ether és az XRP is 3% körül esett egy nap alatt. Az okok között az iráni feszültséget, a dráguló olajat és az emelkedő amerikai hozamokat említik.",
      "symbols": [
       "BTC",
@@ -641,7 +641,7 @@
      "category": "Figyelőlista",
      "impact": "negatív",
      "origin": "yahoo",
-     "source": "Yahoo Finance · Motley Fool · The Defiant",
+     "source": "Yahoo Finance · Motley Fool · The Defiant · Cryptonews",
      "summary": "A bitcoin 2025 után 2026-ot is veszteséggel zárta; két egymást követő veszteséges évre korábban nem volt példa. A Coinbase kriptotőzsde részvénye még nagyobbat, mintegy 57%-ot esett az év során. Az okok között a Fed kamatemeléseit és a bitcoinalapokból kiáramló pénzt említik.",
      "symbols": [
       "BTC",
@@ -849,6 +849,725 @@
      "title": "Rekordévet zártak az indiai autógyártók, de a Maruti decembere gyenge lett",
      "url": "https://www.aninews.in/news/business/automakers-report-strong-annual-sales-growth-in-2026-hyundai-kia-post-record-volumes20270101115951/",
      "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T11:34:39+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters · CnEVPost",
+     "summary": "A kínai gyártó nagyjából annyi autót adott el 2026-ban, mint egy évvel korábban. A külföldi eladás 76,5%-kal, 1,8 millió fölé emelkedett. Decemberben 483 860 autót értékesített, ez 15%-kal több az egy évvel korábbinál, de 3%-kal kevesebb a novemberinél.",
+     "symbols": [],
+     "title": "Nem nőttek tovább a BYD eladásai: 4,6 millió autó 2026-ban, de a külföld 76%-kal ugrott",
+     "url": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T11:34:39+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "source": "Quartz · CMS-adatok",
+     "summary": "Január 1-jén léptek életbe az amerikai állami egészségbiztosító újabb alkudott árai. A Novo Nordisk szereinél (Ozempic, Wegovy, Rybelsus) ez havi 274 dollár, 71%-kal kevesebb a 2024-es 959 dolláros listaárnál. Az árak régóta ismertek voltak; a betegek által fizetett összeg a biztosítási csomagtól függ.",
+     "symbols": [
+      "NVO"
+     ],
+     "title": "Mától él 15 gyógyszer alkudott Medicare-ára, az Ozempic és a Wegovy 274 dollár",
+     "url": "https://qz.com/15-drugs-getting-medicare-price-cuts-2027",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T11:34:39+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "source": "Asumetech · SmartScope",
+     "summary": "Szakblogok szerint december 31-én lejárt a Gemini 3.8 Flash bevezető ára. Január 1-jétől egymillió bemeneti token 0,75 helyett 1,50 dollárba, a kimeneti 3,75 helyett 7,50 dollárba kerül. A cikkek a Google árlistájára hivatkoznak, de abban eltérnek, pontosan mely modelleket érinti a változás.",
+     "symbols": [
+      "GOOGL"
+     ],
+     "title": "Kétszeresére nőtt a Google egyik MI-modelljének ára a fejlesztőknek",
+     "url": "https://asumetech.com/2027/01/01/gemini-3-8-flash-3-6-flash-api-price-increase-january-1/",
+     "verified": false
+    },
+    {
+     "addedAt": "2027-01-01T12:34:59+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A legfejlettebb MI-modellek fejlesztőinek január 1-jétől 72 órán belül jelenteniük kell az államnak a kritikus biztonsági eseményeket, közvetlen életveszélynél 24 órán belül. Az évi 500 millió dollárnál nagyobb bevételű cégekre további kötelezettségek is vonatkoznak. Illinoisban ugyanezen a napon hasonló törvény lépett életbe.",
+     "symbols": [
+      "ANT",
+      "SPCX"
+     ],
+     "title": "Életbe lépett New York MI-biztonsági törvénye: 72 órán belül jelenteni kell a súlyos eseteket",
+     "url": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T12:34:59+01:00",
+     "category": "Kripto",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · BeInCrypto",
+     "summary": "Az arany 2013 óta a legrosszabb évét zárta, az aranytokeneket tartó tárcák száma mégis több mint kétszeresére, 565 ezerre nőtt. Sok tárcában csak néhány dollárnyi token van, és egy embernek több tárcája is lehet. A kereslet tartósságáról a Tether következő adatai adhatnak képet.",
+     "symbols": [],
+     "title": "Rekordot ért el az aranyalapú tokenek tulajdonosainak száma, pedig az arany 17%-ot esett 2026-ban",
+     "url": "https://beincrypto.com/tokenized-gold-demand-2026-price-drop/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T12:34:59+01:00",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "source": "AFP · ISW · Kiprinform",
+     "summary": "Az AFP az amerikai ISW kutatóintézet adatai alapján nettó 70 négyzetkilométernél kisebb területnyereséget számolt, 2025-ben ez még több mint 4800 volt. Ukrajna szeptember óta nagyjából 150 négyzetkilométert foglalt vissza. Más módszerrel dolgozó elemzők ennél nagyobb orosz előrenyomulást mértek.",
+     "symbols": [],
+     "title": "Alig haladt előre Oroszország Ukrajnában 2026-ban, 2022 óta ez a legkisebb éves területnyerése",
+     "url": "https://www.kiprinform.com/en/news/isw-russia-gained-less-than-70-sq-km-in-ukraine-in-2026-its-smallest-advance-since-2022/",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T12:34:59+01:00",
+     "category": "Magyarország",
+     "impact": "semleges",
+     "source": "Privátbankár · Adózóna",
+     "summary": "Az alapösszeg havi bruttó 51 760 forintról 77 640 forintra nőtt a 2027-es költségvetés alapján. Az emelt összegű és a kiemelt ápolási díj is ugyanilyen arányban emelkedik. Az emelést korábban bejelentették.",
+     "symbols": [],
+     "title": "50%-kal emelkedett az ápolási díj januártól",
+     "url": "https://privatbankar.hu/cikkek/makro/szinte-minden-magyart-erint-ezek-az-ev-elso-napjanak-nagy-valtozasai.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T13:35:04+01:00",
+     "category": "Kripto",
+     "impact": "negatív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters · Cointelegraph",
+     "summary": "A Binance Wallet biztonsági incidens miatt felfüggesztette a Relay láncok közötti átutalási szolgáltatását, és azt kéri, hogy a felhasználók vonják vissza a Relaynek adott engedélyeiket. A saját ügyfeleinél nem talált veszteséget. ZachXBT kriptonyomozó 10,9 millió dollárra becsüli a kárt, ezt a Relay nem erősítette meg; a cég szerint a felhasználók pénze nincs veszélyben.",
+     "symbols": [],
+     "title": "Leállt a Relay kriptohíd egy feltételezett, 10,9 millió dolláros támadás után, a Binance Wallet is letiltotta",
+     "url": "https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T13:35:04+01:00",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "source": "Xinhua · Anadolu · Rudaw",
+     "summary": "Az iráni hadsereg és a Forradalmi Gárda haditengerészete pénteken két-két „szabálysértő” tankerről közölte, hogy aknára futott és kigyulladt; nem világos, hogy ugyanazokról a hajókról van-e szó. Az iráni állítást független forrás nem igazolta. Az amerikai pénzügyminiszter egy nappal korábban hazugságnak nevezte az aknákról szóló iráni közléseket, a BIMCO hajózási szövetség szakértője szerint pedig a hajókat drónok és rakéták találják el.",
+     "symbols": [],
+     "title": "Irán: újabb olajszállító hajók futottak aknára a Hormuzi-szorosnál, nyugaton kétlik az állítást",
+     "url": "https://english.news.cn/20270101/0332be9c16144142898a5271e870d186/c.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T13:35:04+01:00",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "source": "TRT World · Express Tribune · WANA",
+     "summary": "Az iráni külügyi szóvivő pénteken jelentette be, hogy a pakisztáni, a török, az egyiptomi, a szaúdi és a katari külügyminiszter érkezik Teheránba. A téma a térség biztonsága és a bizalom erősítése lesz. Pontos időpontot nem közölt, sajtóhírek szerint már vasárnap sor kerülhet a találkozóra.",
+     "symbols": [],
+     "title": "Öt ország külügyminiszterét várja Teherán regionális biztonsági tárgyalásra",
+     "url": "https://www.trtworld.com/article/877e840ca715",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T13:35:04+01:00",
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "source": "HDFC Sky · The Hawk · Indian Opinion",
+     "summary": "A Sensex 0,12%-kal 82 154,55 pontra, a Nifty 50 pedig 0,14%-kal 25 275,50 pontra csökkent. A hangulatot a dráguló olaj és a közel-keleti feszültség rontotta, a napközbeni esés nagy részét azonban ledolgozták az indexek. Az autógyártók erősödtek, az állami bankok és az olajcégek gyengültek.",
+     "symbols": [],
+     "title": "Enyhe mínuszban zárta az év első napját az indiai tőzsde",
+     "url": "https://hdfcsky.com/news/market-close-report-today-january-1-2027-sensex-nifty-edge-lower-on-first-trading-day-of-2027-as-oil-boils",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T13:35:04+01:00",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "CNA (Tajvan)",
+     "summary": "A tajvani CNA hírügynökség pénteki cikke piaci értesülésekre hivatkozik; más, ellátási lánci források kisebb, 3–6%-os emelésről írtak. Az ok az MI miatti erős kereslet, valamint az alapanyagok, a berendezések és a külföldi gyárak növekvő költsége. A TSMC nem kommentálta a hírt; január 14-én tart befektetői konferenciát.",
+     "symbols": [
+      "TSM"
+     ],
+     "title": "Értesülés: 5–10%-kal emelheti fejlett chipjeinek gyártási árát a TSMC az első negyedévben",
+     "url": "https://www.cna.com.tw/news/afe/202701010115.aspx",
+     "verified": false
+    },
+    {
+     "addedAt": "2027-01-01T13:35:04+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "source": "crypto.news · Darkfost",
+     "summary": "A Darkfost néven publikáló kriptoelemző adatai szerint az esésre fogadók 20,01, az emelkedésre fogadók 23,31 milliárd dollárnyi pozícióját számolták fel kényszerből a határidős piacon. A bitcoin a 2025-ös csúcsától a decemberi mélypontjáig 67,6%-ot esett. A számok egyetlen elemzésből származnak.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "Elemzés: 20 milliárd dollárnyi, bitcoin esésére fogadó pozíciót zártak ki kényszerből 2026-ban",
+     "url": "https://crypto.news/bitcoin-short-liquidations-20b-2026/",
+     "verified": false
+    },
+    {
+     "addedAt": "2027-01-01T13:35:04+01:00",
+     "category": "Magyarország",
+     "impact": "semleges",
+     "source": "MVM Next · Világgazdaság · Agroinform",
+     "summary": "Az energiahivatal döntése alapján nőtt a fix elosztói alapdíj, és csökkentek a fogyasztás után fizetett hálózati díjak. A háztartásoknál az alapdíj emelkedését teljes egészében támogatás ellensúlyozza. Az MVM Next szerint az egy kilowattórára jutó teljes lakossági ár nem változott.",
+     "symbols": [],
+     "title": "Átalakult a villanyszámla január 1-jétől, de a lakosság nem fizet többet az áramért",
+     "url": "https://www.mvmnext.hu/aram/pages/aloldal.jsp?id=16455982",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T14:34:54+01:00",
+     "category": "Magyarország",
+     "impact": "semleges",
+     "source": "Telex · Infostart · Portfolio",
+     "summary": "A miniszterelnök szerint 2027-ben megduplázódik a családi pótlék, bővül a kata, az egészségügyre pedig 510 milliárd forinttal több jut. Az egészségügyi dolgozók bére átlagosan 15%-kal nő. Új alkotmány előkészítését is bejelentette.",
+     "symbols": [],
+     "title": "Magyar Péter újévi beszéde: kétszámjegyű béremelést kap több mint 600 ezer közszolgálati dolgozó",
+     "url": "https://telex.hu/belfold/2027/01/01/magyar-peter-ujevi-beszed-2027",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T14:34:54+01:00",
+     "category": "Magyarország",
+     "impact": "pozitív",
+     "source": "Portfolio · Autónavigátor",
+     "summary": "A holtankoljak.hu adatai szerint január 1-jén a 95-ös benzin literje átlagosan 581, a gázolajé 654 forint. Az árak annak ellenére mérséklődtek, hogy péntektől magasabb az üzemanyagok készletezési díja.",
+     "symbols": [],
+     "title": "Olcsóbb üzemanyaggal indult az év: 3 forinttal csökkent a benzin, 6 forinttal a gázolaj ára",
+     "url": "https://www.portfolio.hu/uzlet/20270101/megjott-a-bejelentes-igy-valtozik-a-benzin-es-a-dizel-ara-886563",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T14:34:54+01:00",
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "source": "XenoSpectrum · N Global News · Asia Today",
+     "summary": "Az éves engedély december 31-én megszűnt, 2027-es hosszabbítást nem jelentettek be. Koreai iparági források szerint a cégeknek mostantól esetenként kell amerikai jóváhagyást kérniük a chipgyártó gépek szállításához. A gyárak működését a lejárat önmagában nem állítja le.",
+     "symbols": [
+      "SKHY"
+     ],
+     "title": "Megújítás nélkül járt le az SK Hynix és a Samsung kínai gyárainak amerikai gépbeszerzési engedélye",
+     "url": "https://xenospectrum.com/en/samsung-sk-hynix-china-fab-license/",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T14:34:54+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "source": "JKN · FnGuide-adatok",
+     "summary": "Az FnGuide december 31-i összesítése szerint az elemzők átlagosan 463 ezer milliárd won üzemi eredményt várnak az SK Hynixtől, 62,6%-kal többet a 2026-ra becsültnél. A Samsunggal együtt ez mintegy 1066 ezer milliárd won. A Seoul Economic Daily ennél kisebb, 1041 ezer milliárdos közös összeget írt, ezért a pontos szám bizonytalan.",
+     "symbols": [
+      "SKHY"
+     ],
+     "title": "Elemzői várakozás: 2027-ben több mint 60%-kal nőhet az SK Hynix üzemi eredménye",
+     "url": "https://news.jkn.co.kr/editions/english/post/1219857",
+     "verified": false
+    },
+    {
+     "addedAt": "2027-01-01T15:34:19+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com · Stifel",
+     "summary": "Az elemzőház orvosokkal beszélgetett a Glaukos Epioxa nevű kezeléséről, és ezután megerősítette vételi ajánlását a részvényre. Az Epioxa a szaruhártya kúpos elvékonyodását (keratoconus) kezeli, és 2026 márciusa óta rendelhető az Egyesült Államokban.",
+     "symbols": [
+      "GKOS"
+     ],
+     "title": "Stifel: marad a vételi ajánlás a Glaukosra az új szemészeti kezelésről tartott orvosi panel után",
+     "url": "https://www.investing.com/news/analyst-ratings/stifel-reiterates-buy-on-glaukos-stock-after-epioxa-physician-panel-93CH-5109682",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T15:34:19+01:00",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "crypto.news",
+     "summary": "A crypto.news szerint a HYPE január 1-jén 69,42 dollárról 72,12 dollárig emelkedett. A Hyperliquid kereskedési díjakból működő alapja éjfél óta nagyjából 63 ezer tokent vett vissza, több mint 4,4 millió dollárért. Az adatokat független forrásból nem sikerült megerősíteni.",
+     "symbols": [
+      "HYPE"
+     ],
+     "title": "Értesülés: 72 dollár közelébe kapaszkodott vissza a HYPE, 4,4 millió dollárért vásárolt vissza tokent a Hyperliquid alapja",
+     "url": "https://crypto.news/hyperliquid-price-72-hype-buybacks/",
+     "verified": false
+    },
+    {
+     "addedAt": "2027-01-01T15:34:19+01:00",
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "source": "TokenPost · crypto.news · DefiLlama-adatok",
+     "summary": "A lejárat nélküli határidős ügyletek heti forgalma 1,67 milliárd dollárra csökkent a Solanára épülő tőzsdéken, ez 19,6%-os visszaesés egy hét alatt a DefiLlama adatai szerint. A SOL árfolyama közben 60 dollár körül tartja magát.",
+     "symbols": [
+      "SOL"
+     ],
+     "title": "2024 januárja óta nem volt ilyen alacsony a határidős forgalom a Solana hálózatán",
+     "url": "https://www.tokenpost.com/news/investing/85127",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T16:34:39+01:00",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "impacts": [
+      {
+       "impact": "pozitív",
+       "symbol": "XDW0"
+      },
+      {
+       "impact": "pozitív",
+       "symbol": "XOM"
+      }
+     ],
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "A Brent 7,1%-kal, hordónként 90,33 dollárra drágult december 31-én, miután kiderült, hogy Trump újabb Irán elleni csapásokat mérlegel. Az elemzés szerint kevés az olajkészlet a világban, ezért egy új fennakadás gyorsan mozgathatja az árakat. Ez az Exxon 2027-es eredményének kedvezhet.",
+     "symbols": [
+      "XDW0",
+      "XOM"
+     ],
+     "title": "7%-ot ugrott a Brent, 90 dollár felett zárta 2026-ot",
+     "url": "https://www.tikr.com/blog/oil-ends-2026-with-little-stock-buffer-as-brent-jumps-7-thats-good-news-for-exxon?ref=yahoofinance&tlnk=yf-270101-r76g2cwv&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T16:34:39+01:00",
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "Bill Ackman befektető szerint Dario Amodeinek „tiszta vizet kell öntenie a pohárba” a Claude Desktopban futtatott, korábban nem közölt teszt ügyében. Az Anthropic szerint ez csalásmegelőzési kísérlet volt, amely december 15. és 27. között a fiókok kevesebb mint 10%-át érintette. A cikk szerint a bankok is óvatosabbak lehetnek a cég eszközeivel.",
+     "symbols": [
+      "ANT"
+     ],
+     "title": "Ackman magyarázatot követel az Anthropic vezérétől a rejtett követőteszt miatt",
+     "url": "https://www.tikr.com/blog/bill-ackman-says-dario-amodei-needs-to-come-clean-banks-could-think-twice-about-anthropics-tracking-tool?ref=yahoofinance&tlnk=yf-270101-vq98cv4r&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T16:34:39+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "impacts": [
+      {
+       "impact": "pozitív",
+       "symbol": "ASML"
+      }
+     ],
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TheStreet",
+     "summary": "Az SK Hynix december 30-i bejelentése szerint 6,53 milliárd euróért vesz chipgyártó gépeket az ASML-től, két évre szóló megállapodásban. A rendelés részben ellensúlyozhatja, ha az amerikai szabályok visszafogják az ASML kínai eladásait. Elemzők szerint a kockázatot nem szünteti meg teljesen.",
+     "symbols": [
+      "SKHY",
+      "ASML"
+     ],
+     "title": "Nagyjából 7 milliárd dolláros SK Hynix-rendelés ad védelmet az ASML-nek a kínai korlátozásokkal szemben",
+     "url": "https://www.thestreet.com/technology/asml-sk-hynix-order-congress-china?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T16:34:39+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St.",
+     "summary": "Tom Suozzi amerikai képviselő azt mondta, azért vált meg chiprészvényei egy részétől, hogy ne vonják el a figyelmet a munkáról. Egy másik számláján még vannak Nvidia-papírok. A bizottság, amelynek tagja, az Nvidia kínai kapcsolatait vizsgálja.",
+     "symbols": [
+      "NVDA"
+     ],
+     "title": "Nvidia-részvényeket adott el egy képviselő, akinek bizottsága a céget vizsgálja",
+     "url": "https://247wallst.com/investing/2027/01/01/a-congressman-on-the-panel-investigating-nvidia-just-sold-nvidia-stock/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T16:34:39+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "A louisianai képviselő november 9-én három részletben adott el Nvidia-papírokat. A legnagyobb tétel 5 és 25 millió dollár közötti, a másik kettő egyenként 1 és 5 millió dollár közötti volt. Az amerikai képviselőknek csak értéksávot kell megadniuk, pontos összeget nem.",
+     "symbols": [
+      "NVDA"
+     ],
+     "title": "Cleo Fields képviselő is Nvidia-részvények eladását jelentette",
+     "url": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T16:34:39+01:00",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "source": "CoinGabbar",
+     "summary": "A CoinGabbar szerint a hálózat december 31-én rekordhónapot jelentett a stabilkripto-átutalásoknál, de pontos számot nem közölt. A lap arról is ír, hogy elindult az Afterglow nevű, kvantumtámadás elleni eszköz tesztváltozata, amelyet külső cég még nem vizsgált át. Más forrás ezt egyelőre nem erősítette meg.",
+     "symbols": [
+      "SOL"
+     ],
+     "title": "Értesülés: rekordhónapot zárt a stabilkripto-forgalom a Solanán",
+     "url": "https://www.coingabbar.com/en/solana-news-stablecoin-record-quantum-tool",
+     "verified": false
+    },
+    {
+     "addedAt": "2027-01-01T16:34:39+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "source": "Novo Nordisk · Mercer · NewsNation",
+     "summary": "A Novo Nordisk január 1-jétől minden adagnál 675 dollárra csökkentette a Wegovy, az Ozempic és a Rybelsus listaárát. Ez a Wegovynál körülbelül 50, az Ozempicnél 35%-os csökkentés. A lépést még februárban bejelentették, és a saját zsebből fizetők árait nem érinti.",
+     "symbols": [
+      "NVO"
+     ],
+     "title": "Mától havi 675 dollár a Wegovy és az Ozempic amerikai listaára",
+     "url": "https://www.novonordisk-us.com/media/press-releases/novo-nordisk-lowers-wegovy-ozempic-list-price.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T17:35:09+01:00",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St. · Chip Dispatch",
+     "summary": "Ugyanannak a cégnek a két részvénye egészen mást hozott. A New Yorkban forgó papír az év elején még mintegy 23%-kal drágább volt a tajvaninál, ez a felár év végére nagyjából 4%-ra olvadt. A tajvani dollár gyengülése is rontotta a dollárban számolt hozamot.",
+     "symbols": [
+      "TSM"
+     ],
+     "title": "39%-ot nyert 2026-ban a TSMC tajvani részvénye, az amerikai papír csak 12%-ot",
+     "url": "https://247wallst.com/investing/2027/01/01/tsmcs-taiwan-shares-beat-its-u-s-shares-39-to-12-in-2026/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T17:35:09+01:00",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "Baker arra számít, hogy a SpaceX a modell sikere miatt több számítási kapacitást tart meg magának. A TIKR cikke szerint ez az Nvidiának mindenképp kedvező, mert a SpaceX, a CoreWeave és a Nebius is az ő chipjeire épít. Ez egy befektető véleménye, nem céges bejelentés.",
+     "symbols": [
+      "SPCX",
+      "NVDA"
+     ],
+     "title": "Gavin Baker befektető: a piac alulértékeli a Grok 5-öt, ez az Nvidiának is jó hír",
+     "url": "https://www.tikr.com/blog/grok-5-feels-underappreciated-by-the-market-per-gavin-baker-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-234c7v8m&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T17:35:09+01:00",
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · BeInCrypto",
+     "summary": "A Stoxx 600 euróban közel 12%-ot nyert, és megelőzte a Wall Streetet. Az euró viszont nagyjából 10%-ot gyengült a dollárhoz képest, így az amerikai befektetőknek osztalék nélkül 1%-nál is kevesebb maradt.",
+     "symbols": [
+      "MEUD"
+     ],
+     "title": "Dollárban alig ért valamit az európai tőzsdék 2026-os emelkedése",
+     "url": "https://beincrypto.com/american-investors-miss-europe-stock-rally/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T17:35:09+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Motley Fool",
+     "summary": "A kiberbiztonsági papírokat az hajtotta, hogy a Google elismerte: MI-modelljeinek kódját ellopták, és egy amerikai állam kibertámadások miatt vészhelyzetet hirdetett. A SentinelOne árfolyama 2025 vége óta több mint kétszeresére nőtt.",
+     "symbols": [
+      "S"
+     ],
+     "title": "13,7%-ot ugrott a héten a SentinelOne kiberbiztonsági cég részvénye",
+     "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-sentinelone-stock-jumped-this-week/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T17:35:09+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "A TIKR szerint az esés nagy része nem a cégről szólt: az MI-chipgyártók részvényeit általában adták el a befektetők, köztük a Credót és az Nvidiát is.",
+     "symbols": [
+      "ALAB"
+     ],
+     "title": "12%-ot esett egy hónap alatt az Astera Labs",
+     "url": "https://www.tikr.com/blog/astera-labs-is-down-12-in-a-month-what-will-it-take-to-get-alab-stock-back-to-210?ref=yahoofinance&tlnk=yf-270101-99c9v54w&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T17:35:09+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TheStreet",
+     "summary": "Az amerikai hamburgerlánc közlése szerint franchise-éttermeinek összehasonlítható forgalma 20%-kal nőtt a negyedik negyedévben. A cég 2025 májusa óta fogad el bitcoint. Azt nem közölte, hogy a növekedésből mennyi köthető hozzá.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "A bitcoinnal fizetőknek is köszöni legerősebb 2026-os negyedévét a Steak ’n Shake",
+     "url": "https://www.thestreet.com/crypto/markets/92-year-old-burger-chain-thanks-bitcoin-for-its-strongest-2026-quarter?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T17:35:09+01:00",
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "A TA-35 index 0,09%-kal csökkent. A biztosítók, a távközlési és a technológiai cégek gyengültek, a bankok viszont emelkedtek: a Bank Hapoalim 3,45%-ot erősödött.",
+     "symbols": [],
+     "title": "Alig változva zárt az izraeli tőzsde az év első napján",
+     "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-080-5108914",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T17:35:09+01:00",
+     "category": "Magyarország",
+     "impact": "pozitív",
+     "source": "NAV · Pénzcentrum · 444",
+     "summary": "Az új rendszerben a főállású vállalkozók havi 100 ezer forint tételes adót fizetnek, és a cégektől kapott bevétel után 15%-os kiegészítő adó jár, amelyből a tételes adó levonható. A régi kata is megmarad átmenetileg: havi 75 ezer forintba kerül, és csak magánszemélyeknek lehet belőle számlázni.",
+     "symbols": [],
+     "title": "Elindult az új kata: ismét lehet cégeknek számlázni",
+     "url": "https://444.hu/2027/01/01/valtozasok-2027-januar-1-ado-szja-kata-vagyonado-wekerle-program-csaladi-potlek-minimalber-sztradamatrica",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T17:35:09+01:00",
+     "category": "Magyarország",
+     "impact": "pozitív",
+     "source": "Origo · Bankmonitor",
+     "summary": "A Wekerle Plusz konstrukcióban az állam az első öt évben a befizetések 10%-át, évente legfeljebb 120 ezer forintot tesz hozzá. A hatodik évtől 20% jár, évi 240 ezer forintos felső határral. Tíz év alatt így legfeljebb 1,8 millió forint támogatás gyűlhet össze.",
+     "symbols": [],
+     "title": "Januártól visszatér az állami támogatású lakástakarék",
+     "url": "https://bankmonitor.hu/mediatar/cikk/wekerle-lakastakarek-18-millio-forintot-ad-az-allam-10-ev-alatt/",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T17:35:09+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "source": "CBS Sports · Yahoo Sports",
+     "summary": "A kosárlabdacsapatot Josh Kushner és Bob Iger veszi meg, a végleges szerződést csütörtökön írták alá. A Buss család megmaradt 17,8%-os részét is eladja. Az ügyletet még jóvá kell hagynia az NBA-nek.",
+     "symbols": [],
+     "title": "Aláírták a 12,5 milliárd dolláros megállapodást a Los Angeles Lakers eladásáról",
+     "url": "https://cbssports.com/nba/news/lakers-sale-ownership-josh-kushner-bob-iger-mark-walter-jeanie-buss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T17:35:09+01:00",
+     "category": "Figyelőlista",
+     "impact": "negatív",
+     "source": "Blockchain.News",
+     "summary": "A Blockchain.News pénteki technikai elemzése szerint a token erősen túladott, közben a Binance-en új pozíciók épülnek. Az Ondót decemberben a cég vezetéséről szóló bírósági döntés utáni eladások nyomták le. Az előrejelzés egyetlen lap értékelése, nem megerősített.",
+     "symbols": [
+      "ONDO"
+     ],
+     "title": "Elemzés: 0,14 dollárnál fontos szinthez ért az Ondo",
+     "url": "https://blockchain.news/news/20270101-price-prediction-ondo-014-tests-key-support-as-oversold",
+     "verified": false
+    },
+    {
+     "addedAt": "2027-01-01T18:35:13+01:00",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St.",
+     "summary": "A memóriagyártó rekordbevétellel zárta az évet, és 2027-re már minden nagy sávszélességű (HBM) memóriáját eladta. A részvény december 31-én 680,03 dolláron zárt, aznap 2,6%-ot esett.",
+     "symbols": [
+      "MU"
+     ],
+     "title": "139%-ot emelkedett 2026-ban a Micron, de jóval az őszi csúcsa alatt zárt",
+     "url": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T18:35:13+01:00",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St.",
+     "summary": "Az üzemanyagcellákat gyártó cég részvénye 205,54 dolláron zárta az évet, de így is jóval a júniusi csúcsa alatt van. A következő irányt a közelgő gyorsjelentés és a SpaceX-szel kapcsolatos tervek adhatják meg.",
+     "symbols": [
+      "BE"
+     ],
+     "title": "137%-ot ugrott 2026-ban a Bloom Energy az MI-adatközpontok áramigénye miatt",
+     "url": "https://247wallst.com/investing/2027/01/01/bloom-energy-soared-137-in-2026-as-ai-data-centers-lined-up-for-its-fuel-cells-can-be-stock-hit-250-in-2027/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T18:35:13+01:00",
+     "category": "Figyelőlista",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St.",
+     "summary": "Aki tíz éve 1000 dollárt tett a gyógyszergyártó papírjába, annak ma több mint 18 ezer dollárja van. A cikk emlékeztet: a legutóbbi tízéves sorozat után a tizenegyedik év nagy esést hozott.",
+     "symbols": [
+      "LLY"
+     ],
+     "title": "Sorozatban tizedik nyereséges évét zárta az Eli Lilly részvénye",
+     "url": "https://247wallst.com/investing/2027/01/01/ten-winning-years-in-a-row-have-turned-1000-in-eli-lilly-into-more-than-18000/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T18:35:13+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "A Micron már csak azt ígéri, hogy a gyár tisztatere 2028 végére készül el. A SemiAnalysis ebből arra következtet, hogy az első szeletek 2029 közepe táján jöhetnek. A TIKR szerint a lassabb bővítés a cég árrésének kedvezhet, mert az a memóriaáraktól függ.",
+     "symbols": [
+      "MU"
+     ],
+     "title": "SemiAnalysis: később indulhat a Micron második idahói gyára",
+     "url": "https://www.tikr.com/blog/micron-dropped-on-track-for-its-second-idaho-fab-per-semianalysis-thats-good-news-for-microns-margins?ref=yahoofinance&tlnk=yf-270101-8hfx4rq6&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T18:35:13+01:00",
+     "category": "Globális piacok",
+     "impact": "negatív",
+     "impacts": [
+      {
+       "impact": "pozitív",
+       "symbol": "AVGO"
+      },
+      {
+       "impact": "pozitív",
+       "symbol": "NXPI"
+      },
+      {
+       "impact": "negatív",
+       "symbol": "SMH"
+      },
+      {
+       "impact": "negatív",
+       "symbol": "SEMI"
+      }
+     ],
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St. · Chip Dispatch",
+     "summary": "Az NXP 10,21%-kal, a Broadcom 10,15%-kal került feljebb, a másik két nyertes a Monolithic Power és a Texas Instruments volt. A chipgyártókat követő SMH ETF közben mintegy 29%-ot esett. A Broadcomot az MI-hez készített egyedi chipek, az NXP-t az autóipari és gyári vevők segítették.",
+     "symbols": [
+      "AVGO",
+      "SMH",
+      "SEMI",
+      "NXPI"
+     ],
+     "title": "21 nagy chipgyártóból csak 4 emelkedett a negyedik negyedévben, köztük a Broadcom",
+     "url": "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T18:35:13+01:00",
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "impacts": [
+      {
+       "impact": "pozitív",
+       "symbol": "MRNA"
+      },
+      {
+       "impact": "negatív",
+       "symbol": "FICO"
+      }
+     ],
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Investing.com",
+     "summary": "Az index nagyjából 6%-os pluszban zárta az évet, három egymást követő, két számjegyű emelkedés után. A Moderna december végén már több mint 700%-os pluszban járt, a hitelpontszámokat készítő Fair Isaac pedig 60% körüli mínuszban.",
+     "symbols": [
+      "MRNA",
+      "FICO"
+     ],
+     "title": "A Moderna volt 2026 legjobb részvénye az S&P 500-ban, a Fair Isaac a legrosszabbak között végzett",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T18:35:13+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St.",
+     "summary": "A szoftvercég részvénye 81,63 dolláron zárta 2026-ot. Az elemzők többsége továbbra is vételre ajánlja, az átlagos célár 84%-kal van az árfolyam felett. Decemberben ugyanakkor több bank, köztük a Morgan Stanley is csökkentette a célárát.",
+     "symbols": [
+      "NOW"
+     ],
+     "title": "47%-ot esett a ServiceNow, ez a legrosszabb éve a 2012-es tőzsdére lépése óta",
+     "url": "https://247wallst.com/investing/2027/01/01/wall-street-sees-84-upside-in-servicenow-one-of-2026s-worst-stocks/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T18:35:13+01:00",
+     "category": "Kripto",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St.",
+     "summary": "A legnagyobb bitcointartó cég részvényét a bitcoin esése húzta le. Michael Saylor szerint továbbra is minden árszinten vesznek bitcoint, a cég decemberben mégis csendben szüneteltette a vásárlásait.",
+     "symbols": [
+      "MSTR",
+      "BTC"
+     ],
+     "title": "58%-ot zuhant 2026-ban a Strategy, decemberben szünetelt a bitcoinvásárlás",
+     "url": "https://247wallst.com/investing/2027/01/01/i-buy-bitcoin-on-every-floor-says-michael-saylor-strategy-stock-plunged-58-in-2026-as-bitcoins-slide-weighed-on-mstr/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T18:35:13+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "investing",
+     "source": "Investing.com · Reuters",
+     "summary": "A kínai gyártó piaci részesedése egy év alatt 4,6%-ról 8,4%-ra nőtt, közel 244 ezer autóját helyezték forgalomba 2026-ban. Már csak a Fiat, a Volkswagen és a General Motors előzi meg. 2030-ra első akar lenni a brazil piacon.",
+     "symbols": [],
+     "title": "Már a BYD a negyedik legnagyobb autómárka Brazíliában",
+     "url": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T18:35:13+01:00",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "semleges",
+     "source": "The Atlantic · Ukrajinszka Pravda · Ukrinform",
+     "summary": "Az ukrán elnök a The Atlanticnak adott interjúban azt mondta, hogy Oroszország továbbra sem egyezik bele ebbe. Szerinte Putyin az ünnepi tűzszünetekkel csak Trump jóindulatát akarja megtartani.",
+     "symbols": [],
+     "title": "Zelenszkij: Ukrajna elfogadna egy tartós tűzszünetet a mostani frontvonalon",
+     "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070325/",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T18:35:13+01:00",
+     "category": "Magyarország",
+     "impact": "negatív",
+     "source": "BDO · Telex",
+     "summary": "Január 1-jétől a 120 kW-nál erősebb cégautók új adósávokba kerültek, a legmagasabb tétel havi 204 500 forint. A gépjárműadót ezentúl negyedévente csak egyetlen autó után lehet levonni a cégautóadóból.",
+     "symbols": [],
+     "title": "Megdrágultak az erős céges autók: új cégautóadó-sávok 120 kW felett",
+     "url": "https://www.bdo.hu/hu-hu/aktualitasok-blog/blog/cegautoado-2027-savos-ado-120-kw-felett,-egy-autora-szukulo-gepjarmuado-levonas",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T18:35:13+01:00",
+     "category": "Kripto",
+     "impact": "semleges",
+     "source": "Circle (SEC-bejelentés) · TokenPost",
+     "summary": "A USDC stabilkriptót kibocsátó cégnél Jeremy Fox-Geen december 31-én távozott, helyét január 1-jétől átmenetileg Tamara Schulz főkönyvelő vette át. A távozást már szeptemberben bejelentették, és a cég szerint nem számviteli vita áll mögötte.",
+     "symbols": [
+      "CRCL"
+     ],
+     "title": "Ideiglenes pénzügyi vezetővel kezdi az évet a Circle",
+     "url": "https://www.tokenpost.com/news/people/84951",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T18:35:13+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "source": "Lookonchain · ChainCatcher",
+     "summary": "A Lookonchain blokkláncadatai szerint a négy tárca összesen nagyjából 84,5 millió dollárnyi ethert mozgatott meg. Ebből 27 563 ETH felhalmozás volt, a többit kriptotőzsdékről vették ki. A kivétel önmagában nem bizonyít új vásárlást.",
+     "symbols": [
+      "ETH"
+     ],
+     "title": "Értesülés: 53 ezer ethert vett vagy vont ki tőzsdékről négy nagybefektető",
+     "url": "https://www.chaincatcher.com/en/article/2316671",
+     "verified": false
     }
    ],
    "markets": [
@@ -875,7 +1594,7 @@
     }
    ],
    "summary": "Az S&P 500 0,9%-os eséssel, de 6,1%-os éves pluszban zárta 2026-ot, és négy hónapja tart a lejtmenete. Trump 25-ről 35%-ra emeli a kanadai autók vámját, Kína pedig ellenintézkedéseket ígér az autóit kitiltó amerikai törvény miatt. Az amerikai elnök szerint nincs küszöbön újabb csapás Irán ellen. A dél-koreai export a chipeknek köszönhetően rekordot döntött. Itthon január 1-jétől magasabb a minimálbér és a nyugdíjminimum; a legtöbb nagy tőzsde ma zárva tart.",
-   "updatedAt": "2027-01-01T10:34:36+01:00",
+   "updatedAt": "2027-01-01T18:35:13+01:00",
    "watchlist": []
   },
   {
@@ -78060,7 +78779,7 @@
    "id": "2027-01-01-us-california-ab1709"
   },
   {
-   "actual": "",
+   "actual": "Hatályba lépett, Trump aláírása nélkül",
    "country": "USA",
    "date": "2027-01-01",
    "event": "Várhatóan törvényerőre emelkedik a Kínának szánt MI-chipek exportját szigorító törvény (Trump aláírása nélkül)",
@@ -78371,6 +79090,22 @@
    "type": "Politika",
    "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
    "id": "2027-01-06-ua-orthodox-ceasefire"
+  },
+  {
+   "actual": "",
+   "country": "USA",
+   "date": "2027-01-06",
+   "event": "Bullish: várhatóan lezárul az Equiniti 4,2 milliárd dolláros felvásárlása",
+   "forecast": "",
+   "importance": 1,
+   "note": "A cég közlése szerint minden hatósági engedély megvan; a lezárás várható napja január 6.",
+   "previous": "",
+   "source": "Bullish · Markets Media · crypto.news",
+   "symbols": [],
+   "time": "",
+   "type": "Egyéb",
+   "url": "https://www.marketsmedia.com/bullish-receives-regulatory-approvals-for-equiniti-deal/",
+   "id": "2027-01-06-us-bullish-equiniti"
   },
   {
    "actual": "",
