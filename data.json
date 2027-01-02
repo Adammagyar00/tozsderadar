@@ -1,5 +1,5 @@
 {
- "builtAt": "2027-01-01T17:55:41Z",
+ "builtAt": "2027-01-01T21:49:56Z",
  "digests": [
   {
    "calendar": [
@@ -819,7 +819,7 @@
      "addedAt": "2027-01-01T10:34:36+01:00",
      "category": "Figyelőlista",
      "impact": "negatív",
-     "source": "CoinMarketCap · COINTURK · SoSoValue",
+     "source": "CoinMarketCap · COINTURK · SoSoValue · Yahoo Finance",
      "summary": "A befektetők 2026-ban nettó 7,3 milliárd dollár körüli összeget vontak ki az azonnali bitcoin-ETF-ekből a SoSoValue adatai szerint. Az alapok 2024-ben és 2025-ben még nettó tőkebeáramlást értek el. A források között kisebb eltérés van a pontos összegben.",
      "symbols": [
       "BTC"
@@ -1568,6 +1568,316 @@
      "title": "Értesülés: 53 ezer ethert vett vagy vont ki tőzsdékről négy nagybefektető",
      "url": "https://www.chaincatcher.com/en/article/2316671",
      "verified": false
+    },
+    {
+     "addedAt": "2027-01-01T19:34:42+01:00",
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "impacts": [
+      {
+       "impact": "pozitív",
+       "symbol": "CSCO"
+      },
+      {
+       "impact": "negatív",
+       "symbol": "NKE"
+      },
+      {
+       "impact": "negatív",
+       "symbol": "NVDA"
+      }
+     ],
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "A Cisco 74,4%-ot emelkedett 2026-ban a hálózati eszközök iránti kereslet miatt, a Nike viszont 49,1%-ot esett. Az öt leggyengébb között végzett a Salesforce (-42,4%), az Nvidia (-27,7%) és a Boeing (-26,8%) is. A Dow index 3%-kal nőtt, ami 1994 óta a legkisebb éves emelkedése.",
+     "symbols": [
+      "CSCO",
+      "NKE",
+      "NVDA"
+     ],
+     "title": "A Cisco volt 2026 legjobb Dow-részvénye, a Nike a legrosszabb",
+     "url": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T19:34:42+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St.",
+     "summary": "Dan Schulman egy december 30-án megjelent podcastban mondta, hogy a SpaceX az űrből nem tudja elvinni a Verizon ügyfeleit. Szerinte ehhez földi hálózat kellene, amelynek kiépítését nagyjából 300–500 milliárd dollárra és 4–6 évre becsüli. Ez egy versenytárs véleménye, a SpaceX másként látja a költséget és az időigényt.",
+     "symbols": [
+      "SPCX",
+      "VZ"
+     ],
+     "title": "A Verizon vezére szerint a SpaceX műholdakkal nem tud versenyezni a földi mobilhálózatokkal",
+     "url": "https://247wallst.com/investing/2027/01/01/you-cant-compete-against-a-terrestrial-network-with-satellite-verizons-ceo-on-spacex/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T19:34:42+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "Gil Luria (D.A. Davidson) szerint csak az Nvidia és a Broadcom bírja a versenyt az ügyfelek finanszírozásában, az AMD ebben lemarad. Az előzmény, hogy a Broadcom értesülések szerint legfeljebb 15,7 milliárd dollár hitelt ad az Oracle-nek az OpenAI egyedi chipjeinek megvásárlására.",
+     "symbols": [
+      "NVDA",
+      "AVGO",
+      "AMD"
+     ],
+     "title": "Gil Luria elemző: az MI-chipek piaca az Nvidia és a Broadcom kettős versenye",
+     "url": "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T19:34:42+01:00",
+     "category": "Kripto",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Unchained",
+     "summary": "A Relay megkezdte a láncok közötti cserék visszakapcsolását, de még nem minden hálózaton érhető el a szolgáltatás. A cég nem közölte a hiba okát és a kár összegét; ZachXBT kriptonyomozó nagyjából 10,9 millió dollárra becsüli az elvitt összeget. A Relay azt kéri, hogy senki ne küldjön pénzt a korábbi befizetési címekre.",
+     "symbols": [],
+     "title": "Szakaszosan újraindul a Relay kriptohíd az újévi leállás után",
+     "url": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T19:34:42+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Motley Fool",
+     "summary": "Az Arqit Quantum 19,27 dollárról 23,39 dollárra emelkedett a december 31-ig tartó héten, pedig a cég nem közölt új hírt. A vállalat éves bevétele mindössze 990 ezer dollár volt, miközben 54,9 millió dolláros üzemi veszteséget termelt.",
+     "symbols": [
+      "ARQQ"
+     ],
+     "title": "21%-ot ugrott a héten az Arqit titkosítási cég részvénye",
+     "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-arqit-quantum-stock-surged-21-this-week/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T19:34:42+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St.",
+     "summary": "Az elnök számláin február 10-én vettek 1–5 millió dollár értékben Dell-részvényt, 126,01 dolláros záróárnál. A papír 357,60 dolláron zárta 2026-ot, de így is nagyjából harmadával a csúcsa alatt áll. A Trump Organization szerint a portfóliót független kezelők irányítják.",
+     "symbols": [
+      "DELL"
+     ],
+     "title": "Majdnem megháromszorozódott Trump legjobb nagy részvényvásárlása, a Dell",
+     "url": "https://247wallst.com/investing/2027/01/01/trumps-best-big-stock-buy-of-2026-nearly-tripled/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T19:34:42+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Decrypt · Galaxy Research",
+     "summary": "A Galaxy adatai szerint 3650 olyan bitcoint mozgattak meg először 2026-ban, amelyet még 2009-ben és 2010-ben bányásztak. December elején egyszerre 800 bitcoin, akkor nagyjából 47 millió dollárnyi érme indult el, ami rekord az ilyen régi érméknél. Az elemzők szerint ez a 800 bitcoin nem a bitcoin alkotójához, Satoshi Nakamotóhoz köthető.",
+     "symbols": [
+      "BTC"
+     ],
+     "title": "Szokatlanul sok, évek óta érintetlen bitcoin mozdult meg 2026-ban",
+     "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T19:34:42+01:00",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "source": "Portfolio · ADAC · Tankerkönig",
+     "summary": "December 31-én éjfélkor lejárt a német üzemanyagadó-kedvezmény, ezért literenként 17–20 eurócenttel (60–70 forinttal) ugrottak az árak. Az ADAC autóklub szerint az E10-es benzin átlagára 2,053 euró, a gázolajé 2,256 euró. A következő napokban árplafon lép életbe, de ettől csak kis megtakarítást várnak.",
+     "symbols": [],
+     "title": "Egyetlen éjszaka alatt 17–20 eurócenttel drágult az üzemanyag Németországban",
+     "url": "https://www.portfolio.hu/gazdasag/20270101/egyetlen-ejszaka-alatt-kilottek-az-uzemanyagarak-europa-legnagyobb-gazdasagaban-jon-az-arplafon-886561",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T19:34:42+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "source": "Eli Lilly (PR Newswire) · MarketScreener · Yahoo Finance · New York Post",
+     "summary": "Az Eli Lilly január 1. és március 31. között 100-100 dollár kedvezményt ad a Zepbound első két havi adagjára azoknak a jogosult betegeknek, akik biztosítás nélkül fizetnek. Így a 2,5 mg-os adag 199, az 5 mg-os 299 dollárba kerül. A nagyobb adagok ára nem változik.",
+     "symbols": [
+      "LLY"
+     ],
+     "title": "Mától 100 dollárral olcsóbb az első két havi Zepbound az önköltségen vásárlóknak",
+     "url": "https://www.prnewswire.com/news-releases/this-new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer-to-support-healthy-weight-resolutions-302976750.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T19:34:42+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "semleges",
+     "source": "Semafor · OODAloop",
+     "summary": "A Semafor értesülése szerint az OpenAI, az Anthropic, a Meta és más nagy cégek teljesítették a Fehér Házzal kötött önkéntes megállapodás december 31-i határidejét. A lap Jay Clayton hírszerzési igazgatóra hivatkozik: a cégek külső ellenőröket szerződtettek és független igazgatósági bizottságokat hoztak létre. Önálló hivatalos megerősítést nem találtunk.",
+     "symbols": [
+      "ANT",
+      "NVDA",
+      "SPCX"
+     ],
+     "title": "Értesülés: határidőre külső biztonsági ellenőröket fogadtak a nagy MI-cégek",
+     "url": "https://oodaloop.com/briefs/technology/major-ai-labs-hire-outside-safety-auditors-under-voluntary-white-house-accord/",
+     "verified": false
+    },
+    {
+     "addedAt": "2027-01-01T22:45:44+01:00",
+     "category": "Nyersanyagok és geopolitika",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Motley Fool",
+     "summary": "Az arany 2021 óta először zárt veszteséges évet, pedig sokan az infláció elleni védelemként tartják. 2013 után még két évig tartott a csökkenés, ezért a cikk szerint most is időbe telhet a fordulat.",
+     "symbols": [],
+     "title": "17%-ot esett 2026-ban az arany, 2013 óta ez a legrosszabb éve",
+     "url": "https://www.fool.com/investing/2027/01/01/gold-just-had-its-worst-year-since-2013-last-time-it-kept-falling-for-2-more-years/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T22:45:44+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · BeInCrypto",
+     "summary": "A részvény annak ellenére gyengült, hogy a cég autóeladásai nőttek. A negyedik negyedéves átadásokat január 2-ára várják: a Tesla által összesített elemzői átlag 481 871 autó.",
+     "symbols": [
+      "TSLA"
+     ],
+     "title": "13%-ot esett 2026-ban a Tesla, 2022 óta ez a legrosszabb éve",
+     "url": "https://beincrypto.com/why-tesla-stock-fell-despite-big-sales/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T22:45:44+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · BeInCrypto",
+     "summary": "A nagyjából 752 millió dollárt érő 1 milliárd XRP csaknem fél napig lehívatlanul állt a letéti számlákon. A hálózat adatai szerint nem a Ripple, hanem külső felek indították el a feloldást. Ezt a lejárat után bárki megteheti, de a tokenek így is az előre megadott címzetthez kerülnek.",
+     "symbols": [
+      "XRP"
+     ],
+     "title": "Közel 12 órát késett a januári XRP-feloldás, végül külsősök indították el",
+     "url": "https://beincrypto.com/xrp-escrow-unlock-delay-ripple-outsiders/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T22:45:44+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Benzinga",
+     "summary": "A felhőszolgáltató vezére, Chris Miglino szerint 2026 második felében kezdtek más gyártók chipjei iránt is érdeklődni az ügyfelek. A cég eddig kizárólag Nvidia-chipekkel dolgozott. Szeptember végén közel 2 milliárd dollárnyi lehetséges AMD-rendelésről tárgyalt, de ezekből még egyet sem írtak alá.",
+     "symbols": [
+      "NVDA",
+      "AMD"
+     ],
+     "title": "Axe Compute: egyes MI-ügyfelek már az Nvidia alternatíváit is keresik",
+     "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T22:45:44+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · TIKR",
+     "summary": "A SpaceX részvénye december 31-én 152,34 dolláron zárt. Az UBS 230 dolláros célárához a cikk szerint 2031-re évi 1500 Starship-indításra lenne szükség.",
+     "symbols": [
+      "SPCX"
+     ],
+     "title": "Öt Starship-repüléssel zárta 2026-ot a SpaceX, az UBS célára 230 dollár",
+     "url": "https://www.tikr.com/blog/spacex-celebrates-five-starship-flights-in-2026-ubss-230-target-needs-1500-a-year-by-2031?ref=yahoofinance&tlnk=yf-270101-jhqc6h3j&.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T22:45:44+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Motley Fool",
+     "summary": "A cikk szerint nemcsak a friss kibertámadások terelték a befektetőket a részvény felé. A papír december 18-án is 9,7%-ot erősödött egyetlen nap alatt.",
+     "symbols": [
+      "RBRK"
+     ],
+     "title": "17,6%-ot ugrott a héten a Rubrik kiberbiztonsági cég részvénye",
+     "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-rubrik-stock-surged-17-6-this-week/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T22:45:44+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "pozitív",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · Motley Fool",
+     "summary": "Az amerikai–kínai kereskedelmi feszültség erősödése a ritkaföldfémekkel foglalkozó cégek felé terelte a befektetőket. A piac attól tart, hogy Kína kiviteli korlátozással válaszolhat az amerikai chipszigorításra.",
+     "symbols": [
+      "CRML"
+     ],
+     "title": "27%-ot emelkedett a héten a Critical Metals ritkaföldfém-cég",
+     "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-critical-metals-stock-rocketed-27-higher-this-week/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T22:45:44+01:00",
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "yahoo",
+     "source": "Yahoo Finance · 24/7 Wall St.",
+     "summary": "A Dow index tíz legmagasabb osztalékhozamú részvénye jobban teljesített, mint a hét legnagyobb amerikai techcég csoportja. Ezt a Nike nagy esése ellenére érték el.",
+     "symbols": [],
+     "title": "18 százalékponttal verték a nagy techcégeket a Dow legjobb osztalékfizetői 2026-ban",
+     "url": "https://247wallst.com/investing/2027/01/01/the-dows-10-highest-yielders-beat-the-magnificent-seven-by-18-points/?.tsrc=rss",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T22:45:44+01:00",
+     "category": "Globális piacok",
+     "impact": "semleges",
+     "origin": "investing",
+     "source": "Investing.com",
+     "summary": "Január 4-én magyar idő szerint 14:00-kor Michael Barr, 20:30-kor Lisa Cook beszél a Fedtől. A feldolgozóipari beszerzésimenedzser-index 15:45-kor jön: 52,2 pontot várnak az előző 53,8 után. Az építőipari kiadásoknál 0,5%-os növekedés a várakozás.",
+     "symbols": [],
+     "title": "Hétfőn feldolgozóipari adat és két Fed-vezető beszéde indítja az amerikai hetet",
+     "url": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T22:45:44+01:00",
+     "category": "Magyarország",
+     "impact": "semleges",
+     "source": "Telex · Index · Economx",
+     "summary": "A gazdasági és energetikai miniszter újévi üzenete szerint a növekedés gyorsabb lehet a 2026-osnál és az uniós átlagnál is. A fejlesztésre szánt pénz hitelekből, tőkéből, uniós és költségvetési forrásokból jönne, ebből több mint 600 milliárd forint a vissza nem térítendő támogatás. A kormány eddig több mint 4000 milliárd forint közpénzt érintő ügyekben tett feljelentést.",
+     "symbols": [],
+     "title": "Kapitány István: 2,4%-os növekedés jöhet 2027-ben, 4000 milliárd forintot mozgósítanak",
+     "url": "https://telex.hu/gazdasag/2027/01/01/kapitany-istvan-eujevi-beszed-feljelentesek-gdp-szeleromuvek-gazdasagelenkites",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T22:45:44+01:00",
+     "category": "Vállalatok és technológia",
+     "impact": "negatív",
+     "source": "The New Stack · Cryptonomist",
+     "summary": "A cég december 31-én ismerte el, hogy egy júniusi hiba miatt a felhasználók helyi kódmódosításai is a szervereire kerültek. A funkciót kikapcsolták, és megkezdték az összegyűjtött adatok törlését. Egy kutató tesztjében jelszó jellegű tesztadatok is kikerültek a gépről.",
+     "symbols": [],
+     "title": "Az OpenAI elismerte: a Codex asztali app letiltott adatgyűjtés mellett is küldött kódot",
+     "url": "https://en.cryptonomist.ch/2027/01/01/openai-codex-bug/",
+     "verified": true
+    },
+    {
+     "addedAt": "2027-01-01T22:45:44+01:00",
+     "category": "Figyelőlista",
+     "impact": "semleges",
+     "source": "TokenPost · Onchain Lens",
+     "summary": "A TokenPost szerint a cég 903 700 HYPE-ot mozgatott nyolc új tárcába, majd újra lekötötte őket. Ugyanezeknek a tokeneknek a lekötését december 24-én kezdték feloldani. A cég részéről nem találtunk megerősítést.",
+     "symbols": [
+      "HYPE"
+     ],
+     "title": "Értesülés: 65 millió dollárnyi HYPE-ot kötött le újra a Hyperliquid Strategies",
+     "url": "https://www.tokenpost.com/news/investing/85157",
+     "verified": false
     }
    ],
    "markets": [
@@ -1594,7 +1904,7 @@
     }
    ],
    "summary": "Az S&P 500 0,9%-os eséssel, de 6,1%-os éves pluszban zárta 2026-ot, és négy hónapja tart a lejtmenete. Trump 25-ről 35%-ra emeli a kanadai autók vámját, Kína pedig ellenintézkedéseket ígér az autóit kitiltó amerikai törvény miatt. Az amerikai elnök szerint nincs küszöbön újabb csapás Irán ellen. A dél-koreai export a chipeknek köszönhetően rekordot döntött. Itthon január 1-jétől magasabb a minimálbér és a nyugdíjminimum; a legtöbb nagy tőzsde ma zárva tart.",
-   "updatedAt": "2027-01-01T18:35:13+01:00",
+   "updatedAt": "2027-01-01T22:45:44+01:00",
    "watchlist": []
   },
   {
