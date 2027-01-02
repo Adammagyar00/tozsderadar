@@ -1,6 +1,6 @@
 {
  "source": "Finnhub",
- "updatedAt": "2027-01-01T22:00:00Z",
+ "updatedAt": "2027-01-02T02:36:50Z",
  "quotes": {
   "VUAA": {
    "price": 141.66,
@@ -13,9 +13,9 @@
    "source": "Yahoo Finance (VUAA.L)"
   },
   "DFND": {
-   "price": 9.3128,
+   "price": 9.3201,
    "change": -0.41,
-   "prevClose": 9.3508,
+   "prevClose": 9.3582,
    "t": 1798719610,
    "listing": "DFND.L",
    "currency": "GBP",
@@ -23,9 +23,9 @@
    "source": "Yahoo Finance (DFND.L)"
   },
   "EQQQ": {
-   "price": 667.5762,
+   "price": 668.1033,
    "change": -0.74,
-   "prevClose": 672.5544,
+   "prevClose": 673.0853,
    "t": 1798720526,
    "listing": "EQQQ.L",
    "currency": "GBp",
@@ -33,9 +33,9 @@
    "source": "Yahoo Finance (EQQQ.L)"
   },
   "XDW0": {
-   "price": 75.6367,
+   "price": 75.5794,
    "change": 0.15,
-   "prevClose": 75.5207,
+   "prevClose": 75.4634,
    "t": 1798635946,
    "listing": "XDW0.DE",
    "currency": "EUR",
@@ -43,9 +43,9 @@
    "source": "Yahoo Finance (XDW0.DE)"
   },
   "DFEN": {
-   "price": 61.5815,
+   "price": 61.5348,
    "change": 0.0,
-   "prevClose": 61.5815,
+   "prevClose": 61.5348,
    "t": 1798635971,
    "listing": "DFEN.DE",
    "currency": "EUR",
@@ -63,9 +63,9 @@
    "source": "Yahoo Finance (SEMI.AS)"
   },
   "MEUD": {
-   "price": 344.47,
+   "price": 344.2089,
    "change": -0.58,
-   "prevClose": 346.4749,
+   "prevClose": 346.2122,
    "t": 1798722025,
    "listing": "MEUD.PA",
    "currency": "EUR",
@@ -227,9 +227,9 @@
  },
  "market": {
   "EURHUF=X": {
-   "price": 363.06,
+   "price": 363.01,
    "prevClose": 363.06,
-   "t": 1798756844,
+   "t": 1798842343,
    "currency": "HUF"
   },
   "USDHUF=X": {
@@ -239,21 +239,21 @@
    "currency": "HUF"
   },
   "CHFHUF=X": {
-   "price": 394.01,
+   "price": 393.9,
    "prevClose": 394.01,
-   "t": 1798755943,
+   "t": 1798842343,
    "currency": "HUF"
   },
   "GBPHUF=X": {
-   "price": 436.54,
+   "price": 436.72,
    "prevClose": 436.54,
-   "t": 1798756244,
+   "t": 1798842343,
    "currency": "HUF"
   },
   "EURUSD=X": {
-   "price": 1.0552,
+   "price": 1.0544,
    "prevClose": 1.054,
-   "t": 1798777785,
+   "t": 1798842583,
    "currency": "USD"
   },
   "BZ=F": {
@@ -360,13 +360,13 @@
   },
   "^HSI": {
    "price": 22773.48,
-   "prevClose": 22723.8,
+   "prevClose": 22723.81,
    "t": 1798690132,
    "currency": "HKD"
   },
   "000001.SS": {
-   "price": 3610.972,
-   "prevClose": 3583.57,
+   "price": 3610.9717,
+   "prevClose": 3583.5686,
    "t": 1798700424,
    "currency": "CNY"
   },
